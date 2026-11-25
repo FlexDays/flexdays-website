@@ -191,7 +191,7 @@
       position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
       overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
     }
-    #features, #pricing, #faq, #setup, #get-started { scroll-margin-top: 80px; }
+    #features, #compare, #pricing, #faq, #setup, #get-started { scroll-margin-top: 80px; }
 
     /* ── Nav ── */
     nav {
@@ -463,6 +463,21 @@
 
     /* ── Pricing ── */
     .pricing { padding: 96px 0; background: var(--white); }
+    /* ── Spreadsheet vs FlexDays ── */
+    .compare { padding: 96px 0; background: var(--bg); }
+    .compare .container { max-width: 900px; }
+    .cmp-intro { font-size: 16.5px; color: var(--mid); line-height: 1.75; max-width: 720px; margin: 18px auto 0; text-align: center; }
+    .cmp-wrap { margin-top: 40px; overflow-x: auto; border: 1px solid var(--border); border-radius: 16px; background: var(--white); }
+    .cmp-table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 560px; }
+    .cmp-table th { text-align: start; padding: 14px 18px; font-family: var(--font-display); font-size: 14px; background: var(--bg); color: var(--dark); }
+    .cmp-table th.cmp-good { background: var(--blue); color: #fff; }
+    .cmp-table td { padding: 14px 18px; border-top: 1px solid var(--border); vertical-align: top; line-height: 1.5; }
+    .cmp-table td:first-child { font-weight: 700; color: var(--dark); white-space: nowrap; }
+    .cmp-table td.cmp-bad { color: var(--mid); }
+    .cmp-table td.cmp-good { color: var(--dark); background: #f4f9ff; }
+    .cmp-note { margin-top: 22px; font-size: 15px; color: var(--mid); text-align: center; }
+    .cmp-note a { color: var(--blue); }
+    @media (max-width: 600px) { .compare { padding: 64px 0; } .cmp-table { font-size: 14px; } .cmp-table th, .cmp-table td { padding: 12px; } .cmp-table td:first-child { white-space: normal; } }
     /* ── FAQ ── */
     .faq { padding: 96px 0; background: var(--bg); }
     .faq-list { max-width: 760px; margin: 40px auto 0; }
@@ -1597,6 +1612,33 @@
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ── Spreadsheet vs FlexDays ── -->
+<section class="compare" id="compare">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="tag tag-blue">جدول بيانات أم تطبيق</span>
+      <h2 class="section-title mt-sm">جدول البيانات مقابل FlexDays</h2>
+      <p class="cmp-intro">تبدو جداول البيانات مجانية، لكن الفرق تدفع ثمنها من وقتها: تحديث الأرصدة، وملاحقة الموافقات، وإصلاح المعادلات المعطّلة. إليك مقارنة بين جدول البيانات وFlexDays.</p>
+    </div>
+    <div class="cmp-wrap reveal">
+      <table class="cmp-table">
+        <thead><tr><th><span class="sr-only">الميزة</span></th><th>جدول البيانات</th><th class="cmp-good">FlexDays</th></tr></thead>
+        <tbody>
+          <tr><td>أرصدة الإجازات</td><td class="cmp-bad">معادلات يدوية تنحرف وتتعطّل</td><td class="cmp-good">تتحدّث تلقائيًا بعد كل موافقة</td></tr>
+          <tr><td>طلب الإجازة</td><td class="cmp-bad">بريد إلكتروني أو واتساب أو كلمة في الممر</td><td class="cmp-good">بلمسة واحدة في تطبيق الجوال أو بوابة الويب</td></tr>
+          <tr><td>الموافقات</td><td class="cmp-bad">ملاحقة المديرين لانتظار الرد</td><td class="cmp-good">موافقات حسب الفريق وبعدة مستويات مع إشعارات</td></tr>
+          <tr><td>العطلات الرسمية</td><td class="cmp-bad">تُكتب يدويًا كل عام</td><td class="cmp-good">تُطبَّق تلقائيًا حسب الدولة والموقع</td></tr>
+          <tr><td>من في إجازة هذا الأسبوع</td><td class="cmp-bad">مخفيّ بين الأوراق والملفات</td><td class="cmp-good">تقويم مشترك للفريق</td></tr>
+          <tr><td>الجداول الزمنية</td><td class="cmp-bad">ملف منفصل تجب مطابقته</td><td class="cmp-good">متزامنة مع الإجازات وجداول العمل</td></tr>
+          <tr><td>على الجوال</td><td class="cmp-bad">صعب القراءة والتعديل على الهاتف</td><td class="cmp-good">تطبيقا iOS وAndroid، يصلان هذا الشهر</td></tr>
+          <tr><td>التكلفة</td><td class="cmp-bad">مجاني، لكنه يكلّف ساعات كل شهر</td><td class="cmp-good">مجاني حتى 10 موظفين، ثم $2 شهريًا لكل موظف إضافي</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cmp-note">لست مستعدًا للانتقال بعد؟ ابدأ <a href="/free-leave-tracker">بجدول تتبّع الإجازات المجاني</a> (بالإنجليزية)، ثم انتقل إلى FlexDays حين يكبر فريقك.</p>
   </div>
 </section>
 
