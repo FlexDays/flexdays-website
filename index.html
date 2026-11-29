@@ -73,7 +73,7 @@
   }
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is FlexDays really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your first 10 employees are free forever, with no time limit and no credit card. On top of that, every company gets its first 30 days free at any size, so larger teams can try everything before paying."}},{"@type":"Question","name":"How much does it cost after 10 employees?","acceptedAnswer":{"@type":"Answer","text":"A flat $2 per employee per month, and you only pay for employees beyond the first 10. There are no setup fees, you can cancel anytime, and payments are handled securely by Paddle with 14-day refunds."}},{"@type":"Question","name":"How long does setup take?","acceptedAnswer":{"@type":"Answer","text":"Most companies are ready in under 5 minutes. A guided checklist walks you through holidays, working days, leave types, your org structure and your employees, step by step."}},{"@type":"Question","name":"Can we bring over our existing employees and leave balances?","acceptedAnswer":{"@type":"Answer","text":"Yes. Import all your employees at once from Excel, then upload each person's remaining leave balances with the balance template. FlexDays previews every change before applying it, and if any row has a mistake nothing is changed."}},{"@type":"Question","name":"Does it handle public holidays in different countries?","acceptedAnswer":{"@type":"Answer","text":"Yes. Public holidays are applied automatically by country and location, so teams in different countries each get the right days off, and balances and timesheets stay correct."}},{"@type":"Question","name":"Does it work on mobile and in Arabic?","acceptedAnswer":{"@type":"Answer","text":"Managers and HR use the web portal in any browser, with nothing to install. The iOS and Android apps are arriving this month for employees. FlexDays is fully available in English and Arabic, including right-to-left layout."}},{"@type":"Question","name":"Is our company data secure?","acceptedAnswer":{"@type":"Answer","text":"Yes. All traffic is encrypted over HTTPS, and each company's data is separated inside the database itself, so one company can never see another's data. Read more on our security page."}}]}
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is FlexDays really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your first 10 employees are free forever, with no time limit and no credit card. On top of that, every company gets its first 30 days free at any size, so larger teams can try everything before paying."}},{"@type":"Question","name":"How much does it cost after 10 employees?","acceptedAnswer":{"@type":"Answer","text":"A flat $2 per employee per month, and you only pay for employees beyond the first 10. There are no setup fees, you can cancel anytime, and payments are handled securely by Paddle with 14-day refunds."}},{"@type":"Question","name":"Do I need to book a demo or talk to sales?","acceptedAnswer":{"@type":"Answer","text":"No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com."}},{"@type":"Question","name":"How long does setup take?","acceptedAnswer":{"@type":"Answer","text":"Most companies are ready in under 5 minutes. A guided checklist walks you through holidays, working days, leave types, your org structure and your employees, step by step."}},{"@type":"Question","name":"Can we bring over our existing employees and leave balances?","acceptedAnswer":{"@type":"Answer","text":"Yes. Import all your employees at once from Excel, then upload each person's remaining leave balances with the balance template. FlexDays previews every change before applying it, and if any row has a mistake nothing is changed."}},{"@type":"Question","name":"Does it handle public holidays in different countries?","acceptedAnswer":{"@type":"Answer","text":"Yes. Public holidays are applied automatically by country and location, so teams in different countries each get the right days off, and balances and timesheets stay correct."}},{"@type":"Question","name":"Does it work on mobile and in Arabic?","acceptedAnswer":{"@type":"Answer","text":"Managers and HR use the web portal in any browser, with nothing to install. The iOS and Android apps are arriving this month for employees. FlexDays is fully available in English and Arabic, including right-to-left layout."}},{"@type":"Question","name":"Is our company data secure?","acceptedAnswer":{"@type":"Answer","text":"Yes. All traffic is encrypted over HTTPS, and each company's data is separated inside the database itself, so one company can never see another's data. Read more on our security page."}}]}
   </script>
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -988,6 +988,16 @@
     }
     .feat-more:hover { gap: 10px; }
     .hook-dot.amber { background: #fff3cd; color: #d97706; }
+    /* ── No demo strip ── */
+    .nodemo { max-width: 860px; margin: 36px auto 0; padding: 28px 32px; border-radius: var(--radius); background: linear-gradient(135deg, #f0f7ff 0%, #ecfbfa 100%); border: 1px solid #d6e8f8; display: flex; align-items: center; gap: 28px; }
+    .nodemo-copy { flex: 1; }
+    .nodemo h3 { font-family: var(--font-display); font-size: 21px; font-weight: 800; color: var(--dark); line-height: 1.3; margin: 0 0 8px; }
+    .nodemo p { font-size: 15px; color: var(--mid); line-height: 1.65; margin: 0 0 14px; }
+    .nodemo-list { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+    .nodemo-list li { display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: var(--dark); }
+    .nodemo-list .icon { width: 16px; height: 16px; color: #06a296; stroke-width: 2.6; flex-shrink: 0; }
+    .nodemo .btn { flex-shrink: 0; white-space: nowrap; }
+    @media (max-width: 760px) { .nodemo { flex-direction: column; align-items: stretch; padding: 24px 20px; gap: 18px; } .nodemo .btn { text-align: center; } }
   </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18601177021"></script>
@@ -1215,6 +1225,7 @@
       <div class="proof-item"><span class="proof-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span> No credit card</div>
       <div class="proof-item"><span class="proof-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span> 30 days free at any size</div>
       <div class="proof-item"><span class="proof-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span> English and Arabic</div>
+      <div class="proof-item"><span class="proof-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span> No demo or sales call</div>
     </div>
 
     <div class="hero-shot">
@@ -1618,6 +1629,19 @@
         </ul>
       </div>
     </div>
+    <div class="nodemo reveal">
+      <div class="nodemo-copy">
+        <h3>No demo. No sales call. Just sign up.</h3>
+        <p>You don't need to talk to anyone to start. The price is right here on the page and it's the same for every company, so there's nothing to negotiate. Create your account and you're running in five minutes.</p>
+        <ul class="nodemo-list">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>No demo to book</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>No sales call</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>No quote to request</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Same price for everyone</li>
+        </ul>
+      </div>
+      <a href="https://portal.flexdays.app/register" class="btn btn-primary">Get started free</a>
+    </div>
     <div class="paddle-badge reveal">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="4" fill="#1679d7"/><circle cx="12" cy="12" r="4" fill="#fff"/></svg>
       Payments powered by <strong>Paddle</strong>, enterprise-grade security for every transaction. 14-day refunds (see our <a href="/refund-policy">refund policy</a>).
@@ -1636,6 +1660,7 @@
     <div class="faq-list">
       <details class="faq-item"><summary>Is FlexDays really free?</summary><p>Yes. Your first 10 employees are free forever, with no time limit and no credit card. On top of that, every company gets its first 30 days free at any size, so larger teams can try everything before paying.</p></details>
       <details class="faq-item"><summary>How much does it cost after 10 employees?</summary><p>A flat $2 per employee per month, and you only pay for employees beyond the first 10. There are no setup fees, you can cancel anytime, and payments are handled securely by Paddle with 14-day refunds.</p></details>
+      <details class="faq-item"><summary>Do I need to book a demo or talk to sales?</summary><p>No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at <a href="mailto:hello@beanvoid.com">hello@beanvoid.com</a>.</p></details>
       <details class="faq-item"><summary>How long does setup take?</summary><p>Most companies are ready in under 5 minutes. A guided checklist walks you through holidays, working days, leave types, your org structure and your employees, step by step.</p></details>
       <details class="faq-item"><summary>Can we bring over our existing employees and leave balances?</summary><p>Yes. Import all your employees at once from Excel, then upload each person's remaining leave balances with the balance template. FlexDays previews every change before applying it, and if any row has a mistake nothing is changed.</p></details>
       <details class="faq-item"><summary>Does it handle public holidays in different countries?</summary><p>Yes. Public holidays are applied automatically by country and location, so teams in different countries each get the right days off, and balances and timesheets stay correct.</p></details>

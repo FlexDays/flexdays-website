@@ -54,7 +54,7 @@
   }
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is FlexDays really free for small teams?","acceptedAnswer":{"@type":"Answer","text":"Yes, your first 10 employees are completely free, with no time limit and no credit card. Above 10, you pay $2 per month only for each employee beyond the first 10."}},{"@type":"Question","name":"What is the best free HR app for a small business?","acceptedAnswer":{"@type":"Answer","text":"FlexDays is built for small businesses that find big HR suites too expensive and complex. It sets up in under 5 minutes and combines leave, timesheets, and onboarding in one place, free up to 10."}},{"@type":"Question","name":"Does it work for larger or growing teams?","acceptedAnswer":{"@type":"Answer","text":"Yes. FlexDays scales from a handful of people to hundreds on the same platform, with multi-level approvals, time reports, and multi-country support."}},{"@type":"Question","name":"How much does it cost after 10 employees?","acceptedAnswer":{"@type":"Answer","text":"Your first 30 days are free at any size. After that, a flat $2 per employee per month, and you only pay for employees beyond the first 10. No setup fees, cancel anytime."}},{"@type":"Question","name":"Can we bring over our existing leave balances?","acceptedAnswer":{"@type":"Answer","text":"Yes. Download the balance template, add each employee's email and the days they have left for each leave type, and upload it. FlexDays previews every change before applying it, and if any row has a mistake nothing is changed."}},{"@type":"Question","name":"What does free HR software include?","acceptedAnswer":{"@type":"Answer","text":"FlexDays includes leave management with automatic balances, timesheets, a one-tap time tracker, working schedules, team approvals, multi-country public holidays, company announcements and employee profiles. All of it is free for up to 10 employees."}},{"@type":"Question","name":"Is there free employee time off and vacation tracking software?","acceptedAnswer":{"@type":"Answer","text":"Yes. FlexDays tracks vacation, sick leave and any other time off for free for up to 10 employees. Employees request time off from the mobile app or web, and balances update automatically."}},{"@type":"Question","name":"Can I manage my staff for free?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can add employees, organise them into departments, teams and locations, set working schedules and approval flows, and import everyone at once from Excel, all free for teams of up to 10."}},{"@type":"Question","name":"Is FlexDays online HR software?","acceptedAnswer":{"@type":"Answer","text":"Yes. FlexDays is cloud-based: managers use the web portal in any browser and employees use the iOS or Android app. There's nothing to install on your own servers."}}]}
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is FlexDays really free for small teams?","acceptedAnswer":{"@type":"Answer","text":"Yes, your first 10 employees are completely free, with no time limit and no credit card. Above 10, you pay $2 per month only for each employee beyond the first 10."}},{"@type":"Question","name":"What is the best free HR app for a small business?","acceptedAnswer":{"@type":"Answer","text":"FlexDays is built for small businesses that find big HR suites too expensive and complex. It sets up in under 5 minutes and combines leave, timesheets, and onboarding in one place, free up to 10."}},{"@type":"Question","name":"Does it work for larger or growing teams?","acceptedAnswer":{"@type":"Answer","text":"Yes. FlexDays scales from a handful of people to hundreds on the same platform, with multi-level approvals, time reports, and multi-country support."}},{"@type":"Question","name":"How much does it cost after 10 employees?","acceptedAnswer":{"@type":"Answer","text":"Your first 30 days are free at any size. After that, a flat $2 per employee per month, and you only pay for employees beyond the first 10. No setup fees, cancel anytime."}},{"@type":"Question","name":"Do I need to book a demo or talk to sales?","acceptedAnswer":{"@type":"Answer","text":"No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com."}},{"@type":"Question","name":"Can we bring over our existing leave balances?","acceptedAnswer":{"@type":"Answer","text":"Yes. Download the balance template, add each employee's email and the days they have left for each leave type, and upload it. FlexDays previews every change before applying it, and if any row has a mistake nothing is changed."}},{"@type":"Question","name":"What does free HR software include?","acceptedAnswer":{"@type":"Answer","text":"FlexDays includes leave management with automatic balances, timesheets, a one-tap time tracker, working schedules, team approvals, multi-country public holidays, company announcements and employee profiles. All of it is free for up to 10 employees."}},{"@type":"Question","name":"Is there free employee time off and vacation tracking software?","acceptedAnswer":{"@type":"Answer","text":"Yes. FlexDays tracks vacation, sick leave and any other time off for free for up to 10 employees. Employees request time off from the mobile app or web, and balances update automatically."}},{"@type":"Question","name":"Can I manage my staff for free?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can add employees, organise them into departments, teams and locations, set working schedules and approval flows, and import everyone at once from Excel, all free for teams of up to 10."}},{"@type":"Question","name":"Is FlexDays online HR software?","acceptedAnswer":{"@type":"Answer","text":"Yes. FlexDays is cloud-based: managers use the web portal in any browser and employees use the iOS or Android app. There's nothing to install on your own servers."}}]}
   </script>
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -896,6 +896,16 @@
     .cmp-table td.cmp-good { color: var(--dark); background: #f4f9ff; }
     @media (max-width: 600px) { .lp-compare { padding: 64px 0; } .cmp-table { font-size: 14px; } .cmp-table th, .cmp-table td { padding: 12px; } .cmp-table td:first-child { white-space: normal; } }
     .cmp-note { margin-top: 22px; font-size: 15px; color: var(--mid); text-align: center; }
+    /* ── No demo strip ── */
+    .nodemo { max-width: 860px; margin: 36px auto 0; padding: 28px 32px; border-radius: var(--radius); background: linear-gradient(135deg, #f0f7ff 0%, #ecfbfa 100%); border: 1px solid #d6e8f8; display: flex; align-items: center; gap: 28px; }
+    .nodemo-copy { flex: 1; }
+    .nodemo h3 { font-family: var(--font-display); font-size: 21px; font-weight: 800; color: var(--dark); line-height: 1.3; margin: 0 0 8px; }
+    .nodemo p { font-size: 15px; color: var(--mid); line-height: 1.65; margin: 0 0 14px; }
+    .nodemo-list { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+    .nodemo-list li { display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: var(--dark); }
+    .nodemo-list .icon { width: 16px; height: 16px; color: #06a296; stroke-width: 2.6; flex-shrink: 0; }
+    .nodemo .btn { flex-shrink: 0; white-space: nowrap; }
+    @media (max-width: 760px) { .nodemo { flex-direction: column; align-items: stretch; padding: 24px 20px; gap: 18px; } .nodemo .btn { text-align: center; } }
   </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18601177021"></script>
@@ -1127,6 +1137,7 @@
       <div class="proof-item"><span class="proof-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span> Your first 10 employees are free</div>
       <div class="proof-item"><span class="proof-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span> 30 days free for any team size</div>
       <div class="proof-item"><span class="proof-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span> Multi-country support</div>
+      <div class="proof-item"><span class="proof-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span> No demo or sales call</div>
     </div>
 
     <div class="hero-shot">
@@ -1487,6 +1498,19 @@
         </ul>
       </div>
     </div>
+    <div class="nodemo reveal">
+      <div class="nodemo-copy">
+        <h3>No demo. No sales call. Just sign up.</h3>
+        <p>You don't need to talk to anyone to start. The price is right here on the page and it's the same for every company, so there's nothing to negotiate. Create your account and you're running in five minutes.</p>
+        <ul class="nodemo-list">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>No demo to book</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>No sales call</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>No quote to request</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Same price for everyone</li>
+        </ul>
+      </div>
+      <a href="https://portal.flexdays.app/register" class="btn btn-primary">Get started free</a>
+    </div>
     <div class="paddle-badge reveal">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="4" fill="#1679d7"/><circle cx="12" cy="12" r="4" fill="#fff"/></svg>
       Payments powered by <strong>Paddle</strong>, enterprise-grade security for every transaction. 14-day refunds (see our <a href="/refund-policy">refund policy</a>).
@@ -1528,6 +1552,7 @@
       <details><summary>What is the best free HR app for a small business?</summary><p>FlexDays is built for small businesses that find big HR suites too expensive and complex. It sets up in under 5 minutes, works on mobile and web, and combines leave, timesheets, and onboarding in one place, free up to 10.</p></details>
       <details><summary>Does it work for larger or growing teams?</summary><p>Yes. FlexDays scales from a handful of people to hundreds on the same platform, with multi-level approvals, time reports, and multi-country support for distributed workforces. Free is how you start, not a ceiling.</p></details>
       <details><summary>How much does it cost after 10 employees?</summary><p>Your first 30 days are free at any size. After that, a flat $2 per employee/month, and you only pay for employees beyond the first 10. No setup fees, cancel anytime. Billing is secure via Paddle.</p></details>
+      <details><summary>Do I need to book a demo or talk to sales?</summary><p>No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at <a href="mailto:hello@beanvoid.com">hello@beanvoid.com</a>.</p></details>
       <details><summary>Can we bring over our existing leave balances?</summary><p>Yes. Download the balance template, add each employee's email and the days they have left for each leave type, and upload it. FlexDays previews every change before applying it, and if any row has a mistake nothing is changed.</p></details>
       <details><summary>What does free HR software include?</summary><p>FlexDays includes leave management with automatic balances, timesheets, a one-tap time tracker, working schedules, team approvals, multi-country public holidays, company announcements and employee profiles. All of it is free for up to 10 employees.</p></details>
       <details><summary>Is there free employee time off and vacation tracking software?</summary><p>Yes. FlexDays tracks vacation, sick leave and any other time off for free for up to 10 employees. Employees request time off from the mobile app or web, and balances update automatically.</p></details>

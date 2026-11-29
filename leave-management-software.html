@@ -54,7 +54,7 @@
   }
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a leave management system?","acceptedAnswer":{"@type":"Answer","text":"A leave management system (also called leave management software or a leave management app) lets employees request time off, managers approve it, and HR track balances automatically, replacing spreadsheets and email chains. FlexDays does this in one app on mobile and web, connected to timesheets and schedules."}},{"@type":"Question","name":"Is there a free leave management system?","acceptedAnswer":{"@type":"Answer","text":"Yes. FlexDays is a free leave management system for teams of up to 10 employees, with no time limit and no credit card. Every company also gets its first 30 days free at any size. After that it's $2 per employee per month, and you only pay for employees beyond the first 10."}},{"@type":"Question","name":"Can it handle different leave types and multi-country holidays?","acceptedAnswer":{"@type":"Answer","text":"Yes. Annual, sick, WFH, and custom types each with their own rules, and public holidays applied automatically by country and location."}},{"@type":"Question","name":"Does it work for large teams?","acceptedAnswer":{"@type":"Answer","text":"Yes. FlexDays scales to hundreds of employees with multi-level approvals, time reports, and configurable schedules."}},{"@type":"Question","name":"Can we bring over our existing leave balances?","acceptedAnswer":{"@type":"Answer","text":"Yes. Download the balance template, add each employee's email and the days they have left for each leave type, and upload it. FlexDays previews every change before applying it, and if any row has a mistake nothing is changed."}},{"@type":"Question","name":"What is the best leave tracker app for employees?","acceptedAnswer":{"@type":"Answer","text":"A good leave tracker app lets employees request time off from their phone in seconds, see their own balance, and get an answer quickly. FlexDays has native iOS and Android apps plus a web portal, with automatic balances, team approvals and public holidays built in."}},{"@type":"Question","name":"Is FlexDays web-based, or do I need to download it?","acceptedAnswer":{"@type":"Answer","text":"Both work. Managers and HR can use the web-based portal in any browser with nothing to install, and employees can download the free FlexDays mobile app for iOS or Android. Everything stays in sync."}},{"@type":"Question","name":"How do I track employee leave?","acceptedAnswer":{"@type":"Answer","text":"Set up your leave types and public holidays, add your employees, and let them request leave in the app. Managers approve with one tap, balances update automatically, and the team calendar shows who's off. In FlexDays, setup takes about five minutes."}},{"@type":"Question","name":"Can I track sick leave and other leave types?","acceptedAnswer":{"@type":"Answer","text":"Yes. Annual leave, sick leave, work from home and any custom leave type each get their own rules and balances, so sick leave is tracked separately from vacation."}}]}
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a leave management system?","acceptedAnswer":{"@type":"Answer","text":"A leave management system (also called leave management software or a leave management app) lets employees request time off, managers approve it, and HR track balances automatically, replacing spreadsheets and email chains. FlexDays does this in one app on mobile and web, connected to timesheets and schedules."}},{"@type":"Question","name":"Is there a free leave management system?","acceptedAnswer":{"@type":"Answer","text":"Yes. FlexDays is a free leave management system for teams of up to 10 employees, with no time limit and no credit card. Every company also gets its first 30 days free at any size. After that it's $2 per employee per month, and you only pay for employees beyond the first 10."}},{"@type":"Question","name":"Do I need to book a demo or talk to sales?","acceptedAnswer":{"@type":"Answer","text":"No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com."}},{"@type":"Question","name":"Can it handle different leave types and multi-country holidays?","acceptedAnswer":{"@type":"Answer","text":"Yes. Annual, sick, WFH, and custom types each with their own rules, and public holidays applied automatically by country and location."}},{"@type":"Question","name":"Does it work for large teams?","acceptedAnswer":{"@type":"Answer","text":"Yes. FlexDays scales to hundreds of employees with multi-level approvals, time reports, and configurable schedules."}},{"@type":"Question","name":"Can we bring over our existing leave balances?","acceptedAnswer":{"@type":"Answer","text":"Yes. Download the balance template, add each employee's email and the days they have left for each leave type, and upload it. FlexDays previews every change before applying it, and if any row has a mistake nothing is changed."}},{"@type":"Question","name":"What is the best leave tracker app for employees?","acceptedAnswer":{"@type":"Answer","text":"A good leave tracker app lets employees request time off from their phone in seconds, see their own balance, and get an answer quickly. FlexDays has native iOS and Android apps plus a web portal, with automatic balances, team approvals and public holidays built in."}},{"@type":"Question","name":"Is FlexDays web-based, or do I need to download it?","acceptedAnswer":{"@type":"Answer","text":"Both work. Managers and HR can use the web-based portal in any browser with nothing to install, and employees can download the free FlexDays mobile app for iOS or Android. Everything stays in sync."}},{"@type":"Question","name":"How do I track employee leave?","acceptedAnswer":{"@type":"Answer","text":"Set up your leave types and public holidays, add your employees, and let them request leave in the app. Managers approve with one tap, balances update automatically, and the team calendar shows who's off. In FlexDays, setup takes about five minutes."}},{"@type":"Question","name":"Can I track sick leave and other leave types?","acceptedAnswer":{"@type":"Answer","text":"Yes. Annual leave, sick leave, work from home and any custom leave type each get their own rules and balances, so sick leave is tracked separately from vacation."}}]}
   </script>
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -978,6 +978,16 @@
     }
     .feat-more:hover { gap: 10px; }
     .hook-dot.amber { background: #fff3cd; color: #d97706; }
+    /* ── No demo strip ── */
+    .nodemo { max-width: 860px; margin: 36px auto 0; padding: 28px 32px; border-radius: var(--radius); background: linear-gradient(135deg, #f0f7ff 0%, #ecfbfa 100%); border: 1px solid #d6e8f8; display: flex; align-items: center; gap: 28px; }
+    .nodemo-copy { flex: 1; }
+    .nodemo h3 { font-family: var(--font-display); font-size: 21px; font-weight: 800; color: var(--dark); line-height: 1.3; margin: 0 0 8px; }
+    .nodemo p { font-size: 15px; color: var(--mid); line-height: 1.65; margin: 0 0 14px; }
+    .nodemo-list { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+    .nodemo-list li { display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: var(--dark); }
+    .nodemo-list .icon { width: 16px; height: 16px; color: #06a296; stroke-width: 2.6; flex-shrink: 0; }
+    .nodemo .btn { flex-shrink: 0; white-space: nowrap; }
+    @media (max-width: 760px) { .nodemo { flex-direction: column; align-items: stretch; padding: 24px 20px; gap: 18px; } .nodemo .btn { text-align: center; } }
   </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18601177021"></script>
@@ -1210,6 +1220,7 @@
       <div class="proof-item"><span class="proof-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span> Your first 10 employees are free</div>
       <div class="proof-item"><span class="proof-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span> 30 days free for any team size</div>
       <div class="proof-item"><span class="proof-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span> Multi-country support</div>
+      <div class="proof-item"><span class="proof-icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span> No demo or sales call</div>
     </div>
 
     <div class="hero-shot">
@@ -1574,6 +1585,19 @@
         </ul>
       </div>
     </div>
+    <div class="nodemo reveal">
+      <div class="nodemo-copy">
+        <h3>No demo. No sales call. Just sign up.</h3>
+        <p>You don't need to talk to anyone to start. The price is right here on the page and it's the same for every company, so there's nothing to negotiate. Create your account and you're running in five minutes.</p>
+        <ul class="nodemo-list">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>No demo to book</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>No sales call</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>No quote to request</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Same price for everyone</li>
+        </ul>
+      </div>
+      <a href="https://portal.flexdays.app/register" class="btn btn-primary">Get started free</a>
+    </div>
     <div class="paddle-badge reveal">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="4" fill="#1679d7"/><circle cx="12" cy="12" r="4" fill="#fff"/></svg>
       Payments powered by <strong>Paddle</strong>, enterprise-grade security for every transaction. 14-day refunds (see our <a href="/refund-policy">refund policy</a>).
@@ -1613,6 +1637,7 @@
     <div class="faqwrap" data-stagger>
       <details open><summary>What is a leave management system?</summary><p>A leave management system (also called leave management software or a leave management app) lets employees request time off, managers approve it, and HR track balances automatically, replacing spreadsheets and email chains. FlexDays does this in one app on mobile and web, connected to timesheets and schedules.</p></details>
       <details><summary>Is there a free leave management system?</summary><p>Yes. FlexDays is a free leave management system for teams of up to 10 employees, with no time limit and no credit card. Every company also gets its first 30 days free at any size. After that it's $2 per employee per month, and you only pay for employees beyond the first 10.</p></details>
+      <details><summary>Do I need to book a demo or talk to sales?</summary><p>No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at <a href="mailto:hello@beanvoid.com">hello@beanvoid.com</a>.</p></details>
       <details><summary>Can it handle different leave types and multi-country holidays?</summary><p>Yes. Annual, sick, WFH, and custom types each with their own rules, and public holidays applied automatically by country and location.</p></details>
       <details><summary>Does it work for large teams?</summary><p>Yes. FlexDays scales to hundreds of employees with multi-level approvals, time reports, and configurable schedules.</p></details>
       <details><summary>Can we bring over our existing leave balances?</summary><p>Yes. Download the balance template, add each employee's email and the days they have left for each leave type, and upload it. FlexDays previews every change before applying it, and if any row has a mistake nothing is changed.</p></details>

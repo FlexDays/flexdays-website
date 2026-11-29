@@ -53,7 +53,7 @@
   </script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"FlexDays","url":"https://www.flexdays.app/","logo":"https://www.flexdays.app/flexdays-logo-512.png"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "FlexDays", "item": "https://www.flexdays.app/"}, {"@type": "ListItem", "position": 2, "name": "Announcements and events", "item": "https://www.flexdays.app/announcements-and-events"}]}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a company announcements app?", "acceptedAnswer": {"@type": "Answer", "text": "It's a single place to share official company news and events with employees, instead of email blasts and group chats. FlexDays includes announcements and events inside the same app people use for leave and timesheets, with push notifications and a shared team calendar."}}, {"@type": "Question", "name": "Can I send an announcement to only one office or team?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Send it to the whole company, or choose any mix of locations, departments, teams and individual people. Only the people in that audience receive it."}}, {"@type": "Question", "name": "Do employees get notified?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Everyone in the audience gets a push notification when a post is published, and it stays in the announcements list and on their team calendar."}}, {"@type": "Question", "name": "Who can post announcements and events?", "acceptedAnswer": {"@type": "Answer", "text": "HR and admins can publish, edit and delete announcements and events. Everyone else can read the posts meant for them."}}, {"@type": "Question", "name": "Can announcements expire?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Set an optional expiry date and the announcement is marked expired after that day. Leave it empty and it never expires."}}, {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for teams of up to 10 employees, with no time limit and no credit card, and every company gets its first 30 days free at any size. After that it's $2 per employee per month, and you only pay for employees beyond the first 10. Announcements and events are included, along with leave, timesheets and time tracking."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a company announcements app?", "acceptedAnswer": {"@type": "Answer", "text": "It's a single place to share official company news and events with employees, instead of email blasts and group chats. FlexDays includes announcements and events inside the same app people use for leave and timesheets, with push notifications and a shared team calendar."}}, {"@type": "Question", "name": "Can I send an announcement to only one office or team?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Send it to the whole company, or choose any mix of locations, departments, teams and individual people. Only the people in that audience receive it."}}, {"@type": "Question", "name": "Do employees get notified?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Everyone in the audience gets a push notification when a post is published, and it stays in the announcements list and on their team calendar."}}, {"@type": "Question", "name": "Who can post announcements and events?", "acceptedAnswer": {"@type": "Answer", "text": "HR and admins can publish, edit and delete announcements and events. Everyone else can read the posts meant for them."}}, {"@type": "Question", "name": "Can announcements expire?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Set an optional expiry date and the announcement is marked expired after that day. Leave it empty and it never expires."}}, {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for teams of up to 10 employees, with no time limit and no credit card, and every company gets its first 30 days free at any size. After that it's $2 per employee per month, and you only pay for employees beyond the first 10. Announcements and events are included, along with leave, timesheets and time tracking."}}, {"@type": "Question", "name": "Do I need to book a demo or talk to sales?", "acceptedAnswer": {"@type": "Answer", "text": "No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com."}}]}</script>
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1173,6 +1173,16 @@
     .lang:hover { color: var(--blue); }
     @media (max-width: 480px) { .nav-right .lang { display: none; } }
     .hook-dot.amber { background: #fff3cd; color: #d97706; }
+    /* ── No demo strip ── */
+    .nodemo { max-width: 860px; margin: 36px auto 0; padding: 28px 32px; border-radius: var(--radius); background: linear-gradient(135deg, #f0f7ff 0%, #ecfbfa 100%); border: 1px solid #d6e8f8; display: flex; align-items: center; gap: 28px; }
+    .nodemo-copy { flex: 1; }
+    .nodemo h3 { font-family: var(--font-display); font-size: 21px; font-weight: 800; color: var(--dark); line-height: 1.3; margin: 0 0 8px; }
+    .nodemo p { font-size: 15px; color: var(--mid); line-height: 1.65; margin: 0 0 14px; }
+    .nodemo-list { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+    .nodemo-list li { display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: var(--dark); }
+    .nodemo-list .icon { width: 16px; height: 16px; color: #06a296; stroke-width: 2.6; flex-shrink: 0; }
+    .nodemo .btn { flex-shrink: 0; white-space: nowrap; }
+    @media (max-width: 760px) { .nodemo { flex-direction: column; align-items: stretch; padding: 24px 20px; gap: 18px; } .nodemo .btn { text-align: center; } }
   </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18601177021"></script>
@@ -1694,6 +1704,7 @@
       <details><summary>Who can post announcements and events?</summary><p>HR and admins can publish, edit and delete announcements and events. Everyone else can read the posts meant for them.</p></details>
       <details><summary>Can announcements expire?</summary><p>Yes. Set an optional expiry date and the announcement is marked expired after that day. Leave it empty and it never expires.</p></details>
       <details><summary>Is it free?</summary><p>Yes, for teams of up to 10 employees, with no time limit and no credit card, and every company gets its first 30 days free at any size. After that it's $2 per employee per month, and you only pay for employees beyond the first 10. Announcements and events are included, along with leave, timesheets and time tracking.</p></details>
+      <details><summary>Do I need to book a demo or talk to sales?</summary><p>No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at <a href="mailto:hello@beanvoid.com">hello@beanvoid.com</a>.</p></details>
     </div>
   </div>
 </section>
@@ -1738,6 +1749,19 @@
           <li>Only pay for employees over 10</li>
         </ul>
       </div>
+    </div>
+    <div class="nodemo reveal">
+      <div class="nodemo-copy">
+        <h3>No demo. No sales call. Just sign up.</h3>
+        <p>You don't need to talk to anyone to start. The price is right here on the page and it's the same for every company, so there's nothing to negotiate. Create your account and you're running in five minutes.</p>
+        <ul class="nodemo-list">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>No demo to book</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>No sales call</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>No quote to request</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Same price for everyone</li>
+        </ul>
+      </div>
+      <a href="https://portal.flexdays.app/register" class="btn btn-primary">Get started free</a>
     </div>
     <div class="paddle-badge reveal">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="4" fill="#1679d7"/><circle cx="12" cy="12" r="4" fill="#fff"/></svg>
