@@ -34,25 +34,186 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "FlexDays",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Web, iOS, Android",
-    "url": "https://www.flexdays.app/",
-    "description": "Affordable HR and leave software for Southeast Asia, with local public holidays built in. First 10 employees free, then $2/month for each one after.",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Your first 10 employees are free" }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.flexdays.app/#organization",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app",
+          "فليكس دايز"
+        ],
+        "url": "https://www.flexdays.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.flexdays.app/flexdays-logo-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "description": "FlexDays is the HR super app for leave management, timesheets, time tracking and company announcements, on Android and the web, with iOS coming soon.",
+        "email": "hello@beanvoid.com",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "support@beanvoid.com",
+            "availableLanguage": [
+              "English",
+              "Arabic"
+            ]
+          }
+        ],
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "beanvoid",
+          "url": "https://www.beanvoid.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "EG"
+          }
+        },
+        "areaServed": "Worldwide",
+        "knowsAbout": [
+          "Leave management",
+          "Timesheets",
+          "Employee time tracking",
+          "HR software",
+          "Public holidays",
+          "Small business HR"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/company/flexdays/",
+          "https://x.com/flexdays"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.flexdays.app/#website",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app"
+        ],
+        "url": "https://www.flexdays.app/",
+        "inLanguage": [
+          "en",
+          "ar"
+        ],
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.flexdays.app/hr-software-southeast-asia#webpage",
+        "url": "https://www.flexdays.app/hr-software-southeast-asia",
+        "name": "HR software for Southeast Asia",
+        "description": "Affordable HR and leave software for Southeast Asia, with local public holidays built in. First 10 employees free, then $2/month for each one after.",
+        "inLanguage": "en",
+        "dateModified": "2026-11-30",
+        "isPartOf": {
+          "@id": "https://www.flexdays.app/#website"
+        },
+        "about": {
+          "@id": "https://www.flexdays.app/#software"
+        },
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        },
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.flexdays.app/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "HR software for Southeast Asia",
+              "item": "https://www.flexdays.app/hr-software-southeast-asia"
+            }
+          ]
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://www.flexdays.app/#software",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app"
+        ],
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "HR software",
+        "operatingSystem": "Web, Android",
+        "url": "https://www.flexdays.app/",
+        "installUrl": "https://portal.flexdays.app/register",
+        "description": "Affordable HR and leave software for Southeast Asia, with local public holidays built in. First 10 employees free, then $2/month for each one after.",
+        "featureList": [
+          "Leave management with automatic balances (annual, sick, WFH and custom leave types)",
+          "Carry-over rules and part-time schedules",
+          "Timesheets connected to leave and working schedules",
+          "One-tap time tracker on projects and tasks, or clock in and out with breaks",
+          "Projects, tasks and billable time",
+          "Time reports (dashboard, summary, detailed, weekly, attendance) with Excel or CSV export",
+          "Working schedules, weekends and shifts per location",
+          "Multi-level approval chains set up by HR without IT",
+          "Automatic public holidays by country and location",
+          "Bulk employee import from Excel",
+          "Leave balance import from a spreadsheet with preview",
+          "Real-time push notifications",
+          "Company events and announcements",
+          "English and Arabic with right-to-left layout"
+        ],
+        "inLanguage": [
+          "en",
+          "ar"
+        ],
+        "isAccessibleForFree": true,
+        "screenshot": [
+          "https://www.flexdays.app/app-home.webp",
+          "https://www.flexdays.app/app-calendar.webp",
+          "https://www.flexdays.app/app-timesheet.webp",
+          "https://www.flexdays.app/portal-calendar.webp"
+        ],
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "Your first 10 employees are free, with no time limit and no credit card",
+            "availability": "https://schema.org/InStock",
+            "url": "https://portal.flexdays.app/register"
+          },
+          {
+            "@type": "Offer",
+            "name": "Per employee",
+            "price": "2",
+            "priceCurrency": "USD",
+            "description": "$2 per employee per month, charged only for employees beyond the first 10. First 30 days free at any company size.",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "2",
+              "priceCurrency": "USD",
+              "unitText": "employee per month",
+              "billingDuration": "P1M"
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "FlexDays",
-    "url": "https://www.flexdays.app/",
-    "logo": "https://www.flexdays.app/flexdays-logo-512.png"
-  }
-  </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a good affordable HR software for small businesses in Southeast Asia?", "acceptedAnswer": {"@type": "Answer", "text": "FlexDays is designed for cost-conscious teams across Southeast Asia. Your first 10 employees are free, and each one after is just $2/month, covering leave, timesheets, and onboarding in one app."}}, {"@type": "Question", "name": "Does it support public holidays for the Philippines, Indonesia, Vietnam and others?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, public holidays are applied automatically by country and location, including the Philippines, Indonesia, Vietnam, Malaysia, Singapore, and Thailand."}}, {"@type": "Question", "name": "How much does FlexDays cost?", "acceptedAnswer": {"@type": "Answer", "text": "Every company gets its first 30 days free, at any size. After that, your first 10 employees are free, then $2 per employee/month for each one after, billed securely in USD via Paddle. No setup fees, cancel anytime."}}, {"@type": "Question", "name": "Do I need to book a demo or talk to sales?", "acceptedAnswer": {"@type": "Answer", "text": "No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com."}}, {"@type": "Question", "name": "Does it work for remote teams across several countries?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with configurable schedules and multi-country holiday support, it suits distributed teams across multiple SEA markets and time zones."}}, {"@type": "Question", "name": "Can we bring over our existing leave balances?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Download the balance template, add each employee's email and the days they have left for each leave type, and upload it. FlexDays previews every change before applying it, and if any row has a mistake nothing is changed."}}]}
   </script>

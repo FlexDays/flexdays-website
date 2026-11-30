@@ -1,6 +1,6 @@
 # FlexDays
 
-> FlexDays is the HR super app: one simple, affordable app for leave management, timesheets, a one-tap time tracker, and company events and announcements, on iOS, Android and the web. Every company gets its first 30 days free at any size; after that, the first 10 employees are free, then $2 per employee per month. FlexDays is live: sign up free at https://portal.flexdays.app/register.
+> FlexDays is the HR super app: one simple, affordable app for leave management, timesheets, a one-tap time tracker, and company events and announcements, on Android and the web, with iOS coming soon. Every company gets its first 30 days free at any size; after that, the first 10 employees are free, then $2 per employee per month. FlexDays is live: sign up free at https://portal.flexdays.app/register.
 
 FlexDays is built for companies that want to replace spreadsheets, email chains, messaging apps and expensive legacy HR systems with one modern app. It sets up in under 5 minutes, needs no IT team, and works for companies of any size, from small teams to 500+ employees. It supports teams in any country, with public holidays and working weeks set automatically by country and location. FlexDays is built by beanvoid, a product studio based in Egypt.
 
@@ -11,11 +11,22 @@ FlexDays is built for companies that want to replace spreadsheets, email chains,
 - Pricing: every company gets its first 30 days free at any size; after that, the first 10 employees are free, with no time limit and no credit card; $2 per employee per month above 10 employees (you only pay for employees over 10); no setup fees; cancel anytime; 14-day refunds
 - Self-serve: no demo, sales call or quote needed; pricing is public and the same for every company, and you can sign up and start on your own in about five minutes
 - Billing: handled securely by Paddle
-- Platforms: native iOS and Android apps plus a full web portal, always in sync
+- Platforms: native Android app (iOS coming soon) plus a full web portal, always in sync
 - Setup: under 5 minutes with a guided 6-step checklist (company, public holidays, working days, leave types, org structure, employee import)
 - Who it's for: HR teams, founders, owners and managers at companies of any size, worldwide, with a focus on Southeast Asia and the Middle East & North Africa (MENA)
 - Made by: beanvoid (https://www.beanvoid.com/)
 - Contact: hello@beanvoid.com (support and privacy: support@beanvoid.com)
+
+## Pricing at a glance
+
+| Company size | Monthly cost after the 30-day free period |
+|---|---|
+| 1 to 10 employees | $0 (free forever) |
+| 25 employees | $30 (15 paid employees x $2) |
+| 50 employees | $80 (40 paid employees x $2) |
+| 100 employees | $180 (90 paid employees x $2) |
+
+All prices in US dollars. No setup fees, no annual contract, cancel anytime, 14-day refunds.
 
 ## Features
 
@@ -31,6 +42,27 @@ FlexDays is built for companies that want to replace spreadsheets, email chains,
 - Smart notifications: real-time push notifications for approvals, balance reminders and team updates
 - Events and announcements: share company news and events with everyone, a location, a department, a team or specific people, with a push notification and a spot on the team calendar
 
+## FlexDays compared with a spreadsheet leave tracker
+
+- Leave balances: a spreadsheet needs manual formulas that drift and break; FlexDays updates balances automatically after every approval
+- Requesting leave: email, WhatsApp or a word in the hallway versus one tap in the mobile app or web portal
+- Approvals: chasing managers versus multi-level approvals with notifications
+- Public holidays: typed in by hand every year versus applied automatically by country and location
+- Who's off: hidden across tabs versus a shared team calendar
+- Timesheets: a separate file to reconcile versus synced with leave and working schedules
+- Cost: a spreadsheet is free but costs hours every month; FlexDays is free for up to 10 employees, then $2 per extra employee per month
+
+## Common questions
+
+- Is FlexDays free? Yes. The first 10 employees are free forever, with no credit card. Every company also gets its first 30 days free at any size.
+- What is a good free leave management app for a small business? FlexDays is free for teams of up to 10 employees and covers leave requests, approvals, balances, timesheets and time tracking on Android and the web, with iOS coming soon.
+- Do I need a demo or a sales call? No. FlexDays is fully self-serve with public pricing; sign up and start in about five minutes.
+- Does FlexDays support Arabic? Yes. The web portal and apps are fully available in English and Arabic, including right-to-left layout.
+- Does FlexDays handle Friday-Saturday work weeks and local holidays? Yes. Working days, weekends and shifts are set per location, and public holidays are applied automatically by country, which suits teams in Saudi Arabia, the UAE, Egypt, Qatar, Kuwait and across Southeast Asia.
+- How long does setup take? Under 5 minutes with a guided 6-step checklist. Employees and existing leave balances can be imported from Excel.
+- Is company data secure? All traffic is encrypted over HTTPS and each company's data is separated inside the database, so one company can never see another's data.
+- Who makes FlexDays? beanvoid, a product studio based in Egypt.
+
 ## Main pages
 
 - [Homepage](https://www.flexdays.app/): overview of FlexDays, features, pricing and sign-up
@@ -38,6 +70,7 @@ FlexDays is built for companies that want to replace spreadsheets, email chains,
 - [Timesheet software](https://www.flexdays.app/timesheet-software): timesheets pre-filled from work schedules, leave and tracked time, with weekly or monthly periods, multi-level approvals and Excel or CSV export
 - [Time tracking software](https://www.flexdays.app/time-tracking-software): a one-tap timer on projects and tasks, or clock in and out with breaks, plus five time reports
 - [Announcements and events](https://www.flexdays.app/announcements-and-events): company news and events sent to chosen locations, departments, teams or people, with push notifications and a spot on the team calendar
+- [FlexDays in Arabic](https://www.flexdays.app/ar/): the Arabic homepage
 - Arabic versions of these three pages: [الجداول الزمنية](https://www.flexdays.app/ar/timesheet-software), [متتبّع الوقت](https://www.flexdays.app/ar/time-tracking-software), [الإعلانات والفعاليات](https://www.flexdays.app/ar/announcements-and-events)
 - [Free HR software for small teams](https://www.flexdays.app/free-hr-software-for-small-teams): the free plan: your first 10 employees are free
 - [HR software for growing companies](https://www.flexdays.app/hr-software-growing-companies): how FlexDays scales from 10 to 500+ employees
@@ -59,6 +92,13 @@ FlexDays is built for companies that want to replace spreadsheets, email chains,
 - [China public holidays 2027](https://www.flexdays.app/blog/china-public-holidays-2027): the 13 statutory holiday days
 - [Saudi Arabia public holidays 2027](https://www.flexdays.app/blog/saudi-arabia-public-holidays-2027): private-sector holidays and expected Eid dates
 - [UAE public holidays 2027](https://www.flexdays.app/blog/uae-public-holidays-2027): official holidays and expected Islamic holiday dates
+- [Egypt public holidays 2027](https://www.flexdays.app/blog/egypt-public-holidays-2027): official Egyptian public holidays and expected Islamic holiday dates
+- [Qatar public holidays 2027](https://www.flexdays.app/blog/qatar-public-holidays-2027): official Qatar holidays and expected Eid dates
+- [Kuwait public holidays 2027](https://www.flexdays.app/blog/kuwait-public-holidays-2027): official Kuwait holidays and expected Islamic holiday dates
+- [Indonesia public holidays 2027](https://www.flexdays.app/blog/indonesia-public-holidays-2027): national holidays and collective leave days (cuti bersama)
+- [India public holidays 2027](https://www.flexdays.app/blog/india-public-holidays-2027): the 17 gazetted central government holidays plus restricted holidays
+- [Vietnam public holidays 2027](https://www.flexdays.app/blog/vietnam-public-holidays-2027): official holidays including Tet
+- [Saudi Arabia public holidays 2027 (Arabic)](https://www.flexdays.app/ar/blog/saudi-arabia-public-holidays-2027): العطلات الرسمية في السعودية 2027
 
 ## Optional
 

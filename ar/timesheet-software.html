@@ -34,24 +34,170 @@
   <meta name="twitter:image" content="https://www.flexdays.app/og-card.png" />
 
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "FlexDays",
-  "applicationCategory": "BusinessApplication",
-  "operatingSystem": "Web, iOS, Android",
-  "inLanguage": "ar",
-  "url": "https://www.flexdays.app/ar/",
-  "description": "برنامج جداول زمنية مرتبط بالإجازات وجداول العمل: ساعات مُعبّأة مسبقًا، وفترات أسبوعية أو شهرية، وموافقات متعددة المستويات، وتصدير إلى Excel. أول 10 موظفين مجانًا.",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD",
-    "description": "أول 10 موظفين مجانًا"
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.flexdays.app/#organization",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app",
+          "فليكس دايز"
+        ],
+        "url": "https://www.flexdays.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.flexdays.app/flexdays-logo-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "description": "FlexDays is the HR super app for leave management, timesheets, time tracking and company announcements, on Android and the web, with iOS coming soon.",
+        "email": "hello@beanvoid.com",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "support@beanvoid.com",
+            "availableLanguage": [
+              "English",
+              "Arabic"
+            ]
+          }
+        ],
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "beanvoid",
+          "url": "https://www.beanvoid.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "EG"
+          }
+        },
+        "areaServed": "Worldwide",
+        "knowsAbout": [
+          "Leave management",
+          "Timesheets",
+          "Employee time tracking",
+          "HR software",
+          "Public holidays",
+          "Small business HR"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/company/flexdays/",
+          "https://x.com/flexdays"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.flexdays.app/#website",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app"
+        ],
+        "url": "https://www.flexdays.app/",
+        "inLanguage": [
+          "en",
+          "ar"
+        ],
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.flexdays.app/ar/timesheet-software#webpage",
+        "url": "https://www.flexdays.app/ar/timesheet-software",
+        "name": "برنامج الجداول الزمنية وتطبيق جداول الموظفين",
+        "description": "برنامج جداول زمنية مرتبط بالإجازات وجداول العمل: ساعات مُعبّأة مسبقًا، وفترات أسبوعية أو شهرية، وموافقات متعددة المستويات، وتصدير إلى Excel. أول 10 موظفين مجانًا.",
+        "inLanguage": "ar",
+        "dateModified": "2026-11-30",
+        "isPartOf": {
+          "@id": "https://www.flexdays.app/#website"
+        },
+        "about": {
+          "@id": "https://www.flexdays.app/#software"
+        },
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://www.flexdays.app/#software",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "فليكس دايز"
+        ],
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "HR software",
+        "operatingSystem": "Web, Android",
+        "url": "https://www.flexdays.app/",
+        "installUrl": "https://portal.flexdays.app/register",
+        "description": "برنامج جداول زمنية مرتبط بالإجازات وجداول العمل: ساعات مُعبّأة مسبقًا، وفترات أسبوعية أو شهرية، وموافقات متعددة المستويات، وتصدير إلى Excel. أول 10 موظفين مجانًا.",
+        "featureList": [
+          "Leave management with automatic balances (annual, sick, WFH and custom leave types)",
+          "Carry-over rules and part-time schedules",
+          "Timesheets connected to leave and working schedules",
+          "One-tap time tracker on projects and tasks, or clock in and out with breaks",
+          "Projects, tasks and billable time",
+          "Time reports (dashboard, summary, detailed, weekly, attendance) with Excel or CSV export",
+          "Working schedules, weekends and shifts per location",
+          "Multi-level approval chains set up by HR without IT",
+          "Automatic public holidays by country and location",
+          "Bulk employee import from Excel",
+          "Leave balance import from a spreadsheet with preview",
+          "Real-time push notifications",
+          "Company events and announcements",
+          "English and Arabic with right-to-left layout"
+        ],
+        "inLanguage": [
+          "en",
+          "ar"
+        ],
+        "isAccessibleForFree": true,
+        "screenshot": [
+          "https://www.flexdays.app/app-home.webp",
+          "https://www.flexdays.app/app-calendar.webp",
+          "https://www.flexdays.app/app-timesheet.webp",
+          "https://www.flexdays.app/portal-calendar.webp"
+        ],
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "أول 10 موظفين مجانًا دون حد زمني ودون بطاقة ائتمان",
+            "availability": "https://schema.org/InStock",
+            "url": "https://portal.flexdays.app/register"
+          },
+          {
+            "@type": "Offer",
+            "name": "Per employee",
+            "price": "2",
+            "priceCurrency": "USD",
+            "description": "2 دولار لكل موظف شهريًا، فقط للموظفين بعد أول 10. أول 30 يومًا مجانًا لأي حجم شركة.",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "2",
+              "priceCurrency": "USD",
+              "unitText": "employee per month",
+              "billingDuration": "P1M"
+            }
+          }
+        ]
+      }
+    ]
   }
-}
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"FlexDays","url":"https://www.flexdays.app/","logo":"https://www.flexdays.app/flexdays-logo-512.png"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "FlexDays", "item": "https://www.flexdays.app/ar/"}, {"@type": "ListItem", "position": 2, "name": "برنامج الجداول الزمنية", "item": "https://www.flexdays.app/ar/timesheet-software"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ar", "mainEntity": [{"@type": "Question", "name": "ما هو برنامج الجداول الزمنية؟", "acceptedAnswer": {"@type": "Answer", "text": "برنامج يسجّل ساعات عمل كل موظف خلال فترة، ويرسلها إلى المدير للموافقة، ويحفظ سجلًا دقيقًا للرواتب والفوترة. يقدّم FlexDays ذلك في تطبيق واحد على الجوال والويب، مرتبط بالإجازات وجداول العمل ومتتبّع الوقت."}}, {"@type": "Question", "name": "هل يوجد تطبيق جداول زمنية مجاني؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم. FlexDays مجاني للفرق حتى 10 موظفين، دون حد زمني ودون بطاقة ائتمان، وتحصل كل شركة على أول 30 يومًا مجانًا مهما كان حجمها. بعد ذلك $2 لكل موظف شهريًا، وتدفع فقط عن الموظفين الزائدين على أول 10."}}, {"@type": "Question", "name": "هل أحتاج إلى حجز عرض توضيحي أو التحدث مع المبيعات؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. يمكنك البدء في FlexDays بنفسك بالكامل. سجّل، واتبع قائمة خطوات الإعداد، وستبدأ العمل خلال خمس دقائق تقريبًا. الأسعار معلنة ونفسها لكل الشركات، فلا عرض سعر لتطلبه ولا شيء للتفاوض عليه. وإن كان لديك أي سؤال، راسلنا على hello@beanvoid.com."}}, {"@type": "Question", "name": "هل يمكن أن تكون الفترات أسبوعية أو شهرية؟", "acceptedAnswer": {"@type": "Answer", "text": "الاثنان. اختر فترات أسبوعية تبدأ في أي يوم، أو شهرية تبدأ في أي يوم من الشهر. وإذا غيّرت الإعداد لاحقًا، يبدأ الجديد بعد انتهاء الفترة الحالية."}}, {"@type": "Question", "name": "كيف تظهر الإجازة في الجدول الزمني؟", "acceptedAnswer": {"@type": "Answer", "text": "عند اعتماد طلب الإجازة، تُعلَّم تلك الأيام كإجازة في الجدول الزمني وتنخفض الساعات المتوقعة. وأنصاف الأيام والعطلات الرسمية تعمل بالطريقة نفسها، فلا يحتاج أحد إلى تعديل يدوي."}}, {"@type": "Question", "name": "من يوافق على الجداول الزمنية؟", "acceptedAnswer": {"@type": "Answer", "text": "تتبع الجداول الزمنية مسار الموافقة المخصّص لكل موظف، بمستوى واحد أو أكثر. يتلقى المعتمِد إشعارًا، فيوافق أو يرفض مع ملاحظة، ويُبلَّغ الموظف بالقرار. ويمكن للموارد البشرية تغيير المعتمِد أو حسم جدول عالق."}}, {"@type": "Question", "name": "هل يمكن تصدير الجداول الزمنية للرواتب؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم. صدّر الجداول الزمنية لأي فترة إلى Excel أو CSV، مع تصفية حسب الحالة إن أردت، وسلّم الملف لقسم الرواتب."}}, {"@type": "Question", "name": "هل يعمل مع متتبّع وقت؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم. في FlexDays متتبّع وقت مدمج بمؤقت بلمسة واحدة وتسجيل للحضور والانصراف. والوقت المسجّل يدخل الجدول الزمني مباشرة في المشروع واليوم الصحيحين."}}]}</script>
   <script>document.documentElement.classList.add('js');</script>
@@ -1721,7 +1867,7 @@
           <tr><td>الموافقات</td><td class="cmp-bad">رسائل بريد وتذكيرات</td><td class="cmp-good">موافقات متعددة المستويات مع إشعارات</td></tr>
           <tr><td>التعديلات المتأخرة</td><td class="cmp-bad">أي شخص يعدّل الشهر الماضي</td><td class="cmp-good">مقفل بعد التقديم أو الاعتماد</td></tr>
           <tr><td>التسليم للرواتب</td><td class="cmp-bad">دمج ملفات وإصلاح معادلات</td><td class="cmp-good">تصدير واحد إلى Excel أو CSV</td></tr>
-          <tr><td>على الجوال</td><td class="cmp-bad">صعب القراءة والتعديل على الهاتف</td><td class="cmp-good">تطبيقات أصلية لـ iOS وAndroid</td></tr>
+          <tr><td>على الجوال</td><td class="cmp-bad">صعب القراءة والتعديل على الهاتف</td><td class="cmp-good">تطبيق Android أصلي الآن، وiOS قريبًا</td></tr>
         </tbody>
       </table>
     </div>

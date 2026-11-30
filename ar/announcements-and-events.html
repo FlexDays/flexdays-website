@@ -34,24 +34,170 @@
   <meta name="twitter:image" content="https://www.flexdays.app/og-card.png" />
 
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "FlexDays",
-  "applicationCategory": "BusinessApplication",
-  "operatingSystem": "Web, iOS, Android",
-  "inLanguage": "ar",
-  "url": "https://www.flexdays.app/ar/",
-  "description": "شارك إعلانات الشركة وفعالياتها مع الشركة كلها أو مع مواقع وأقسام وفرق وأشخاص تختارهم، مع إشعارات فورية. أول 10 موظفين مجانًا.",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD",
-    "description": "أول 10 موظفين مجانًا"
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.flexdays.app/#organization",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app",
+          "فليكس دايز"
+        ],
+        "url": "https://www.flexdays.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.flexdays.app/flexdays-logo-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "description": "FlexDays is the HR super app for leave management, timesheets, time tracking and company announcements, on Android and the web, with iOS coming soon.",
+        "email": "hello@beanvoid.com",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "support@beanvoid.com",
+            "availableLanguage": [
+              "English",
+              "Arabic"
+            ]
+          }
+        ],
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "beanvoid",
+          "url": "https://www.beanvoid.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "EG"
+          }
+        },
+        "areaServed": "Worldwide",
+        "knowsAbout": [
+          "Leave management",
+          "Timesheets",
+          "Employee time tracking",
+          "HR software",
+          "Public holidays",
+          "Small business HR"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/company/flexdays/",
+          "https://x.com/flexdays"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.flexdays.app/#website",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app"
+        ],
+        "url": "https://www.flexdays.app/",
+        "inLanguage": [
+          "en",
+          "ar"
+        ],
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.flexdays.app/ar/announcements-and-events#webpage",
+        "url": "https://www.flexdays.app/ar/announcements-and-events",
+        "name": "تطبيق إعلانات الشركة وفعالياتها",
+        "description": "شارك إعلانات الشركة وفعالياتها مع الشركة كلها أو مع مواقع وأقسام وفرق وأشخاص تختارهم، مع إشعارات فورية. أول 10 موظفين مجانًا.",
+        "inLanguage": "ar",
+        "dateModified": "2026-11-30",
+        "isPartOf": {
+          "@id": "https://www.flexdays.app/#website"
+        },
+        "about": {
+          "@id": "https://www.flexdays.app/#software"
+        },
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://www.flexdays.app/#software",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "فليكس دايز"
+        ],
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "HR software",
+        "operatingSystem": "Web, Android",
+        "url": "https://www.flexdays.app/",
+        "installUrl": "https://portal.flexdays.app/register",
+        "description": "شارك إعلانات الشركة وفعالياتها مع الشركة كلها أو مع مواقع وأقسام وفرق وأشخاص تختارهم، مع إشعارات فورية. أول 10 موظفين مجانًا.",
+        "featureList": [
+          "Leave management with automatic balances (annual, sick, WFH and custom leave types)",
+          "Carry-over rules and part-time schedules",
+          "Timesheets connected to leave and working schedules",
+          "One-tap time tracker on projects and tasks, or clock in and out with breaks",
+          "Projects, tasks and billable time",
+          "Time reports (dashboard, summary, detailed, weekly, attendance) with Excel or CSV export",
+          "Working schedules, weekends and shifts per location",
+          "Multi-level approval chains set up by HR without IT",
+          "Automatic public holidays by country and location",
+          "Bulk employee import from Excel",
+          "Leave balance import from a spreadsheet with preview",
+          "Real-time push notifications",
+          "Company events and announcements",
+          "English and Arabic with right-to-left layout"
+        ],
+        "inLanguage": [
+          "en",
+          "ar"
+        ],
+        "isAccessibleForFree": true,
+        "screenshot": [
+          "https://www.flexdays.app/app-home.webp",
+          "https://www.flexdays.app/app-calendar.webp",
+          "https://www.flexdays.app/app-timesheet.webp",
+          "https://www.flexdays.app/portal-calendar.webp"
+        ],
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "أول 10 موظفين مجانًا دون حد زمني ودون بطاقة ائتمان",
+            "availability": "https://schema.org/InStock",
+            "url": "https://portal.flexdays.app/register"
+          },
+          {
+            "@type": "Offer",
+            "name": "Per employee",
+            "price": "2",
+            "priceCurrency": "USD",
+            "description": "2 دولار لكل موظف شهريًا، فقط للموظفين بعد أول 10. أول 30 يومًا مجانًا لأي حجم شركة.",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "2",
+              "priceCurrency": "USD",
+              "unitText": "employee per month",
+              "billingDuration": "P1M"
+            }
+          }
+        ]
+      }
+    ]
   }
-}
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"FlexDays","url":"https://www.flexdays.app/","logo":"https://www.flexdays.app/flexdays-logo-512.png"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "FlexDays", "item": "https://www.flexdays.app/ar/"}, {"@type": "ListItem", "position": 2, "name": "الإعلانات والفعاليات", "item": "https://www.flexdays.app/ar/announcements-and-events"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ar", "mainEntity": [{"@type": "Question", "name": "ما هو تطبيق إعلانات الشركة؟", "acceptedAnswer": {"@type": "Answer", "text": "مكان واحد لمشاركة أخبار الشركة الرسمية وفعالياتها مع الموظفين، بدل رسائل البريد الجماعية ومجموعات الدردشة. يضم FlexDays الإعلانات والفعاليات داخل التطبيق نفسه الذي يستخدمه الموظفون للإجازات والجداول الزمنية، مع إشعارات فورية وتقويم مشترك للفريق."}}, {"@type": "Question", "name": "هل يمكن إرسال إعلان لمكتب أو فريق واحد فقط؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم. أرسله إلى الشركة كلها، أو اختر أي مزيج من المواقع والأقسام والفرق والأشخاص. ولا يستلمه إلا من في هذا الجمهور."}}, {"@type": "Question", "name": "هل يتلقى الموظفون إشعارًا؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم. يتلقى كل من في الجمهور إشعارًا فوريًا عند نشر المنشور، ويبقى في قائمة الإعلانات وفي تقويم الفريق."}}, {"@type": "Question", "name": "من يمكنه نشر الإعلانات والفعاليات؟", "acceptedAnswer": {"@type": "Answer", "text": "الموارد البشرية والمسؤولون يمكنهم نشر الإعلانات والفعاليات وتعديلها وحذفها. وبقية الموظفين يقرؤون المنشورات الموجّهة إليهم."}}, {"@type": "Question", "name": "هل يمكن أن تنتهي الإعلانات؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم. حدّد تاريخ انتهاء اختياريًا فيُعلَّم الإعلان منتهيًا بعد ذلك اليوم. وإذا تركته فارغًا لا ينتهي أبدًا."}}, {"@type": "Question", "name": "هل هو مجاني؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، للفرق حتى 10 موظفين، دون حد زمني ودون بطاقة ائتمان، وتحصل كل شركة على أول 30 يومًا مجانًا مهما كان حجمها. بعد ذلك $2 لكل موظف شهريًا، وتدفع فقط عن الموظفين الزائدين على أول 10. والإعلانات والفعاليات مشمولة، مع الإجازات والجداول الزمنية وتتبّع الوقت."}}, {"@type": "Question", "name": "هل أحتاج إلى حجز عرض توضيحي أو التحدث مع المبيعات؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. يمكنك البدء في FlexDays بنفسك بالكامل. سجّل، واتبع قائمة خطوات الإعداد، وستبدأ العمل خلال خمس دقائق تقريبًا. الأسعار معلنة ونفسها لكل الشركات، فلا عرض سعر لتطلبه ولا شيء للتفاوض عليه. وإن كان لديك أي سؤال، راسلنا على hello@beanvoid.com."}}]}</script>
   <script>document.documentElement.classList.add('js');</script>
@@ -1640,7 +1786,7 @@
       <div class="feat-card span2 flagship">
         <div class="feat-icon bg-green" aria-hidden="true"><svg class="icon"><use href="#i-bell"/></svg></div>
         <h3>إشعارات فورية عند النشر</h3>
-        <p>يصل كل إعلان وكل فعالية إلى جمهوره كإشعار فوري لحظة نشره، على iOS وAndroid.</p>
+        <p>يصل كل إعلان وكل فعالية إلى جمهوره كإشعار فوري لحظة نشره، على Android الآن وiOS قريبًا.</p>
       </div>
       <div class="feat-card span2 flagship">
         <div class="feat-icon bg-blue" aria-hidden="true"><svg class="icon"><use href="#i-target"/></svg></div>
@@ -1675,7 +1821,7 @@
       <div class="feat-card">
         <div class="feat-icon bg-green" aria-hidden="true"><svg class="icon"><use href="#i-smartphone"/></svg></div>
         <h3>الويب والجوال</h3>
-        <p>انشر واقرأ من بوابة الويب أو من تطبيقي iOS وAndroid.</p>
+        <p>انشر واقرأ من بوابة الويب أو من تطبيق Android، وiOS قريبًا.</p>
       </div>
       <div class="feat-card">
         <div class="feat-icon bg-blue" aria-hidden="true"><svg class="icon"><use href="#i-globe"/></svg></div>

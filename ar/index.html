@@ -38,32 +38,165 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "FlexDays",
-    "alternateName": ["Flex Days", "فليكس دايز"],
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Web, iOS, Android",
-    "url": "https://www.flexdays.app/ar/",
-    "inLanguage": "ar",
-    "description": "FlexDays تطبيق موارد بشرية شامل وحديث، بسيط وسريع، صُمّم للإجازات والجداول الزمنية وتتبّع الوقت بسعر منطقي. أول 10 موظفين مجانًا.",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "أول 10 موظفين مجانًا" }
-  }
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "FlexDays",
-    "alternateName": ["Flex Days", "فليكس دايز"],
-    "url": "https://www.flexdays.app/",
-    "logo": "https://www.flexdays.app/flexdays-logo-512.png",
-    "sameAs": [
-      "https://www.linkedin.com/company/flexdays/",
-      "https://x.com/flexdays"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.flexdays.app/#organization",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app",
+          "فليكس دايز"
+        ],
+        "url": "https://www.flexdays.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.flexdays.app/flexdays-logo-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "description": "FlexDays is the HR super app for leave management, timesheets, time tracking and company announcements, on Android and the web, with iOS coming soon.",
+        "email": "hello@beanvoid.com",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "support@beanvoid.com",
+            "availableLanguage": [
+              "English",
+              "Arabic"
+            ]
+          }
+        ],
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "beanvoid",
+          "url": "https://www.beanvoid.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "EG"
+          }
+        },
+        "areaServed": "Worldwide",
+        "knowsAbout": [
+          "Leave management",
+          "Timesheets",
+          "Employee time tracking",
+          "HR software",
+          "Public holidays",
+          "Small business HR"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/company/flexdays/",
+          "https://x.com/flexdays"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.flexdays.app/#website",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app"
+        ],
+        "url": "https://www.flexdays.app/",
+        "inLanguage": [
+          "en",
+          "ar"
+        ],
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.flexdays.app/ar/#webpage",
+        "url": "https://www.flexdays.app/ar/",
+        "name": "FlexDays",
+        "inLanguage": "ar",
+        "description": "FlexDays تطبيق موارد بشرية شامل وحديث، بسيط وسريع، صُمّم للإجازات والجداول الزمنية وتتبّع الوقت بسعر منطقي. أول 10 موظفين مجانًا.",
+        "isPartOf": {
+          "@id": "https://www.flexdays.app/#website"
+        },
+        "about": {
+          "@id": "https://www.flexdays.app/#software"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://www.flexdays.app/#software",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "فليكس دايز"
+        ],
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "HR software",
+        "operatingSystem": "Web, Android",
+        "url": "https://www.flexdays.app/",
+        "installUrl": "https://portal.flexdays.app/register",
+        "description": "FlexDays تطبيق موارد بشرية شامل وحديث، بسيط وسريع، صُمّم للإجازات والجداول الزمنية وتتبّع الوقت بسعر منطقي. أول 10 موظفين مجانًا.",
+        "featureList": [
+          "Leave management with automatic balances (annual, sick, WFH and custom leave types)",
+          "Carry-over rules and part-time schedules",
+          "Timesheets connected to leave and working schedules",
+          "One-tap time tracker on projects and tasks, or clock in and out with breaks",
+          "Projects, tasks and billable time",
+          "Time reports (dashboard, summary, detailed, weekly, attendance) with Excel or CSV export",
+          "Working schedules, weekends and shifts per location",
+          "Multi-level approval chains set up by HR without IT",
+          "Automatic public holidays by country and location",
+          "Bulk employee import from Excel",
+          "Leave balance import from a spreadsheet with preview",
+          "Real-time push notifications",
+          "Company events and announcements",
+          "English and Arabic with right-to-left layout"
+        ],
+        "inLanguage": [
+          "en",
+          "ar"
+        ],
+        "isAccessibleForFree": true,
+        "screenshot": [
+          "https://www.flexdays.app/app-home.webp",
+          "https://www.flexdays.app/app-calendar.webp",
+          "https://www.flexdays.app/app-timesheet.webp",
+          "https://www.flexdays.app/portal-calendar.webp"
+        ],
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "أول 10 موظفين مجانًا دون حد زمني ودون بطاقة ائتمان",
+            "availability": "https://schema.org/InStock",
+            "url": "https://portal.flexdays.app/register"
+          },
+          {
+            "@type": "Offer",
+            "name": "Per employee",
+            "price": "2",
+            "priceCurrency": "USD",
+            "description": "2 دولار لكل موظف شهريًا، فقط للموظفين بعد أول 10. أول 30 يومًا مجانًا لأي حجم شركة.",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "2",
+              "priceCurrency": "USD",
+              "unitText": "employee per month",
+              "billingDuration": "P1M"
+            }
+          }
+        ]
+      }
     ]
   }
   </script>
+
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل FlexDays مجاني فعلًا؟","acceptedAnswer":{"@type":"Answer","text":"نعم. أول 10 موظفين مجانًا دائمًا، دون حد زمني ودون بطاقة ائتمان. وفوق ذلك تحصل كل شركة على أول 30 يومًا مجانًا مهما كان حجمها، لتجرّب الفرق الأكبر كل شيء قبل الدفع."}},{"@type":"Question","name":"كم التكلفة بعد 10 موظفين؟","acceptedAnswer":{"@type":"Answer","text":"$2 ثابتة لكل موظف شهريًا، وتدفع فقط عن الموظفين الزائدين على أول 10. لا رسوم إعداد، ويمكنك الإلغاء في أي وقت، وتُدار المدفوعات بأمان عبر Paddle مع استرداد خلال 14 يومًا."}},{"@type":"Question","name":"هل أحتاج إلى حجز عرض توضيحي أو التحدث مع المبيعات؟","acceptedAnswer":{"@type":"Answer","text":"لا. يمكنك البدء في FlexDays بنفسك بالكامل. سجّل، واتبع قائمة خطوات الإعداد، وستبدأ العمل خلال خمس دقائق تقريبًا. الأسعار معلنة ونفسها لكل الشركات، فلا عرض سعر لتطلبه ولا شيء للتفاوض عليه. وإن كان لديك أي سؤال، راسلنا على hello@beanvoid.com."}},{"@type":"Question","name":"كم يستغرق الإعداد؟","acceptedAnswer":{"@type":"Answer","text":"تجهز معظم الشركات في أقل من 5 دقائق. قائمة خطوات موجّهة تأخذك خطوة بخطوة عبر العطلات وأيام العمل وأنواع الإجازات والهيكل التنظيمي والموظفين."}},{"@type":"Question","name":"هل يمكننا نقل موظفينا وأرصدة الإجازات الحالية؟","acceptedAnswer":{"@type":"Answer","text":"نعم. استورد جميع موظفيك دفعة واحدة من Excel، ثم ارفع الرصيد المتبقي لكل موظف باستخدام قالب الأرصدة. يعرض FlexDays كل تغيير قبل تطبيقه، وإذا كان في أي صف خطأ فلا يتغيّر شيء."}},{"@type":"Question","name":"هل يدعم العطلات الرسمية في دول مختلفة؟","acceptedAnswer":{"@type":"Answer","text":"نعم. تُطبَّق العطلات الرسمية تلقائيًا حسب الدولة والموقع، فيحصل كل فريق في كل دولة على أيام العطلة الصحيحة، وتبقى الأرصدة والجداول الزمنية دقيقة."}},{"@type":"Question","name":"هل يعمل على الجوال وباللغة العربية؟","acceptedAnswer":{"@type":"Answer","text":"يستخدم المديرون والموارد البشرية بوابة الويب من أي متصفح دون تثبيت أي شيء، وتطبيق Android متاح للموظفين الآن على Google Play، وتطبيق iOS قريبًا على App Store. وFlexDays متاح بالكامل بالعربية والإنجليزية، مع واجهة من اليمين إلى اليسار."}},{"@type":"Question","name":"هل بيانات شركتنا آمنة؟","acceptedAnswer":{"@type":"Answer","text":"نعم. كل الاتصالات مشفّرة عبر HTTPS، وبيانات كل شركة مفصولة داخل قاعدة البيانات نفسها، فلا يمكن لشركة أن ترى بيانات شركة أخرى أبدًا. اقرأ المزيد في صفحة الأمان."}}]}
   </script>
@@ -191,7 +324,7 @@
       position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
       overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
     }
-    #features, #pricing, #faq, #setup, #get-started { scroll-margin-top: 80px; }
+    #features, #compare, #pricing, #faq, #setup, #get-started { scroll-margin-top: 80px; }
 
     /* ── Nav ── */
     nav {
@@ -463,6 +596,21 @@
 
     /* ── Pricing ── */
     .pricing { padding: 96px 0; background: var(--white); }
+    /* ── Spreadsheet vs FlexDays ── */
+    .compare { padding: 96px 0; background: var(--bg); }
+    .compare .container { max-width: 900px; }
+    .cmp-intro { font-size: 16.5px; color: var(--mid); line-height: 1.75; max-width: 720px; margin: 18px auto 0; text-align: center; }
+    .cmp-wrap { margin-top: 40px; overflow-x: auto; border: 1px solid var(--border); border-radius: 16px; background: var(--white); }
+    .cmp-table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 560px; }
+    .cmp-table th { text-align: start; padding: 14px 18px; font-family: var(--font-display); font-size: 14px; background: var(--bg); color: var(--dark); }
+    .cmp-table th.cmp-good { background: var(--blue); color: #fff; }
+    .cmp-table td { padding: 14px 18px; border-top: 1px solid var(--border); vertical-align: top; line-height: 1.5; }
+    .cmp-table td:first-child { font-weight: 700; color: var(--dark); white-space: nowrap; }
+    .cmp-table td.cmp-bad { color: var(--mid); }
+    .cmp-table td.cmp-good { color: var(--dark); background: #f4f9ff; }
+    .cmp-note { margin-top: 22px; font-size: 15px; color: var(--mid); text-align: center; }
+    .cmp-note a { color: var(--blue); }
+    @media (max-width: 600px) { .compare { padding: 64px 0; } .cmp-table { font-size: 14px; } .cmp-table th, .cmp-table td { padding: 12px; } .cmp-table td:first-child { white-space: normal; } }
     /* ── FAQ ── */
     .faq { padding: 96px 0; background: var(--bg); }
     .faq-list { max-width: 760px; margin: 40px auto 0; }
@@ -1604,6 +1752,33 @@
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ── Spreadsheet vs FlexDays ── -->
+<section class="compare" id="compare">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="tag tag-blue">جدول بيانات أم تطبيق</span>
+      <h2 class="section-title mt-sm">جدول البيانات مقابل FlexDays</h2>
+      <p class="cmp-intro">تبدو جداول البيانات مجانية، لكن الفرق تدفع ثمنها من وقتها: تحديث الأرصدة، وملاحقة الموافقات، وإصلاح المعادلات المعطّلة. إليك مقارنة بين جدول البيانات وFlexDays.</p>
+    </div>
+    <div class="cmp-wrap reveal">
+      <table class="cmp-table">
+        <thead><tr><th><span class="sr-only">الميزة</span></th><th>جدول البيانات</th><th class="cmp-good">FlexDays</th></tr></thead>
+        <tbody>
+          <tr><td>أرصدة الإجازات</td><td class="cmp-bad">معادلات يدوية تنحرف وتتعطّل</td><td class="cmp-good">تتحدّث تلقائيًا بعد كل موافقة</td></tr>
+          <tr><td>طلب الإجازة</td><td class="cmp-bad">بريد إلكتروني أو واتساب أو كلمة في الممر</td><td class="cmp-good">بلمسة واحدة في تطبيق الجوال أو بوابة الويب</td></tr>
+          <tr><td>الموافقات</td><td class="cmp-bad">ملاحقة المديرين لانتظار الرد</td><td class="cmp-good">موافقات حسب الفريق وبعدة مستويات مع إشعارات</td></tr>
+          <tr><td>العطلات الرسمية</td><td class="cmp-bad">تُكتب يدويًا كل عام</td><td class="cmp-good">تُطبَّق تلقائيًا حسب الدولة والموقع</td></tr>
+          <tr><td>من في إجازة هذا الأسبوع</td><td class="cmp-bad">مخفيّ بين الأوراق والملفات</td><td class="cmp-good">تقويم مشترك للفريق</td></tr>
+          <tr><td>الجداول الزمنية</td><td class="cmp-bad">ملف منفصل تجب مطابقته</td><td class="cmp-good">متزامنة مع الإجازات وجداول العمل</td></tr>
+          <tr><td>على الجوال</td><td class="cmp-bad">صعب القراءة والتعديل على الهاتف</td><td class="cmp-good">تطبيق Android الآن، وiOS قريبًا</td></tr>
+          <tr><td>التكلفة</td><td class="cmp-bad">مجاني، لكنه يكلّف ساعات كل شهر</td><td class="cmp-good">مجاني حتى 10 موظفين، ثم $2 شهريًا لكل موظف إضافي</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cmp-note">لست مستعدًا للانتقال بعد؟ ابدأ <a href="/free-leave-tracker">بجدول تتبّع الإجازات المجاني</a> (بالإنجليزية)، ثم انتقل إلى FlexDays حين يكبر فريقك.</p>
   </div>
 </section>
 
