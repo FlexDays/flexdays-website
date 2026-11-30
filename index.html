@@ -37,41 +37,152 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "FlexDays",
-    "alternateName": ["Flex Days", "FlexDays app"],
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Web, iOS, Android",
-    "url": "https://www.flexdays.app/",
-    "description": "FlexDays is the modern HR super app, simple, fast, and built for leave, timesheets and time tracking at a price that makes sense. Your first 10 employees are free.",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Your first 10 employees are free" }
-  }
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "FlexDays",
-    "alternateName": ["Flex Days", "FlexDays app"],
-    "url": "https://www.flexdays.app/",
-    "logo": "https://www.flexdays.app/flexdays-logo-512.png",
-    "sameAs": [
-      "https://www.linkedin.com/company/flexdays/",
-      "https://x.com/flexdays"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.flexdays.app/#organization",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app",
+          "فليكس دايز"
+        ],
+        "url": "https://www.flexdays.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.flexdays.app/flexdays-logo-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "description": "FlexDays is the HR super app for leave management, timesheets, time tracking and company announcements, on iOS, Android and the web.",
+        "email": "hello@beanvoid.com",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "support@beanvoid.com",
+            "availableLanguage": [
+              "English",
+              "Arabic"
+            ]
+          }
+        ],
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "beanvoid",
+          "url": "https://www.beanvoid.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "EG"
+          }
+        },
+        "areaServed": "Worldwide",
+        "knowsAbout": [
+          "Leave management",
+          "Timesheets",
+          "Employee time tracking",
+          "HR software",
+          "Public holidays",
+          "Small business HR"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/company/flexdays/",
+          "https://x.com/flexdays"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.flexdays.app/#website",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app"
+        ],
+        "url": "https://www.flexdays.app/",
+        "inLanguage": [
+          "en",
+          "ar"
+        ],
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://www.flexdays.app/#software",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app"
+        ],
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "HR software",
+        "operatingSystem": "Web, iOS, Android",
+        "url": "https://www.flexdays.app/",
+        "installUrl": "https://portal.flexdays.app/register",
+        "description": "FlexDays is the modern HR super app, simple, fast, and built for leave, timesheets and time tracking at a price that makes sense. Your first 10 employees are free.",
+        "featureList": [
+          "Leave management with automatic balances (annual, sick, WFH and custom leave types)",
+          "Carry-over rules and part-time schedules",
+          "Timesheets connected to leave and working schedules",
+          "One-tap time tracker on projects and tasks, or clock in and out with breaks",
+          "Projects, tasks and billable time",
+          "Time reports (dashboard, summary, detailed, weekly, attendance) with Excel or CSV export",
+          "Working schedules, weekends and shifts per location",
+          "Multi-level approval chains set up by HR without IT",
+          "Automatic public holidays by country and location",
+          "Bulk employee import from Excel",
+          "Leave balance import from a spreadsheet with preview",
+          "Real-time push notifications",
+          "Company events and announcements",
+          "English and Arabic with right-to-left layout"
+        ],
+        "inLanguage": [
+          "en",
+          "ar"
+        ],
+        "isAccessibleForFree": true,
+        "screenshot": [
+          "https://www.flexdays.app/app-home.webp",
+          "https://www.flexdays.app/app-calendar.webp",
+          "https://www.flexdays.app/app-timesheet.webp",
+          "https://www.flexdays.app/portal-calendar.webp"
+        ],
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "Your first 10 employees are free, with no time limit and no credit card",
+            "availability": "https://schema.org/InStock",
+            "url": "https://portal.flexdays.app/register"
+          },
+          {
+            "@type": "Offer",
+            "name": "Per employee",
+            "price": "2",
+            "priceCurrency": "USD",
+            "description": "$2 per employee per month, charged only for employees beyond the first 10. First 30 days free at any company size.",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "2",
+              "priceCurrency": "USD",
+              "unitText": "employee per month",
+              "billingDuration": "P1M"
+            }
+          }
+        ]
+      }
     ]
   }
   </script>
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "FlexDays",
-    "alternateName": ["Flex Days", "FlexDays app"],
-    "url": "https://www.flexdays.app/"
-  }
-  </script>
+
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is FlexDays really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your first 10 employees are free forever, with no time limit and no credit card. On top of that, every company gets its first 30 days free at any size, so larger teams can try everything before paying."}},{"@type":"Question","name":"How much does it cost after 10 employees?","acceptedAnswer":{"@type":"Answer","text":"A flat $2 per employee per month, and you only pay for employees beyond the first 10. There are no setup fees, you can cancel anytime, and payments are handled securely by Paddle with 14-day refunds."}},{"@type":"Question","name":"Do I need to book a demo or talk to sales?","acceptedAnswer":{"@type":"Answer","text":"No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com."}},{"@type":"Question","name":"How long does setup take?","acceptedAnswer":{"@type":"Answer","text":"Most companies are ready in under 5 minutes. A guided checklist walks you through holidays, working days, leave types, your org structure and your employees, step by step."}},{"@type":"Question","name":"Can we bring over our existing employees and leave balances?","acceptedAnswer":{"@type":"Answer","text":"Yes. Import all your employees at once from Excel, then upload each person's remaining leave balances with the balance template. FlexDays previews every change before applying it, and if any row has a mistake nothing is changed."}},{"@type":"Question","name":"Does it handle public holidays in different countries?","acceptedAnswer":{"@type":"Answer","text":"Yes. Public holidays are applied automatically by country and location, so teams in different countries each get the right days off, and balances and timesheets stay correct."}},{"@type":"Question","name":"Does it work on mobile and in Arabic?","acceptedAnswer":{"@type":"Answer","text":"Managers and HR use the web portal in any browser, with nothing to install. The iOS and Android apps are arriving this month for employees. FlexDays is fully available in English and Arabic, including right-to-left layout."}},{"@type":"Question","name":"Is our company data secure?","acceptedAnswer":{"@type":"Answer","text":"Yes. All traffic is encrypted over HTTPS, and each company's data is separated inside the database itself, so one company can never see another's data. Read more on our security page."}}]}
   </script>

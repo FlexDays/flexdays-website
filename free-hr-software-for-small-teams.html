@@ -34,25 +34,186 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "FlexDays",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Web, iOS, Android",
-    "url": "https://www.flexdays.app/",
-    "description": "Free HR software for small teams: leave, timesheets and onboarding in one simple app. First 10 employees free, $2 for each one after. Set up in 5 minutes.",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Your first 10 employees are free" }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.flexdays.app/#organization",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app",
+          "فليكس دايز"
+        ],
+        "url": "https://www.flexdays.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.flexdays.app/flexdays-logo-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "description": "FlexDays is the HR super app for leave management, timesheets, time tracking and company announcements, on iOS, Android and the web.",
+        "email": "hello@beanvoid.com",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "support@beanvoid.com",
+            "availableLanguage": [
+              "English",
+              "Arabic"
+            ]
+          }
+        ],
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "beanvoid",
+          "url": "https://www.beanvoid.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "EG"
+          }
+        },
+        "areaServed": "Worldwide",
+        "knowsAbout": [
+          "Leave management",
+          "Timesheets",
+          "Employee time tracking",
+          "HR software",
+          "Public holidays",
+          "Small business HR"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/company/flexdays/",
+          "https://x.com/flexdays"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.flexdays.app/#website",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app"
+        ],
+        "url": "https://www.flexdays.app/",
+        "inLanguage": [
+          "en",
+          "ar"
+        ],
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.flexdays.app/free-hr-software-for-small-teams#webpage",
+        "url": "https://www.flexdays.app/free-hr-software-for-small-teams",
+        "name": "Free HR software for small teams",
+        "description": "Free HR software for small teams: leave, timesheets and onboarding in one simple app. First 10 employees free, $2 for each one after. Set up in 5 minutes.",
+        "inLanguage": "en",
+        "dateModified": "2026-11-30",
+        "isPartOf": {
+          "@id": "https://www.flexdays.app/#website"
+        },
+        "about": {
+          "@id": "https://www.flexdays.app/#software"
+        },
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        },
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.flexdays.app/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Free HR software for small teams",
+              "item": "https://www.flexdays.app/free-hr-software-for-small-teams"
+            }
+          ]
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://www.flexdays.app/#software",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app"
+        ],
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "HR software",
+        "operatingSystem": "Web, iOS, Android",
+        "url": "https://www.flexdays.app/",
+        "installUrl": "https://portal.flexdays.app/register",
+        "description": "Free HR software for small teams: leave, timesheets and onboarding in one simple app. First 10 employees free, $2 for each one after. Set up in 5 minutes.",
+        "featureList": [
+          "Leave management with automatic balances (annual, sick, WFH and custom leave types)",
+          "Carry-over rules and part-time schedules",
+          "Timesheets connected to leave and working schedules",
+          "One-tap time tracker on projects and tasks, or clock in and out with breaks",
+          "Projects, tasks and billable time",
+          "Time reports (dashboard, summary, detailed, weekly, attendance) with Excel or CSV export",
+          "Working schedules, weekends and shifts per location",
+          "Multi-level approval chains set up by HR without IT",
+          "Automatic public holidays by country and location",
+          "Bulk employee import from Excel",
+          "Leave balance import from a spreadsheet with preview",
+          "Real-time push notifications",
+          "Company events and announcements",
+          "English and Arabic with right-to-left layout"
+        ],
+        "inLanguage": [
+          "en",
+          "ar"
+        ],
+        "isAccessibleForFree": true,
+        "screenshot": [
+          "https://www.flexdays.app/app-home.webp",
+          "https://www.flexdays.app/app-calendar.webp",
+          "https://www.flexdays.app/app-timesheet.webp",
+          "https://www.flexdays.app/portal-calendar.webp"
+        ],
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "Your first 10 employees are free, with no time limit and no credit card",
+            "availability": "https://schema.org/InStock",
+            "url": "https://portal.flexdays.app/register"
+          },
+          {
+            "@type": "Offer",
+            "name": "Per employee",
+            "price": "2",
+            "priceCurrency": "USD",
+            "description": "$2 per employee per month, charged only for employees beyond the first 10. First 30 days free at any company size.",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "2",
+              "priceCurrency": "USD",
+              "unitText": "employee per month",
+              "billingDuration": "P1M"
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "FlexDays",
-    "url": "https://www.flexdays.app/",
-    "logo": "https://www.flexdays.app/flexdays-logo-512.png"
-  }
-  </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is FlexDays really free for small teams?","acceptedAnswer":{"@type":"Answer","text":"Yes, your first 10 employees are completely free, with no time limit and no credit card. Above 10, you pay $2 per month only for each employee beyond the first 10."}},{"@type":"Question","name":"What is the best free HR app for a small business?","acceptedAnswer":{"@type":"Answer","text":"FlexDays is built for small businesses that find big HR suites too expensive and complex. It sets up in under 5 minutes and combines leave, timesheets, and onboarding in one place, free up to 10."}},{"@type":"Question","name":"Does it work for larger or growing teams?","acceptedAnswer":{"@type":"Answer","text":"Yes. FlexDays scales from a handful of people to hundreds on the same platform, with multi-level approvals, time reports, and multi-country support."}},{"@type":"Question","name":"How much does it cost after 10 employees?","acceptedAnswer":{"@type":"Answer","text":"Your first 30 days are free at any size. After that, a flat $2 per employee per month, and you only pay for employees beyond the first 10. No setup fees, cancel anytime."}},{"@type":"Question","name":"Do I need to book a demo or talk to sales?","acceptedAnswer":{"@type":"Answer","text":"No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com."}},{"@type":"Question","name":"Can we bring over our existing leave balances?","acceptedAnswer":{"@type":"Answer","text":"Yes. Download the balance template, add each employee's email and the days they have left for each leave type, and upload it. FlexDays previews every change before applying it, and if any row has a mistake nothing is changed."}},{"@type":"Question","name":"What does free HR software include?","acceptedAnswer":{"@type":"Answer","text":"FlexDays includes leave management with automatic balances, timesheets, a one-tap time tracker, working schedules, team approvals, multi-country public holidays, company announcements and employee profiles. All of it is free for up to 10 employees."}},{"@type":"Question","name":"Is there free employee time off and vacation tracking software?","acceptedAnswer":{"@type":"Answer","text":"Yes. FlexDays tracks vacation, sick leave and any other time off for free for up to 10 employees. Employees request time off from the mobile app or web, and balances update automatically."}},{"@type":"Question","name":"Can I manage my staff for free?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can add employees, organise them into departments, teams and locations, set working schedules and approval flows, and import everyone at once from Excel, all free for teams of up to 10."}},{"@type":"Question","name":"Is FlexDays online HR software?","acceptedAnswer":{"@type":"Answer","text":"Yes. FlexDays is cloud-based: managers use the web portal in any browser and employees use the iOS or Android app. There's nothing to install on your own servers."}}]}
   </script>

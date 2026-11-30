@@ -34,24 +34,170 @@
   <meta name="twitter:image" content="https://www.flexdays.app/og-card.png" />
 
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "FlexDays",
-  "applicationCategory": "BusinessApplication",
-  "operatingSystem": "Web, iOS, Android",
-  "inLanguage": "ar",
-  "url": "https://www.flexdays.app/ar/",
-  "description": "تتبّع وقت الموظفين بمؤقت بلمسة واحدة على المشاريع، أو بتسجيل الحضور والانصراف مع الاستراحات. يدخل الوقت إلى الجداول الزمنية والتقارير. أول 10 موظفين مجانًا.",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD",
-    "description": "أول 10 موظفين مجانًا"
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.flexdays.app/#organization",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app",
+          "فليكس دايز"
+        ],
+        "url": "https://www.flexdays.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.flexdays.app/flexdays-logo-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "description": "FlexDays is the HR super app for leave management, timesheets, time tracking and company announcements, on iOS, Android and the web.",
+        "email": "hello@beanvoid.com",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "support@beanvoid.com",
+            "availableLanguage": [
+              "English",
+              "Arabic"
+            ]
+          }
+        ],
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "beanvoid",
+          "url": "https://www.beanvoid.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "EG"
+          }
+        },
+        "areaServed": "Worldwide",
+        "knowsAbout": [
+          "Leave management",
+          "Timesheets",
+          "Employee time tracking",
+          "HR software",
+          "Public holidays",
+          "Small business HR"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/company/flexdays/",
+          "https://x.com/flexdays"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.flexdays.app/#website",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app"
+        ],
+        "url": "https://www.flexdays.app/",
+        "inLanguage": [
+          "en",
+          "ar"
+        ],
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.flexdays.app/ar/time-tracking-software#webpage",
+        "url": "https://www.flexdays.app/ar/time-tracking-software",
+        "name": "برنامج تتبّع الوقت بمؤقت وتسجيل حضور",
+        "description": "تتبّع وقت الموظفين بمؤقت بلمسة واحدة على المشاريع، أو بتسجيل الحضور والانصراف مع الاستراحات. يدخل الوقت إلى الجداول الزمنية والتقارير. أول 10 موظفين مجانًا.",
+        "inLanguage": "ar",
+        "dateModified": "2026-11-30",
+        "isPartOf": {
+          "@id": "https://www.flexdays.app/#website"
+        },
+        "about": {
+          "@id": "https://www.flexdays.app/#software"
+        },
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://www.flexdays.app/#software",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "فليكس دايز"
+        ],
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "HR software",
+        "operatingSystem": "Web, iOS, Android",
+        "url": "https://www.flexdays.app/",
+        "installUrl": "https://portal.flexdays.app/register",
+        "description": "تتبّع وقت الموظفين بمؤقت بلمسة واحدة على المشاريع، أو بتسجيل الحضور والانصراف مع الاستراحات. يدخل الوقت إلى الجداول الزمنية والتقارير. أول 10 موظفين مجانًا.",
+        "featureList": [
+          "Leave management with automatic balances (annual, sick, WFH and custom leave types)",
+          "Carry-over rules and part-time schedules",
+          "Timesheets connected to leave and working schedules",
+          "One-tap time tracker on projects and tasks, or clock in and out with breaks",
+          "Projects, tasks and billable time",
+          "Time reports (dashboard, summary, detailed, weekly, attendance) with Excel or CSV export",
+          "Working schedules, weekends and shifts per location",
+          "Multi-level approval chains set up by HR without IT",
+          "Automatic public holidays by country and location",
+          "Bulk employee import from Excel",
+          "Leave balance import from a spreadsheet with preview",
+          "Real-time push notifications",
+          "Company events and announcements",
+          "English and Arabic with right-to-left layout"
+        ],
+        "inLanguage": [
+          "en",
+          "ar"
+        ],
+        "isAccessibleForFree": true,
+        "screenshot": [
+          "https://www.flexdays.app/app-home.webp",
+          "https://www.flexdays.app/app-calendar.webp",
+          "https://www.flexdays.app/app-timesheet.webp",
+          "https://www.flexdays.app/portal-calendar.webp"
+        ],
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "أول 10 موظفين مجانًا دون حد زمني ودون بطاقة ائتمان",
+            "availability": "https://schema.org/InStock",
+            "url": "https://portal.flexdays.app/register"
+          },
+          {
+            "@type": "Offer",
+            "name": "Per employee",
+            "price": "2",
+            "priceCurrency": "USD",
+            "description": "2 دولار لكل موظف شهريًا، فقط للموظفين بعد أول 10. أول 30 يومًا مجانًا لأي حجم شركة.",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "2",
+              "priceCurrency": "USD",
+              "unitText": "employee per month",
+              "billingDuration": "P1M"
+            }
+          }
+        ]
+      }
+    ]
   }
-}
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"FlexDays","url":"https://www.flexdays.app/","logo":"https://www.flexdays.app/flexdays-logo-512.png"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "FlexDays", "item": "https://www.flexdays.app/ar/"}, {"@type": "ListItem", "position": 2, "name": "برنامج تتبّع الوقت", "item": "https://www.flexdays.app/ar/time-tracking-software"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ar", "mainEntity": [{"@type": "Question", "name": "ما هو برنامج تتبّع الوقت؟", "acceptedAnswer": {"@type": "Answer", "text": "برنامج يسجّل مدة عمل الموظفين وما عملوا عليه، باستخدام مؤقت أو إدخالات يدوية أو تسجيل للحضور والانصراف. ويضيف FlexDays هذا الوقت تلقائيًا إلى الجدول الزمني لكل موظف ويحوّله إلى تقارير حسب المشروع والشخص والفريق."}}, {"@type": "Question", "name": "هل يوجد متتبّع وقت مجاني للموظفين؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم. FlexDays مجاني للفرق حتى 10 موظفين، دون حد زمني ودون بطاقة ائتمان، وتحصل كل شركة على أول 30 يومًا مجانًا مهما كان حجمها. بعد ذلك $2 لكل موظف شهريًا، وتدفع فقط عن الموظفين الزائدين على أول 10."}}, {"@type": "Question", "name": "هل أحتاج إلى حجز عرض توضيحي أو التحدث مع المبيعات؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. يمكنك البدء في FlexDays بنفسك بالكامل. سجّل، واتبع قائمة خطوات الإعداد، وستبدأ العمل خلال خمس دقائق تقريبًا. الأسعار معلنة ونفسها لكل الشركات، فلا عرض سعر لتطلبه ولا شيء للتفاوض عليه. وإن كان لديك أي سؤال، راسلنا على hello@beanvoid.com."}}, {"@type": "Question", "name": "هل يمكن للموظفين تسجيل الحضور والانصراف؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم. في طريقة الحضور والانصراف يسجّل الموظف حضوره عند البدء، ويبدأ الاستراحات وينهيها، ويسجّل انصرافه عند الانتهاء. ويمكنه أيضًا إضافة وقت نسي تسجيله، وتحصل الموارد البشرية على تقرير حضور."}}, {"@type": "Question", "name": "هل يمكن تتبّع الوقت على المشاريع والمهام؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم. في طريقة المهام والمشاريع يشغّل الموظف مؤقتًا أو يضيف وقتًا على مشروع ومهمة، ويحدد إن كان قابلًا للفوترة، ويضيف وصفًا. ويمكن أن تحمل المهام تقديرات للساعات لمقارنة المخطط بالفعلي."}}, {"@type": "Question", "name": "هل يمكن أن تتتبّع الفرق المختلفة وقتها بطرق مختلفة؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم. اختر طريقة افتراضية للشركة، ثم امنح قسمًا طريقته الخاصة، أو غيّرها لموظف واحد، أو استورد عددًا كبيرًا من الموظفين دفعة واحدة من Excel. والتبديل لا يغيّر أي وقت مسجّل."}}, {"@type": "Question", "name": "هل يدخل الوقت المسجّل في الجداول الزمنية؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم. كل مؤقت وكل إدخال يُضاف إلى الجدول الزمني للموظف في اليوم والمشروع الصحيحين، بجانب إجازاته وعطلاته، جاهزًا للتقديم للموافقة."}}, {"@type": "Question", "name": "هل يمكن للمديرين رؤية وقت فريقهم وتصحيحه؟", "acceptedAnswer": {"@type": "Answer", "text": "يرى المديرون وقت الأشخاص والمشاريع التي يتابعونها، بما في ذلك من يسجّل وقته الآن. وإذا سمحت بذلك، يمكنهم أيضًا إضافة وقت الفريق أو تعديله أو حذفه وإيقاف المؤقتات، ويُبلَّغ الموظف في كل مرة."}}]}</script>
   <script>document.documentElement.classList.add('js');</script>

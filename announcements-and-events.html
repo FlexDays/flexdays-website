@@ -35,23 +35,170 @@
   <meta name="twitter:image:alt" content="FlexDays | Less Delays, More FlexDays." />
 
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "FlexDays",
-  "applicationCategory": "BusinessApplication",
-  "operatingSystem": "Web, iOS, Android",
-  "url": "https://www.flexdays.app/",
-  "description": "Share company announcements and events with the whole company or chosen locations, departments, teams and people. Push notifications included. First 10 employees free.",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD",
-    "description": "Your first 10 employees are free"
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.flexdays.app/#organization",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app",
+          "فليكس دايز"
+        ],
+        "url": "https://www.flexdays.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.flexdays.app/flexdays-logo-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "description": "FlexDays is the HR super app for leave management, timesheets, time tracking and company announcements, on iOS, Android and the web.",
+        "email": "hello@beanvoid.com",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "support@beanvoid.com",
+            "availableLanguage": [
+              "English",
+              "Arabic"
+            ]
+          }
+        ],
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "beanvoid",
+          "url": "https://www.beanvoid.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "EG"
+          }
+        },
+        "areaServed": "Worldwide",
+        "knowsAbout": [
+          "Leave management",
+          "Timesheets",
+          "Employee time tracking",
+          "HR software",
+          "Public holidays",
+          "Small business HR"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/company/flexdays/",
+          "https://x.com/flexdays"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.flexdays.app/#website",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app"
+        ],
+        "url": "https://www.flexdays.app/",
+        "inLanguage": [
+          "en",
+          "ar"
+        ],
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.flexdays.app/announcements-and-events#webpage",
+        "url": "https://www.flexdays.app/announcements-and-events",
+        "name": "Company Announcements & Events App",
+        "description": "Share company announcements and events with the whole company or chosen locations, departments, teams and people. Push notifications included. First 10 employees free.",
+        "inLanguage": "en",
+        "dateModified": "2026-11-30",
+        "isPartOf": {
+          "@id": "https://www.flexdays.app/#website"
+        },
+        "about": {
+          "@id": "https://www.flexdays.app/#software"
+        },
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://www.flexdays.app/#software",
+        "name": "FlexDays",
+        "alternateName": [
+          "Flex Days",
+          "FlexDays app"
+        ],
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "HR software",
+        "operatingSystem": "Web, iOS, Android",
+        "url": "https://www.flexdays.app/",
+        "installUrl": "https://portal.flexdays.app/register",
+        "description": "Share company announcements and events with the whole company or chosen locations, departments, teams and people. Push notifications included. First 10 employees free.",
+        "featureList": [
+          "Leave management with automatic balances (annual, sick, WFH and custom leave types)",
+          "Carry-over rules and part-time schedules",
+          "Timesheets connected to leave and working schedules",
+          "One-tap time tracker on projects and tasks, or clock in and out with breaks",
+          "Projects, tasks and billable time",
+          "Time reports (dashboard, summary, detailed, weekly, attendance) with Excel or CSV export",
+          "Working schedules, weekends and shifts per location",
+          "Multi-level approval chains set up by HR without IT",
+          "Automatic public holidays by country and location",
+          "Bulk employee import from Excel",
+          "Leave balance import from a spreadsheet with preview",
+          "Real-time push notifications",
+          "Company events and announcements",
+          "English and Arabic with right-to-left layout"
+        ],
+        "inLanguage": [
+          "en",
+          "ar"
+        ],
+        "isAccessibleForFree": true,
+        "screenshot": [
+          "https://www.flexdays.app/app-home.webp",
+          "https://www.flexdays.app/app-calendar.webp",
+          "https://www.flexdays.app/app-timesheet.webp",
+          "https://www.flexdays.app/portal-calendar.webp"
+        ],
+        "publisher": {
+          "@id": "https://www.flexdays.app/#organization"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "Your first 10 employees are free, with no time limit and no credit card",
+            "availability": "https://schema.org/InStock",
+            "url": "https://portal.flexdays.app/register"
+          },
+          {
+            "@type": "Offer",
+            "name": "Per employee",
+            "price": "2",
+            "priceCurrency": "USD",
+            "description": "$2 per employee per month, charged only for employees beyond the first 10. First 30 days free at any company size.",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "2",
+              "priceCurrency": "USD",
+              "unitText": "employee per month",
+              "billingDuration": "P1M"
+            }
+          }
+        ]
+      }
+    ]
   }
-}
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"FlexDays","url":"https://www.flexdays.app/","logo":"https://www.flexdays.app/flexdays-logo-512.png"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "FlexDays", "item": "https://www.flexdays.app/"}, {"@type": "ListItem", "position": 2, "name": "Announcements and events", "item": "https://www.flexdays.app/announcements-and-events"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a company announcements app?", "acceptedAnswer": {"@type": "Answer", "text": "It's a single place to share official company news and events with employees, instead of email blasts and group chats. FlexDays includes announcements and events inside the same app people use for leave and timesheets, with push notifications and a shared team calendar."}}, {"@type": "Question", "name": "Can I send an announcement to only one office or team?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Send it to the whole company, or choose any mix of locations, departments, teams and individual people. Only the people in that audience receive it."}}, {"@type": "Question", "name": "Do employees get notified?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Everyone in the audience gets a push notification when a post is published, and it stays in the announcements list and on their team calendar."}}, {"@type": "Question", "name": "Who can post announcements and events?", "acceptedAnswer": {"@type": "Answer", "text": "HR and admins can publish, edit and delete announcements and events. Everyone else can read the posts meant for them."}}, {"@type": "Question", "name": "Can announcements expire?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Set an optional expiry date and the announcement is marked expired after that day. Leave it empty and it never expires."}}, {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for teams of up to 10 employees, with no time limit and no credit card, and every company gets its first 30 days free at any size. After that it's $2 per employee per month, and you only pay for employees beyond the first 10. Announcements and events are included, along with leave, timesheets and time tracking."}}, {"@type": "Question", "name": "Do I need to book a demo or talk to sales?", "acceptedAnswer": {"@type": "Answer", "text": "No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com."}}]}</script>
   <script>document.documentElement.classList.add('js');</script>
