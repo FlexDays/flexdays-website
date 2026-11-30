@@ -7,7 +7,7 @@ FlexDays is built for companies that want to replace spreadsheets, email chains,
 ## Key facts
 
 - Product: FlexDays, the HR super app
-- Status: live. Sign up free at https://portal.flexdays.app/register (web portal); the iOS and Android apps are rolling out on the App Store and Google Play
+- Status: live. Sign up free at https://portal.flexdays.app/register (web portal); the Android app is live on Google Play (https://play.google.com/store/apps/details?id=com.flexdays.flexdaysMobile); the iOS app is coming soon to the App Store
 - Pricing: every company gets its first 30 days free at any size; after that, the first 10 employees are free, with no time limit and no credit card; $2 per employee per month above 10 employees (you only pay for employees over 10); no setup fees; cancel anytime; 14-day refunds
 - Self-serve: no demo, sales call or quote needed; pricing is public and the same for every company, and you can sign up and start on your own in about five minutes
 - Billing: handled securely by Paddle

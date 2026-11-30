@@ -780,6 +780,13 @@
       font-size: 13px; color: var(--mid); line-height: 1.7;
     }
     .phone-fallback[style*="block"] { display: flex !important; }
+    /* Store buttons */
+    .store-btns { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .store-btn { display: inline-flex; align-items: center; gap: 10px; min-width: 176px; padding: 9px 18px; border-radius: 12px; background: #000; color: #fff; text-decoration: none; text-align: start; border: 1px solid #000; }
+    .store-btn span { display: flex; flex-direction: column; font-family: var(--font-display); font-weight: 700; font-size: 17px; line-height: 1.15; }
+    .store-btn small { font-family: var(--font-body, inherit); font-weight: 500; font-size: 11px; opacity: .85; }
+    a.store-btn:hover { opacity: .88; }
+    .store-btn-soon { background: transparent; color: var(--mid); border: 1px dashed var(--border); cursor: default; user-select: none; }
     .app-soon { display: inline-block; font-size: 13px; font-weight: 600; color: var(--dark); background: #fff3cd; border-radius: 999px; padding: 6px 14px; }
 
     /* ── Bento feature grid ── */
@@ -1404,7 +1411,7 @@
     <div class="text-center reveal">
       <span class="tag tag-teal">Mobile app + web portal</span>
       <h2 class="section-title mt-sm">One platform,<br />on every screen.</h2>
-      <p class="app-soon mt-sm">The web portal is live now. iOS &amp; Android apps arriving this month.</p>
+      <div class="store-btns"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.flexdays.flexdaysMobile" target="_blank" rel="noopener" aria-label="Get FlexDays on Google Play"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#34A853" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.3 8.5-3.5 3.5 3.5 3.5 3.9-2.2c.9-.5.9-2.1 0-2.6z"/><path fill="#4285F4" d="M3.6 1.8c.3-.1.7-.1 1 .1l12.7 6.6-3.5 3.5z"/><path fill="#EA4335" d="m13.8 12 3.5 3.5-12.7 6.6c-.3.2-.7.2-1 .1z"/></svg><span><small>GET IT ON</small>Google Play</span></a><span class="store-btn store-btn-soon" aria-disabled="true"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-3.9zM13.9 5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Coming soon to the</small>App Store</span></span></div>
       <p class="section-sub mt-sm">Employees and admins alike get both the mobile app and the full web portal. Request leave, log hours, approve, and manage your team from whichever you prefer, always in sync.</p>
     </div>
     <div class="showcase-inner">
@@ -1466,7 +1473,7 @@
           <li>Multi-level approval chains</li>
           <li>Bulk Excel employee import</li>
           <li>Excel leave balance import</li>
-          <li>Mobile app (iOS &amp; Android, arriving this month)</li>
+          <li>Mobile app (Android now, iOS coming soon)</li>
         </ul>
       </div>
       <div class="plan-card featured">
