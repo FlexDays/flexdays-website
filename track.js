@@ -1,5 +1,6 @@
 // FlexDays signup tracking (website only, never the portal).
-// 1. Keeps the ad source (utm_*, gclid, fbclid) for 30 days and adds it to every signup link,
+// 1. Keeps the ad source (utm_*, gclid, fbclid) for 30 days and adds it, plus the page language
+//    (lang=ar or lang=en), to every signup link,
 //    so the portal can save where each company came from.
 // 2. Tells Meta (Lead) and Google Ads (conversion) when someone clicks a signup link.
 (function () {
@@ -34,12 +35,19 @@
   if (hasFresh) save(fresh);
   var source = hasFresh ? fresh : load();
 
+  // The portal picks its language from the phone unless told. Many Arabic readers have
+  // phones set to English, so pass the page's language to the signup form.
+  var PAGE_LANG = (document.documentElement.lang || '').slice(0, 2).toLowerCase();
+
   function addSource(a) {
     try {
       var u = new URL(a.href);
       Object.keys(source).forEach(function (k) {
         if (!u.searchParams.has(k)) u.searchParams.set(k, source[k]);
       });
+      if ((PAGE_LANG === 'ar' || PAGE_LANG === 'en') && !u.searchParams.has('lang')) {
+        u.searchParams.set('lang', PAGE_LANG);
+      }
       a.href = u.toString();
     } catch (e) {}
   }
@@ -51,6 +59,8 @@
   Array.prototype.forEach.call(signupLinks(), addSource);
 
   function reportSignupClick() {
+    // consent.js decides whether the Google and Meta tags may send anything.
+    if (!window.fdConsent || !window.fdConsent.allowed()) return;
     if (window.fbq) window.fbq('track', 'Lead');
     if (window.gtag && GOOGLE_ADS_SEND_TO) window.gtag('event', 'conversion', { send_to: GOOGLE_ADS_SEND_TO });
   }
