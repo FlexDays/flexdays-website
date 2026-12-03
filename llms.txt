@@ -4,6 +4,8 @@
 
 FlexDays is built for companies that want to replace spreadsheets, email chains, messaging apps and expensive legacy HR systems with one modern app. It sets up in under 5 minutes, needs no IT team, and works for companies of any size, from small teams to 500+ employees. It supports teams in any country, with public holidays and working weeks set automatically by country and location. FlexDays is built by beanvoid, a product studio based in Egypt.
 
+Facts on this page were last checked on 4 December 2026. The full text of the main pages is in one file at https://www.flexdays.app/llms-full.txt.
+
 ## Key facts
 
 - Product: FlexDays, the HR super app

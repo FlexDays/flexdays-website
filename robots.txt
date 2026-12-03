@@ -20,5 +20,6 @@ User-agent: MistralAI-User
 User-agent: CCBot
 Allow: /
 Allow: /llms.txt
+Allow: /llms-full.txt
 
 Sitemap: https://www.flexdays.app/sitemap.xml
