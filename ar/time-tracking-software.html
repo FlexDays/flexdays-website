@@ -661,8 +661,8 @@
     .plan-features li.limited::before { content: '~'; color: var(--warn); font-weight: 800; }
     .plan-features:last-child, .plan-features:has(+ .plan-section-label) { margin-bottom: 0; }
     .plan-section-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .6px; color: var(--mid); margin: 18px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
-    .paddle-badge { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 28px; font-size: 12px; color: var(--mid); }
-    .paddle-badge svg { flex-shrink: 0; }
+    .paddle-badge { display: block; text-align: center; margin-top: 28px; font-size: 12px; line-height: 1.6; color: var(--mid); } /* plain text so the sentence wraps on phones */
+    .paddle-badge svg { display: inline-block; vertical-align: -4px; margin-inline-end: 6px; }
     .paddle-badge strong { color: var(--blue); }
 
     /* ── Roadmap ── */
@@ -1013,7 +1013,7 @@
     .onb-steps { display: grid; gap: 22px; }
 
     /* timesheet visual now holds a phone */
-    .ts-visual--shot { display: flex; justify-content: center; }
+    .ts-visual--shot { display: flex; justify-content: center; background: none; padding: 0; } /* phone sits on the section, like the other mockups */
 
     /* mobile + web showcase */
     .showcase { padding: 96px 0; background: var(--bg); }
@@ -1382,7 +1382,8 @@
     .nodemo-list li { display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: var(--dark); }
     .nodemo-list .icon { width: 16px; height: 16px; color: #06a296; stroke-width: 2.6; flex-shrink: 0; }
     .nodemo .btn { flex-shrink: 0; white-space: nowrap; }
-    @media (max-width: 760px) { .nodemo { flex-direction: column; align-items: stretch; padding: 24px 20px; gap: 18px; } .nodemo .btn { text-align: center; } }
+    @media (max-width: 760px) { .nodemo { flex-direction: column; align-items: stretch; padding: 24px 20px; gap: 18px; } .nodemo .btn { text-align: center; justify-content: center; } }
+    @media (max-width:340px){nav .brand-name{display:none}} /* Arabic nav buttons need the room on 320px phones */
   </style>
   <!-- Google Ads tag and Meta Pixel load from consent.js -->
   <script src="/consent.js" defer></script>
@@ -2000,7 +2001,7 @@
 <!-- ── Footer ── -->
 <footer>
   <div class="container">
-    <div class="footer-inner" style="--footer-cols:3">
+    <div class="footer-inner">
       <div class="footer-brand">
         <a href="/ar/" class="brand"><img src="/icon-96.png" alt="" width="48" height="48" /><span class="brand-name">FlexDays</span></a>
         <span class="footer-tagline">"تأخير أقل، مرونة أكثر مع FlexDays."</span>
@@ -2018,18 +2019,27 @@
         <ul class="footer-links">
           <li><a href="#features">المزايا</a></li>
           <li><a href="#pricing">الأسعار</a></li>
-          <li><a href="#faq">الأسئلة الشائعة</a></li>
-          <li><a href="/ar/timesheet-software">الجداول الزمنية</a></li>
-          <li><a href="/ar/time-tracking-software">متتبّع الوقت</a></li>
-          <li><a href="/ar/announcements-and-events">الإعلانات والفعاليات</a></li>
-          <li><a href="/free-leave-tracker">متتبع الإجازات المجاني</a></li>
+          <li><a href="/ar/#faq">الأسئلة الشائعة</a></li>
+          <li><a href="/ar/free-leave-tracker">متتبع الإجازات المجاني</a></li>
           <li><a href="https://portal.flexdays.app/register">إنشاء حساب</a></li>
           <li><a href="https://portal.flexdays.app/login">تسجيل الدخول</a></li>
         </ul>
       </div>
       <div class="footer-col">
+        <p class="footer-heading">الحلول</p>
+        <ul class="footer-links">
+          <li><a href="/ar/leave-management-software">برنامج إدارة الإجازات</a></li>
+          <li><a href="/ar/timesheet-software">الجداول الزمنية</a></li>
+          <li><a href="/ar/time-tracking-software">متتبّع الوقت</a></li>
+          <li><a href="/ar/announcements-and-events">الإعلانات والفعاليات</a></li>
+          <li><a href="/ar/free-hr-software-for-small-teams">برنامج موارد بشرية مجاني</a></li>
+          <li><a href="/ar/hr-software-mena">الشرق الأوسط</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
         <p class="footer-heading">الموارد</p>
         <ul class="footer-links">
+          <li><a href="/ar/blog/">المدونة</a></li>
           <li><a href="/ar/security">الأمان</a></li>
           <li><a href="mailto:hello@beanvoid.com">تواصل معنا</a></li>
           <li><a href="/time-tracking-software" lang="en" hreflang="en">English</a></li>

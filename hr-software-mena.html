@@ -6,6 +6,9 @@
   <title>HR & Leave Software for the Middle East (MENA) | FlexDays</title>
   <meta name="description" content="Affordable HR and leave software for MENA teams, with your local work week and public holidays. First 10 employees free, $2 for each one after." />
   <link rel="canonical" href="https://www.flexdays.app/hr-software-mena" />
+  <link rel="alternate" hreflang="en" href="https://www.flexdays.app/hr-software-mena" />
+  <link rel="alternate" hreflang="ar" href="https://www.flexdays.app/ar/hr-software-mena" />
+  <link rel="alternate" hreflang="x-default" href="https://www.flexdays.app/hr-software-mena" />
 
   <!-- Favicons & app icons -->
   <link rel="icon" href="/favicon.ico?v=2" sizes="any" />
@@ -553,6 +556,8 @@
     /* ── Timesheet ── */
     .timesheet { padding: 96px 0; background: var(--white); }
     .ts-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
+    .ts-inner > * { min-width: 0; } /* lets the phone mockup shrink on narrow screens */
+    .onb-inner > *, .showcase-inner > *, .replace-inner > * { min-width: 0; } /* same fix for the onboarding and showcase mockups */
     .ts-copy > p { color: var(--mid); font-size: 16px; margin-top: 14px; line-height: 1.75; }
     .ts-points { display: grid; gap: 20px; margin-top: 32px; }
     .ts-point { display: flex; gap: 16px; }
@@ -658,8 +663,8 @@
     .plan-features li.limited::before { content: '~'; color: var(--warn); font-weight: 800; }
     .plan-features:last-child { margin-bottom: 0; }
     .plan-section-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .6px; color: var(--mid); margin: 18px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
-    .paddle-badge { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 28px; font-size: 12px; color: var(--mid); }
-    .paddle-badge svg { flex-shrink: 0; }
+    .paddle-badge { display: block; text-align: center; margin-top: 28px; font-size: 12px; line-height: 1.6; color: var(--mid); } /* plain text so the sentence wraps on phones */
+    .paddle-badge svg { display: inline-block; vertical-align: -4px; margin-inline-end: 6px; }
     .paddle-badge strong { color: var(--blue); }
 
     /* ── Roadmap ── */
@@ -1017,7 +1022,7 @@
     .onb-steps { display: grid; gap: 22px; }
 
     /* timesheet visual now holds a phone */
-    .ts-visual--shot { display: flex; justify-content: center; }
+    .ts-visual--shot { display: flex; justify-content: center; background: none; padding: 0; } /* phone sits on the section, like the other mockups */
 
     /* mobile + web showcase */
     .showcase { padding: 96px 0; background: var(--bg); }
@@ -1064,7 +1069,7 @@
     .nodemo-list li { display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: var(--dark); }
     .nodemo-list .icon { width: 16px; height: 16px; color: #06a296; stroke-width: 2.6; flex-shrink: 0; }
     .nodemo .btn { flex-shrink: 0; white-space: nowrap; }
-    @media (max-width: 760px) { .nodemo { flex-direction: column; align-items: stretch; padding: 24px 20px; gap: 18px; } .nodemo .btn { text-align: center; } }
+    @media (max-width: 760px) { .nodemo { flex-direction: column; align-items: stretch; padding: 24px 20px; gap: 18px; } .nodemo .btn { text-align: center; justify-content: center; } }
   </style>
   <!-- Google Ads tag and Meta Pixel load from consent.js -->
   <script src="/consent.js" defer></script>
@@ -1479,7 +1484,7 @@
       <div class="ts-visual ts-visual--shot reveal">
         <div class="phone">
           <div class="phone-screen">
-            <img src="app-timesheet.webp" loading="lazy" decoding="async" alt="FlexDays mobile timesheet showing worked vs expected hours, day breakdown, and project entries" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+            <img src="app-timesheet.webp" width="700" height="1501" loading="lazy" decoding="async" alt="FlexDays mobile timesheet showing worked vs expected hours, day breakdown, and project entries" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
             <div class="phone-fallback">Save the timesheet screenshot as <strong>app-timesheet.png</strong> in the website folder to show it here.</div>
           </div>
         </div>
@@ -1500,7 +1505,7 @@
       <div class="onb-visual reveal">
         <div class="phone">
           <div class="phone-screen">
-            <img src="app-onboarding.webp" loading="lazy" decoding="async" alt="FlexDays workspace setup checklist showing the six onboarding steps and overall progress" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+            <img src="app-onboarding.webp" width="700" height="1514" loading="lazy" decoding="async" alt="FlexDays workspace setup checklist showing the six onboarding steps and overall progress" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
             <div class="phone-fallback">Save the workspace-setup screenshot as <strong>app-onboarding.png</strong> in the website folder to show it here.</div>
           </div>
         </div>
@@ -1567,7 +1572,7 @@
       <div class="onb-visual reveal">
         <div class="phone">
           <div class="phone-screen">
-            <img src="app-home.webp" loading="lazy" decoding="async" alt="FlexDays mobile home screen with next time off, pending approvals, balances, and this week's timesheet" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+            <img src="app-home.webp" width="700" height="1501" loading="lazy" decoding="async" alt="FlexDays mobile home screen with next time off, pending approvals, balances, and this week's timesheet" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
             <div class="phone-fallback">Save the home-screen screenshot as <strong>app-home.png</strong> in the website folder to show it here.</div>
           </div>
         </div>
@@ -1580,7 +1585,7 @@
             <span class="browser-dot" style="background:#28c840"></span>
             <span class="browser-url">portal.flexdays.app/calendar</span>
           </div>
-          <img class="browser-shot" src="portal-calendar.webp?v=2" loading="lazy" decoding="async" alt="FlexDays web portal calendar showing team leave, pending approvals, and holidays for the month" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+          <img class="browser-shot" src="portal-calendar.webp?v=2" width="2000" height="1139" loading="lazy" decoding="async" alt="FlexDays web portal calendar showing team leave, pending approvals, and holidays for the month" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
           <div class="browser-fallback" style="display:none">Save the portal calendar screenshot as <strong>portal-calendar.png</strong> in the website folder to show it here.</div>
         </div>
         <div class="browser reveal">
@@ -1590,7 +1595,7 @@
             <span class="browser-dot" style="background:#28c840"></span>
             <span class="browser-url">portal.flexdays.app/sign-in</span>
           </div>
-          <img class="browser-shot" src="portal-login.webp" loading="lazy" decoding="async" alt="FlexDays web portal sign-in screen with company branding" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+          <img class="browser-shot" src="portal-login.webp" width="1400" height="672" loading="lazy" decoding="async" alt="FlexDays web portal sign-in screen with company branding" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
           <div class="browser-fallback" style="display:none">Save the portal sign-in screenshot as <strong>portal-login.png</strong> in the website folder to show it here.</div>
         </div>
       </div>
@@ -1735,7 +1740,7 @@
           <li><a href="/blog/">Blog</a></li>
           <li><a href="/security">Security</a></li>
           <li><a href="mailto:hello@beanvoid.com">Contact</a></li>
-          <li><a href="/ar/" lang="ar" hreflang="ar">العربية</a></li>
+          <li><a href="/ar/hr-software-mena" lang="ar" hreflang="ar">العربية</a></li>
         </ul>
       </div>
       <div class="footer-col">

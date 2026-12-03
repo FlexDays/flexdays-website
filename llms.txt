@@ -72,6 +72,7 @@ All prices in US dollars. No setup fees, no annual contract, cancel anytime, 14-
 - [Announcements and events](https://www.flexdays.app/announcements-and-events): company news and events sent to chosen locations, departments, teams or people, with push notifications and a spot on the team calendar
 - [FlexDays in Arabic](https://www.flexdays.app/ar/): the Arabic homepage
 - Arabic versions of these three pages: [الجداول الزمنية](https://www.flexdays.app/ar/timesheet-software), [متتبّع الوقت](https://www.flexdays.app/ar/time-tracking-software), [الإعلانات والفعاليات](https://www.flexdays.app/ar/announcements-and-events)
+- Arabic versions of the leave and HR pages: [برنامج إدارة الإجازات](https://www.flexdays.app/ar/leave-management-software), [برنامج موارد بشرية مجاني](https://www.flexdays.app/ar/free-hr-software-for-small-teams), [الموارد البشرية في الشرق الأوسط](https://www.flexdays.app/ar/hr-software-mena), [متتبع الإجازات المجاني](https://www.flexdays.app/ar/free-leave-tracker)
 - [Free HR software for small teams](https://www.flexdays.app/free-hr-software-for-small-teams): the free plan: your first 10 employees are free
 - [HR software for growing companies](https://www.flexdays.app/hr-software-growing-companies): how FlexDays scales from 10 to 500+ employees
 - [HR software for Southeast Asia](https://www.flexdays.app/hr-software-southeast-asia): FlexDays for teams in the Philippines, Indonesia, Vietnam, Malaysia, Singapore and Thailand
@@ -99,6 +100,11 @@ All prices in US dollars. No setup fees, no annual contract, cancel anytime, 14-
 - [India public holidays 2027](https://www.flexdays.app/blog/india-public-holidays-2027): the 17 gazetted central government holidays plus restricted holidays
 - [Vietnam public holidays 2027](https://www.flexdays.app/blog/vietnam-public-holidays-2027): official holidays including Tet
 - [Saudi Arabia public holidays 2027 (Arabic)](https://www.flexdays.app/ar/blog/saudi-arabia-public-holidays-2027): العطلات الرسمية في السعودية 2027
+- [Egypt public holidays 2027 (Arabic)](https://www.flexdays.app/ar/blog/egypt-public-holidays-2027): الإجازات الرسمية في مصر 2027
+- [UAE public holidays 2027 (Arabic)](https://www.flexdays.app/ar/blog/uae-public-holidays-2027): العطلات الرسمية في الإمارات 2027
+- [Qatar public holidays 2027 (Arabic)](https://www.flexdays.app/ar/blog/qatar-public-holidays-2027): العطلات الرسمية في قطر 2027
+- [Kuwait public holidays 2027 (Arabic)](https://www.flexdays.app/ar/blog/kuwait-public-holidays-2027): العطل الرسمية في الكويت 2027
+- [Arabic blog](https://www.flexdays.app/ar/blog/): مدونة FlexDays بالعربية
 
 ## Optional
 

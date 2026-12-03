@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Company Announcements &amp; Events App | FlexDays</title>
-  <meta name="description" content="Share company announcements and events with the whole company or chosen locations, departments, teams and people. Push notifications included. First 10 employees free." />
+  <meta name="description" content="Share company announcements and events with everyone or with chosen locations, departments, teams and people, with push notifications. First 10 employees free." />
   <link rel="canonical" href="https://www.flexdays.app/announcements-and-events" />
   <link rel="alternate" hreflang="en" href="https://www.flexdays.app/announcements-and-events" />
   <link rel="alternate" hreflang="ar" href="https://www.flexdays.app/ar/announcements-and-events" />
@@ -22,7 +22,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="FlexDays" />
   <meta property="og:title" content="Company Announcements &amp; Events App | FlexDays" />
-  <meta property="og:description" content="Share company announcements and events with the whole company or chosen locations, departments, teams and people. Push notifications included. First 10 employees free." />
+  <meta property="og:description" content="Share company announcements and events with everyone or with chosen locations, departments, teams and people, with push notifications. First 10 employees free." />
   <meta property="og:url" content="https://www.flexdays.app/announcements-and-events" />
   <meta property="og:image" content="https://www.flexdays.app/og-card.png" />
   <meta property="og:image:width" content="1200" />
@@ -30,7 +30,7 @@
   <meta property="og:image:alt" content="FlexDays | Less Delays, More FlexDays." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Company Announcements &amp; Events App | FlexDays" />
-  <meta name="twitter:description" content="Share company announcements and events with the whole company or chosen locations, departments, teams and people. Push notifications included. First 10 employees free." />
+  <meta name="twitter:description" content="Share company announcements and events with everyone or with chosen locations, departments, teams and people, with push notifications. First 10 employees free." />
   <meta name="twitter:image" content="https://www.flexdays.app/og-card.png" />
   <meta name="twitter:image:alt" content="FlexDays | Less Delays, More FlexDays." />
 
@@ -649,8 +649,8 @@
     .plan-features li.limited::before { content: '~'; color: var(--warn); font-weight: 800; }
     .plan-features:last-child { margin-bottom: 0; }
     .plan-section-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .6px; color: var(--mid); margin: 18px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
-    .paddle-badge { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 28px; font-size: 12px; color: var(--mid); }
-    .paddle-badge svg { flex-shrink: 0; }
+    .paddle-badge { display: block; text-align: center; margin-top: 28px; font-size: 12px; line-height: 1.6; color: var(--mid); } /* plain text so the sentence wraps on phones */
+    .paddle-badge svg { display: inline-block; vertical-align: -4px; margin-inline-end: 6px; }
     .paddle-badge strong { color: var(--blue); }
 
     /* ── Roadmap ── */
@@ -1001,7 +1001,7 @@
     .onb-steps { display: grid; gap: 22px; }
 
     /* timesheet visual now holds a phone */
-    .ts-visual--shot { display: flex; justify-content: center; }
+    .ts-visual--shot { display: flex; justify-content: center; background: none; padding: 0; } /* phone sits on the section, like the other mockups */
 
     /* mobile + web showcase */
     .showcase { padding: 96px 0; background: var(--bg); }
@@ -1342,7 +1342,7 @@
     .nodemo-list li { display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: var(--dark); }
     .nodemo-list .icon { width: 16px; height: 16px; color: #06a296; stroke-width: 2.6; flex-shrink: 0; }
     .nodemo .btn { flex-shrink: 0; white-space: nowrap; }
-    @media (max-width: 760px) { .nodemo { flex-direction: column; align-items: stretch; padding: 24px 20px; gap: 18px; } .nodemo .btn { text-align: center; } }
+    @media (max-width: 760px) { .nodemo { flex-direction: column; align-items: stretch; padding: 24px 20px; gap: 18px; } .nodemo .btn { text-align: center; justify-content: center; } }
   </style>
   <!-- Google Ads tag and Meta Pixel load from consent.js -->
   <script src="/consent.js" defer></script>

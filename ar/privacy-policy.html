@@ -94,7 +94,7 @@
     .policy table { width:100%; border-collapse:collapse; margin:10px 0 18px; font-size:15px; }
     .policy th { text-align:start; background:var(--bg); padding:10px 12px; font-family:var(--font-display); font-size:14px; border-bottom:1px solid var(--border); }
     .policy td { padding:10px 12px; border-bottom:1px solid #eef1f5; vertical-align:top; color:#33333b; }
-    .policy td:first-child { font-weight:600; white-space:nowrap; }
+    .policy td:first-child { font-weight:600; min-width:9em; } /* Arabic purposes are long: let them wrap */
     .callout { background:#f4f8fd; border-inline-start:4px solid var(--blue); padding:14px 16px; border-radius:8px; margin:14px 0; }
     /* ── Nav sign-in / sign-up ── */
     .btn-signin { background:transparent; color:var(--blue); border:2px solid var(--blue); box-shadow:none; }
@@ -110,6 +110,7 @@
       .cta-short { display:inline; }
     }
     @media (max-width:720px){ .toc ol{ columns:1; } .policy td:first-child{ white-space:normal; } .policy table{ font-size:14px; } }
+    @media (max-width:340px){nav .brand-name{display:none}} /* Arabic nav buttons need the room on 320px phones */
   </style>
   <!-- Google Ads tag and Meta Pixel load from consent.js -->
   <script src="/consent.js" defer></script>
@@ -250,7 +251,7 @@
 
 <footer>
   <div class="container">
-    <div class="footer-inner" style="--footer-cols:3">
+    <div class="footer-inner">
       <div class="footer-brand">
         <a href="/ar/" class="brand"><img src="/icon-96.png" alt="" width="48" height="48" /><span class="brand-name">FlexDays</span></a>
         <span class="footer-tagline">"تأخير أقل، مرونة أكثر مع FlexDays."</span>
@@ -269,17 +270,26 @@
           <li><a href="/ar/#features">المزايا</a></li>
           <li><a href="/ar/#pricing">الأسعار</a></li>
           <li><a href="/ar/#faq">الأسئلة الشائعة</a></li>
-          <li><a href="/ar/timesheet-software">الجداول الزمنية</a></li>
-          <li><a href="/ar/time-tracking-software">متتبّع الوقت</a></li>
-          <li><a href="/ar/announcements-and-events">الإعلانات والفعاليات</a></li>
-          <li><a href="/free-leave-tracker">متتبع الإجازات المجاني</a></li>
+          <li><a href="/ar/free-leave-tracker">متتبع الإجازات المجاني</a></li>
           <li><a href="https://portal.flexdays.app/register">إنشاء حساب</a></li>
           <li><a href="https://portal.flexdays.app/login">تسجيل الدخول</a></li>
         </ul>
       </div>
       <div class="footer-col">
+        <p class="footer-heading">الحلول</p>
+        <ul class="footer-links">
+          <li><a href="/ar/leave-management-software">برنامج إدارة الإجازات</a></li>
+          <li><a href="/ar/timesheet-software">الجداول الزمنية</a></li>
+          <li><a href="/ar/time-tracking-software">متتبّع الوقت</a></li>
+          <li><a href="/ar/announcements-and-events">الإعلانات والفعاليات</a></li>
+          <li><a href="/ar/free-hr-software-for-small-teams">برنامج موارد بشرية مجاني</a></li>
+          <li><a href="/ar/hr-software-mena">الشرق الأوسط</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
         <p class="footer-heading">الموارد</p>
         <ul class="footer-links">
+          <li><a href="/ar/blog/">المدونة</a></li>
           <li><a href="/ar/security">الأمان</a></li>
           <li><a href="mailto:hello@beanvoid.com">تواصل معنا</a></li>
           <li><a href="/privacy-policy" lang="en" hreflang="en">English</a></li>
