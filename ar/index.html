@@ -1704,55 +1704,63 @@
 </section>
 
 <!-- ── Timesheet Deep Dive ── -->
-<section class="timesheet">
+<section class="timesheet tsf">
   <div class="container">
-    <div class="ts-inner">
-      <div class="ts-copy reveal">
+    <div class="tsf-head reveal">
+      <div>
         <span class="tag tag-teal tag--lead">الجداول الزمنية × الإجازات × جدول العمل</span>
         <h2 class="section-title">ثلاثي يعمل معًا<br />فعلًا.</h2>
-        <p>
-          تتعامل معظم أدوات الموارد البشرية مع الجداول الزمنية والإجازات كنظامين منفصلين. أما FlexDays فيربطهما من اليوم الأول، فتبقى بياناتك متسقة دائمًا ولا يضطر فريقك إلى المطابقة يدويًا أبدًا.
-        </p>
-        <div class="ts-points" data-stagger>
-          <div class="ts-point">
-            <div class="ts-num">1</div>
-            <div>
-              <h4>يضبط المسؤول جدول العمل مرة واحدة</h4>
-              <p>حدّد أيام العمل وساعات الورديات لكل موقع، مع إمكانية تخصيصها لموظفين بعينهم، ويعتمد عليها كل ما يليها كمصدر وحيد للحقيقة.</p>
-            </div>
-          </div>
-          <div class="ts-point">
-            <div class="ts-num">2</div>
-            <div>
-              <h4>تُخصم الإجازة من جدول العمل تلقائيًا</h4>
-              <p>تظهر أيام الإجازة المعتمدة فورًا في الجداول الزمنية. بلا تعديلات يدوية، ولا مطابقة على الإطلاق.</p>
-            </div>
-          </div>
-          <div class="ts-point">
-            <div class="ts-num">3</div>
-            <div>
-              <h4>تبقى الأرصدة دقيقة لحظة بلحظة</h4>
-              <p>تتحدّث أرصدة الإجازات لحظة اعتماد الطلب أو إلغائه أو تعديله، محدّثة وصحيحة دائمًا.</p>
-            </div>
-          </div>
-          <div class="ts-point">
-            <div class="ts-num">4</div>
-            <div>
-              <h4>يرى المديرون الصورة كاملة</h4>
-              <p>جداول الفريق وتداخل الإجازات وساعات العمل في عرض واحد موحّد، دون التنقل بين التطبيقات.</p>
-            </div>
-          </div>
-        </div>
       </div>
-      <div class="ts-visual ts-visual--shot reveal">
-        <div class="phone">
-          <div class="phone-screen">
-            <img src="/ar/img/app-timesheet.webp" width="700" height="1501" loading="lazy" decoding="async" alt="الجدول الزمني في تطبيق FlexDays للجوال يعرض الساعات الفعلية مقابل المتوقعة وتفصيل الأيام وقيود المشاريع" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
-            <div class="phone-fallback">لقطة شاشة الجدول الزمني غير متاحة حاليًا.</div>
-          </div>
-        </div>
-      </div>
+      <p>تتعامل معظم أدوات الموارد البشرية مع الجداول الزمنية والإجازات كنظامين منفصلين. أما FlexDays فيربطهما من اليوم الأول، فتبقى بياناتك متسقة دائمًا ولا يضطر فريقك إلى المطابقة يدويًا أبدًا.</p>
     </div>
+    <ol class="tsf-steps" data-reveal="stagger">
+      <li class="tsf-step">
+        <span class="tsf-num" aria-hidden="true">1</span>
+        <h3>يضبط المسؤول جدول العمل مرة واحدة</h3>
+        <p>حدّد أيام العمل وساعات الورديات لكل موقع، مع إمكانية تخصيصها لموظفين بعينهم، ويعتمد عليها كل ما يليها كمصدر وحيد للحقيقة.</p>
+        <div class="tsf-demo">
+          <div class="tsf-label">أسبوع العمل<b>فرع القاهرة</b></div>
+          <div class="tsf-week"><span>ح</span><span>ن</span><span>ث</span><span>ر</span><span>خ</span><span class="off">ج</span><span class="off">س</span></div>
+          <div class="tsf-meta"><span>الساعات</span><b dir="ltr">09:00 – 17:00</b></div>
+          <div class="tsf-meta"><span>في الأسبوع</span><b>40 ساعة</b></div>
+        </div>
+      </li>
+      <li class="tsf-step">
+        <span class="tsf-num" aria-hidden="true">2</span>
+        <h3>تُخصم الإجازة من جدول العمل تلقائيًا</h3>
+        <p>تظهر أيام الإجازة المعتمدة فورًا في الجداول الزمنية. بلا تعديلات يدوية، ولا مطابقة على الإطلاق.</p>
+        <div class="tsf-demo">
+          <div class="tsf-label">ساعات هذا الأسبوع<b>إجازة معتمدة ✓</b></div>
+          <div class="tsf-week"><span>ح</span><span>ن</span><span class="leave">ث</span><span class="leave">ر</span><span>خ</span><span class="off">ج</span><span class="off">س</span></div>
+          <div class="tsf-sum"><div><b>40</b><small>متوقعة</small></div><div class="is-leave"><b dir="ltr">−16</b><small>إجازة</small></div><div class="is-due"><b>24</b><small>للتسجيل</small></div></div>
+        </div>
+      </li>
+      <li class="tsf-step">
+        <span class="tsf-num" aria-hidden="true">3</span>
+        <h3>تبقى الأرصدة دقيقة لحظة بلحظة</h3>
+        <p>تتحدّث أرصدة الإجازات لحظة اعتماد الطلب أو إلغائه أو تعديله، محدّثة وصحيحة دائمًا.</p>
+        <div class="tsf-demo">
+          <div class="tsf-label">الإجازة الاعتيادية<b>منى عبد الله</b></div>
+          <div class="tsf-bal"><strong>13</strong><span>يومًا متبقيًا من 15</span><em dir="ltr">−2</em></div>
+          <div class="tsf-bar" style="--w:86.7%;--from:15;--to:13"><i></i></div>
+          <span class="tsf-live">تم التحديث الآن</span>
+        </div>
+      </li>
+      <li class="tsf-step">
+        <span class="tsf-num" aria-hidden="true">4</span>
+        <h3>يرى المديرون الصورة كاملة</h3>
+        <p>جداول الفريق وتداخل الإجازات وساعات العمل في عرض واحد موحّد، دون التنقل بين التطبيقات.</p>
+        <div class="tsf-demo">
+          <div class="tsf-label">الفريق هذا الأسبوع<b>الهندسة</b></div>
+          <div class="tsf-team">
+            <div class="tsf-row"><span class="tsf-av" aria-hidden="true">مع</span><div class="tsf-week" aria-hidden="true"><span></span><span></span><span class="leave"></span><span class="leave"></span><span></span><span class="off"></span><span class="off"></span></div></div>
+            <div class="tsf-row"><span class="tsf-av b" aria-hidden="true">مح</span><div class="tsf-week" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span class="off"></span><span class="off"></span></div></div>
+            <div class="tsf-row"><span class="tsf-av c" aria-hidden="true">سا</span><div class="tsf-week" aria-hidden="true"><span class="leave"></span><span></span><span></span><span></span><span></span><span class="off"></span><span class="off"></span></div></div>
+          </div>
+          <div class="tsf-legend"><span><i></i>عمل</span><span><i class="l"></i>إجازة</span><span><i class="o"></i>يوم عطلة</span></div>
+        </div>
+      </li>
+    </ol>
   </div>
 </section>
 

@@ -98,12 +98,18 @@
       a.addEventListener('click', function () { report(a.getAttribute('data-ch')); set(false); });
     });
 
-    // Sit above the cookie banner while it is showing.
+    // Sit above the cookie banner and the homepage's phone CTA bar while they show.
     function place() {
+      var lift = 0;
       var bar = document.querySelector('.fd-cc');
-      var shown = bar && bar.style.display !== 'none' && bar.offsetHeight > 0;
-      root.style.bottom = shown ? (bar.getBoundingClientRect().height + 28) + 'px' : '';
+      if (bar && bar.style.display !== 'none' && bar.offsetHeight > 0) lift = bar.getBoundingClientRect().height + 28;
+      var cta = document.querySelector('.m-cta.show');
+      // measured from its resting place: it is still sliding in when the class changes
+      if (cta && cta.offsetHeight > 0) lift = Math.max(lift, (parseFloat(getComputedStyle(cta).bottom) || 0) + cta.offsetHeight + 12);
+      root.style.bottom = lift ? lift + 'px' : '';
     }
+    var cta = document.querySelector('.m-cta');
+    if (cta) new MutationObserver(place).observe(cta, { attributes: true, attributeFilter: ['class'] });
     var watched = null, barObs = new MutationObserver(place);
     function watchBar() {
       var bar = document.querySelector('.fd-cc');

@@ -1661,55 +1661,63 @@
 </section>
 
 <!-- ── Timesheet Deep Dive ── -->
-<section class="timesheet">
+<section class="timesheet tsf">
   <div class="container">
-    <div class="ts-inner">
-      <div class="ts-copy reveal">
+    <div class="tsf-head reveal">
+      <div>
         <span class="tag tag-teal tag--lead">Timesheets × Leave × Schedule</span>
         <h2 class="section-title">The trio that actually<br />works together.</h2>
-        <p>
-          Most HR tools treat timesheets and leave as separate systems. FlexDays connects them from day one, so your data is always consistent and your team never has to reconcile manually.
-        </p>
-        <div class="ts-points" data-stagger>
-          <div class="ts-point">
-            <div class="ts-num">1</div>
-            <div>
-              <h4>Admin configures the schedule once</h4>
-              <p>Set working days and shift hours per location, with overrides for individual employees. Everything downstream uses this as the single source of truth.</p>
-            </div>
-          </div>
-          <div class="ts-point">
-            <div class="ts-num">2</div>
-            <div>
-              <h4>Leave is deducted from the schedule automatically</h4>
-              <p>Approved leave days are reflected immediately in timesheets. No manual adjustments, no reconciliation ever.</p>
-            </div>
-          </div>
-          <div class="ts-point">
-            <div class="ts-num">3</div>
-            <div>
-              <h4>Balances stay accurate in real time</h4>
-              <p>Leave balances update the moment a request is approved, cancelled, or modified, always live, always correct.</p>
-            </div>
-          </div>
-          <div class="ts-point">
-            <div class="ts-num">4</div>
-            <div>
-              <h4>Managers see the full picture</h4>
-              <p>Team schedules, leave overlaps, and working hours in one unified view. No switching between apps.</p>
-            </div>
-          </div>
-        </div>
       </div>
-      <div class="ts-visual ts-visual--shot reveal">
-        <div class="phone">
-          <div class="phone-screen">
-            <img src="app-timesheet.webp" width="700" height="1501" loading="lazy" decoding="async" alt="FlexDays mobile timesheet showing worked vs expected hours, day breakdown, and project entries" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
-            <div class="phone-fallback">Save the timesheet screenshot as <strong>app-timesheet.png</strong> in the website folder to show it here.</div>
-          </div>
-        </div>
-      </div>
+      <p>Most HR tools treat timesheets and leave as separate systems. FlexDays connects them from day one, so your data is always consistent and your team never has to reconcile manually.</p>
     </div>
+    <ol class="tsf-steps" data-reveal="stagger">
+      <li class="tsf-step">
+        <span class="tsf-num" aria-hidden="true">1</span>
+        <h3>Admin configures the schedule once</h3>
+        <p>Working days and shift hours per location, with overrides for individual employees. Everything else follows it.</p>
+        <div class="tsf-demo">
+          <div class="tsf-label">Work week<b>Austin HQ</b></div>
+          <div class="tsf-week"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span class="off">S</span><span class="off">S</span></div>
+          <div class="tsf-meta"><span>Hours</span><b dir="ltr">09:00 – 17:00</b></div>
+          <div class="tsf-meta"><span>Per week</span><b>40h</b></div>
+        </div>
+      </li>
+      <li class="tsf-step">
+        <span class="tsf-num" aria-hidden="true">2</span>
+        <h3>Leave comes off the schedule automatically</h3>
+        <p>Approved leave shows up in the timesheet straight away. No manual adjustments, no reconciliation.</p>
+        <div class="tsf-demo">
+          <div class="tsf-label">This week<b>Leave approved ✓</b></div>
+          <div class="tsf-week"><span>M</span><span>T</span><span class="leave">W</span><span class="leave">T</span><span>F</span><span class="off">S</span><span class="off">S</span></div>
+          <div class="tsf-sum"><div><b>40h</b><small>Expected</small></div><div class="is-leave"><b dir="ltr">−16h</b><small>Leave</small></div><div class="is-due"><b>24h</b><small>To log</small></div></div>
+        </div>
+      </li>
+      <li class="tsf-step">
+        <span class="tsf-num" aria-hidden="true">3</span>
+        <h3>Balances stay accurate in real time</h3>
+        <p>Balances update the moment a request is approved, cancelled or changed.</p>
+        <div class="tsf-demo">
+          <div class="tsf-label">Annual leave<b>Emily Carter</b></div>
+          <div class="tsf-bal"><strong>13</strong><span>of 15 days left</span><em dir="ltr">−2</em></div>
+          <div class="tsf-bar" style="--w:86.7%;--from:15;--to:13"><i></i></div>
+          <span class="tsf-live">Updated just now</span>
+        </div>
+      </li>
+      <li class="tsf-step">
+        <span class="tsf-num" aria-hidden="true">4</span>
+        <h3>Managers see the full picture</h3>
+        <p>Schedules, leave overlaps and working hours for the whole team in one view.</p>
+        <div class="tsf-demo">
+          <div class="tsf-label">Team this week<b>Engineering</b></div>
+          <div class="tsf-team">
+            <div class="tsf-row"><span class="tsf-av" aria-hidden="true">EC</span><div class="tsf-week" aria-hidden="true"><span></span><span></span><span class="leave"></span><span class="leave"></span><span></span><span class="off"></span><span class="off"></span></div></div>
+            <div class="tsf-row"><span class="tsf-av b" aria-hidden="true">MJ</span><div class="tsf-week" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span class="off"></span><span class="off"></span></div></div>
+            <div class="tsf-row"><span class="tsf-av c" aria-hidden="true">OB</span><div class="tsf-week" aria-hidden="true"><span class="leave"></span><span></span><span></span><span></span><span></span><span class="off"></span><span class="off"></span></div></div>
+          </div>
+          <div class="tsf-legend"><span><i></i>Working</span><span><i class="l"></i>Leave</span><span><i class="o"></i>Day off</span></div>
+        </div>
+      </li>
+    </ol>
   </div>
 </section>
 

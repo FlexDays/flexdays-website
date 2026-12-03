@@ -505,7 +505,21 @@
     var target = document.querySelector('main, h1') || document.body;   // move focus back to the top too
     if (target && target.focus) { if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1'); target.focus({ preventScroll: true }); }
   });
-  onScroll(function (y) { topBtn.classList.toggle('show', y > 600); });
+  // Stack above the chat button (contact.js, same corner) so neither hides the other.
+  // The chat button moves up when the phone CTA bar shows, so follow it.
+  function placeTop() {
+    var chat = document.querySelector('.fdc-btn');
+    if (!chat) { topBtn.style.bottom = topBtn.style.insetInlineEnd = ''; return; }
+    var r = chat.getBoundingClientRect();
+    if (!r.height) return;
+    var rtl = getComputedStyle(document.documentElement).direction === 'rtl';
+    var end = rtl ? r.left : window.innerWidth - r.right;
+    topBtn.style.bottom = Math.round(window.innerHeight - r.top + 12) + 'px';
+    topBtn.style.insetInlineEnd = Math.round(end + Math.max(0, (Math.min(r.width, 56) - 44) / 2)) + 'px';
+  }
+  onScroll(function (y) { topBtn.classList.toggle('show', y > 600); if (y > 600) placeTop(); });
+  window.addEventListener('resize', placeTop);
+  document.addEventListener('transitionend', function (e) { if (e.target.classList && e.target.classList.contains('fdc')) placeTop(); });
 
   // ── 13. Scroll steps: the phone shows the step you're on ──────────────
   // <div class="phone-screen" data-steps="a.webp, b.webp, …"> next to N .ts-point steps.

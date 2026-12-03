@@ -437,6 +437,89 @@ html[lang="ar"] .mods-rule span { letter-spacing: 0; }
 .mtile h4 { margin: 0 0 4px; font-size: 16px; font-weight: 700; color: #fff; }
 .mtile p { margin: 0; font-size: 14px; line-height: 1.55; color: #a9b8c9; }
 
+/* ── Homepage "trio" section: four connected steps with coded mini-screens ── */
+.tsf { padding: 96px 0; background: #fff; }
+.tsf-head { display: grid; grid-template-columns: 1.05fr 1fr; gap: 24px 64px; align-items: end; }
+.tsf-head .section-title { margin: 0; }
+.tsf-head p { margin: 0; font-size: 17px; line-height: 1.75; color: var(--mid, #6b6b76); }
+.tsf-steps { list-style: none; margin: 56px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; counter-reset: tsf; }
+.tsf-step {
+  position: relative; display: flex; flex-direction: column;
+  padding: 24px; border-radius: 20px; background: #f7fafd; border: 1px solid #e4ebf3;
+  transition: transform var(--fx-mid) var(--fx-ease), box-shadow var(--fx-mid) var(--fx-ease), border-color var(--fx-mid) var(--fx-ease);
+}
+.tsf-step:hover { transform: translateY(-4px); box-shadow: 0 18px 40px -22px rgba(13,37,63,.35); border-color: #c9dcf0; }
+/* arrow joining each card to the next */
+.tsf-step:not(:last-child)::after {
+  content: ""; position: absolute; top: 40px; inset-inline-end: -17px; z-index: 1;
+  width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 2px solid #bfe3ea;
+  box-shadow: 0 0 0 4px #fff;
+}
+.tsf-num {
+  display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 10px;
+  background: linear-gradient(135deg, #1679d7, #09bccc); color: #fff; font-weight: 800; font-size: 15px;
+  box-shadow: 0 6px 16px rgba(22,121,215,.3);
+}
+.tsf-step h3 { margin: 16px 0 8px; font-family: var(--font-display, inherit); font-size: 17px; line-height: 1.35; font-weight: 700; color: var(--dark, #1e1e24); }
+.tsf-step > p { margin: 0 0 20px; font-size: 14px; line-height: 1.6; color: var(--mid, #6b6b76); }
+/* the mini-screen sits at the bottom of every card, so they line up */
+.tsf-demo {
+  margin-top: auto; padding: 14px; border-radius: 14px; background: #fff; border: 1px solid #e4ebf3;
+  box-shadow: 0 6px 18px -10px rgba(13,37,63,.18); font-size: 12px; color: #4a5568;
+}
+.tsf-label { display: flex; justify-content: space-between; gap: 8px; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #8a94a6; margin-bottom: 10px; }
+html[lang="ar"] .tsf-label { letter-spacing: 0; }
+.tsf-label b { color: #0899a8; font-weight: 700; text-transform: none; letter-spacing: 0; }
+.tsf-week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.tsf-week span {
+  display: grid; place-items: center; height: 30px; border-radius: 7px; font-size: 11px; font-weight: 700;
+  background: #e8f2fd; color: #1679d7;
+}
+.tsf-week .off   { background: #f1f3f6; color: #a0a8b5; }
+.tsf-week .leave { background: #fff4e0; color: #c27803; box-shadow: inset 0 0 0 1px #fcd48a; }
+.tsf-meta { display: flex; justify-content: space-between; gap: 8px; margin-top: 10px; font-size: 11.5px; color: #6b7685; }
+.tsf-meta b { color: var(--dark, #1e1e24); font-weight: 700; }
+.tsf-sum { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 10px; text-align: center; }
+.tsf-sum div { padding: 6px 4px; border-radius: 8px; background: #f7fafd; }
+.tsf-sum b { display: block; font-size: 14px; color: var(--dark, #1e1e24); }
+.tsf-sum small { font-size: 10.5px; color: #8a94a6; }
+.tsf-sum .is-leave b { color: #c27803; }
+.tsf-sum .is-due b { color: #1679d7; }
+.tsf-bal { display: flex; align-items: baseline; gap: 8px; }
+.tsf-bal strong { font-family: var(--font-display, inherit); font-size: 26px; font-weight: 800; color: var(--dark, #1e1e24); }
+.tsf-bal em { margin-inline-start: auto; font-style: normal; font-size: 11.5px; font-weight: 700; color: #c27803; background: #fff4e0; border-radius: 99px; padding: 2px 8px; }
+.tsf-bal span { font-size: 12px; color: #6b7685; }
+.tsf-bar { height: 8px; margin: 10px 0 8px; border-radius: 99px; background: #eef1f5; overflow: hidden; }
+.tsf-bar i { display: block; height: 100%; width: var(--w, 50%); border-radius: inherit; background: linear-gradient(90deg, #1679d7, #09bccc); transform-origin: 0 50%; }
+html[dir="rtl"] .tsf-bar i { transform-origin: 100% 50%; }
+.tsf-live { display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; color: #0f9f6e; font-weight: 600; }
+.tsf-live::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #10b981; box-shadow: 0 0 0 3px rgba(16,185,129,.18); }
+.tsf-team { display: grid; gap: 8px; }
+.tsf-row { display: grid; grid-template-columns: 26px 1fr; gap: 8px; align-items: center; }
+.tsf-av { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-size: 10px; font-weight: 800; color: #fff; background: #1679d7; }
+.tsf-av.b { background: #09a3b4; } .tsf-av.c { background: #7c5cd6; }
+.tsf-row .tsf-week span { height: 20px; font-size: 0; border-radius: 5px; }
+.tsf-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 10px; font-size: 11px; color: #6b7685; }
+.tsf-legend i { display: inline-block; width: 8px; height: 8px; border-radius: 3px; margin-inline-end: 5px; background: #e8f2fd; box-shadow: inset 0 0 0 1px #b9d6f5; }
+.tsf-legend .l { background: #fff4e0; box-shadow: inset 0 0 0 1px #fcd48a; }
+.tsf-legend .o { background: #f1f3f6; box-shadow: inset 0 0 0 1px #dde1e7; }
+/* the balance bar shrinks to its new value once the card is on screen */
+@media (prefers-reduced-motion: no-preference) {
+  .fx .tsf-step .tsf-bar i { transform: scaleX(calc(var(--from, 1) / var(--to, 1))); transition: transform 900ms var(--fx-ease) 500ms; }
+  .fx .tsf-step.is-in .tsf-bar i { transform: none; }
+}
+
+@media (max-width: 1100px) {
+  .tsf-steps { grid-template-columns: repeat(2, 1fr); }
+  .tsf-step:nth-child(2)::after { display: none; }
+}
+@media (max-width: 900px) { .tsf-head { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .tsf { padding: 72px 0; }
+  .tsf-steps { grid-template-columns: 1fr; margin-top: 40px; gap: 16px; }
+  .tsf-step::after { display: none; }
+}
+
 @media (max-width: 1100px) { .mods-grid { grid-template-columns: repeat(2, 1fr); } .mods-tiles { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) {
   .mods.mods { padding: 72px 0 80px; }
