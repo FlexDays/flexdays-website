@@ -1,0 +1,375 @@
+/* ==========================================================================
+   FlexDays: animations & interaction polish
+   Pairs with /js/main.js. Linked on every page.
+
+   Rules this file follows:
+   - Durations 150–400ms, ease-out, nothing bouncy.
+   - Only transform and opacity are animated. The one exception is height on
+     accordions and "show more" blocks, done in JS, because collapsing content
+     needs it.
+   - Nothing is hidden unless main.js has run (it adds `fx` and `js` to <html>),
+     so content stays visible if JS fails.
+   - RTL-safe: logical properties, mirrored slide directions under [dir="rtl"].
+   - prefers-reduced-motion: reduce turns all of it off (bottom of the file).
+   ========================================================================== */
+
+:root {
+  --fx-ease: cubic-bezier(.2, .7, .2, 1);      /* ease-out, no overshoot */
+  --fx-fast: 150ms;
+  --fx-mid: 250ms;
+  --fx-slow: 400ms;
+  --fx-blue: var(--blue, #1679d7);
+}
+
+/* ── Smooth anchor scrolling, clear of the sticky header ── */
+html { scroll-padding-top: 84px; }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+/* ── Scroll progress bar ── */
+.scroll-progress {
+  position: fixed; top: 0; inset-inline: 0; height: 3px; z-index: 1000;
+  background: linear-gradient(90deg, #1679d7, #09bccc 55%, #06bbae);
+  transform-origin: 0 50%; transform: scaleX(var(--p, 0));
+  pointer-events: none;
+}
+[dir="rtl"] .scroll-progress { transform-origin: 100% 50%; }
+
+/* ── Scroll reveal: fade + 16px slide up, once ── */
+@keyframes fx-rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+
+/* data-reveal (and blocks main.js tags on pages without their own reveal) */
+.fx [data-reveal]:not(.is-in) { opacity: 0; }
+.fx [data-reveal].is-in {
+  animation: fx-rise var(--fx-slow) var(--fx-ease) backwards;
+  animation-delay: calc(min(var(--i, 0), 8) * 60ms);
+}
+/* Landing pages ship their own `.reveal` system: same timing as above */
+.js .reveal.in {
+  animation-name: fx-rise;
+  animation-duration: var(--fx-slow);
+  animation-timing-function: var(--fx-ease);
+}
+
+/* ── Header: blur + shadow after 50px; hides on scroll down, returns on scroll up ── */
+html nav { transition: transform 300ms var(--fx-ease); }
+nav.fx-scrolled {
+  background-color: rgba(255,255,255,.86);
+  -webkit-backdrop-filter: saturate(1.4) blur(14px); backdrop-filter: saturate(1.4) blur(14px);
+  box-shadow: 0 6px 24px rgba(13,37,63,.08);
+}
+nav.fx-nav-hide { transform: translateY(-100%); }
+
+/* ── Buttons: hover lift, press feedback ── */
+.btn { transition: transform var(--fx-fast) var(--fx-ease); }
+.btn:hover { transform: translateY(-2px); }
+.btn.btn:active { transform: translateY(0) scale(.97); transition-duration: 100ms; }
+
+/* ── Animated underline on menu and footer links ── */
+.footer-links a, .nav-link { position: relative; }
+.footer-links a::after, .nav-link::after {
+  content: ""; position: absolute; inset-inline: 0; bottom: -3px; height: 1.5px; border-radius: 1px;
+  background: currentColor; transform: scaleX(0); transform-origin: 100% 50%;
+  transition: transform var(--fx-mid) var(--fx-ease);
+}
+.footer-links a:hover::after, .nav-link:hover::after,
+.footer-links a:focus-visible::after, .nav-link:focus-visible::after { transform: scaleX(1); transform-origin: 0 50%; }
+[dir="rtl"] .footer-links a::after, [dir="rtl"] .nav-link::after { transform-origin: 0 50%; }
+[dir="rtl"] .footer-links a:hover::after, [dir="rtl"] .nav-link:hover::after,
+[dir="rtl"] .footer-links a:focus-visible::after, [dir="rtl"] .nav-link:focus-visible::after { transform-origin: 100% 50%; }
+@media (min-width: 1025px) {
+  .nav-menu a { position: relative; }
+  .nav-menu a::after {
+    content: ""; position: absolute; inset-inline: 0; bottom: -6px; height: 2px; border-radius: 2px;
+    background: var(--fx-blue); transform: scaleX(0); transform-origin: 100% 50%;
+    transition: transform var(--fx-mid) var(--fx-ease);
+  }
+  .nav-menu a:hover::after, .nav-menu a:focus-visible::after, .nav-menu a.active::after { transform: scaleX(1); transform-origin: 0 50%; }
+  [dir="rtl"] .nav-menu a::after { transform-origin: 0 50%; }
+  [dir="rtl"] .nav-menu a:hover::after, [dir="rtl"] .nav-menu a:focus-visible::after, [dir="rtl"] .nav-menu a.active::after { transform-origin: 100% 50%; }
+}
+.nav-menu a.active, nav a.active { color: var(--fx-blue); }
+
+/* ── Phone menu: slide-in drawer + backdrop (pages with a .nav-toggle) ── */
+@media (max-width: 1024px) {
+  /* the closed drawer waits just off-screen; clip it sideways so the page never scrolls horizontally */
+  nav:has(.nav-toggle) { overflow-x: clip; }
+  nav .nav-menu.nav-menu {
+    display: flex; position: absolute; top: 100%; inset-inline-start: auto; inset-inline-end: 0;
+    width: min(320px, 86vw); height: calc(100dvh - var(--fx-nav-h, 64px)); overflow-y: auto;
+    border-inline-start: 1px solid var(--border, #e3e8ef);
+    transform: translateX(100%); visibility: hidden;
+    transition: transform 300ms var(--fx-ease), visibility 0s linear 300ms;
+  }
+  [dir="rtl"] nav .nav-menu.nav-menu { transform: translateX(-100%); }
+  nav.menu-open .nav-menu.nav-menu,
+  [dir="rtl"] nav.menu-open .nav-menu.nav-menu { transform: none; visibility: visible; transition: transform 300ms var(--fx-ease); }
+}
+.fx-backdrop {
+  position: fixed; inset: 0; z-index: 99; background: rgba(13,37,63,.38);
+  opacity: 0; visibility: hidden; transition: opacity 300ms var(--fx-ease), visibility 0s linear 300ms;
+}
+.fx-backdrop.show { opacity: 1; visibility: visible; transition: opacity 300ms var(--fx-ease); }
+html.fx-lock, html.fx-lock body { overflow: hidden; }
+
+/* ── Images: lazy ones fade in once loaded ── */
+img.fx-img-wait { opacity: 0; }
+img.fx-img-done { transition: opacity 300ms var(--fx-ease); }
+
+/* ── Pricing-card tilt + cursor spotlight (fine pointers only) ── */
+.tilt { position: relative; transform-style: preserve-3d; }
+.tilt.tilting {
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-4px);
+  transition: transform var(--fx-fast) var(--fx-ease);
+}
+.tilt-spot {
+  position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(22,121,215,.10), transparent 45%);
+  opacity: 0; transition: opacity var(--fx-mid) var(--fx-ease);
+}
+.tilt.tilting .tilt-spot { opacity: 1; }
+
+/* ── Accordions (<details>): rotating icon, fading answer. Height runs in main.js ──
+   Doubled class beats each page's own `details[open] summary::after` rule. */
+.fx-acc.fx-acc summary::after,
+.fx-acc.fx-acc[open] summary::after {
+  content: '+'; display: inline-block;
+  transition: transform 300ms var(--fx-ease);
+}
+.fx-acc.fx-acc.is-open summary::after { transform: rotate(135deg); }
+.fx-acc > :not(summary) { transition: opacity var(--fx-mid) var(--fx-ease), transform 300ms var(--fx-ease); }
+.fx-acc.is-closing > :not(summary),
+.fx-acc.is-opening-start > :not(summary) { opacity: 0; transform: translateY(-6px); }
+.fx-acc:hover { border-color: #b3d4f5; }
+
+/* ── Shared "show more / read more" button ── */
+.fx-more {
+  display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; padding: 8px 0;
+  background: none; border: 0; font: inherit; font-size: 14px; font-weight: 700; color: var(--fx-blue); cursor: pointer;
+}
+.fx-more::after { content: "\203A"; font-size: 18px; line-height: 1; transform: rotate(90deg); transition: transform var(--fx-mid) var(--fx-ease); }
+.fx-more[aria-expanded="true"]::after { transform: rotate(-90deg); }
+.fx-more:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Visible focus for everything this file adds */
+.fx-more:focus-visible, .fx-fh:focus-visible, .fx-toc-btn:focus-visible, .fx-top:focus-visible,
+.fx-otp-pill:focus-visible, .fx-tab:focus-visible, .nav-toggle:focus-visible {
+  outline: 2px solid var(--fx-blue); outline-offset: 3px; border-radius: 6px;
+}
+
+/* Plan feature list: first 5 + "See all" */
+.fx-collapsed > .fx-x { display: none; }
+
+/* Feature grid on phones: 6 cards + "Show N more" */
+.fx-more-grid { display: none; }
+@media (max-width: 720px) {
+  .fx-clip > .fx-x { display: none; }
+  .fx-more-grid {
+    display: flex; justify-content: center; width: 100%; margin-top: 18px; padding: 14px;
+    border: 1px solid var(--border, #e3e8ef); border-radius: 12px; background: #fff;
+  }
+}
+
+/* data-collapse: long paragraphs clamp to N lines with a fade, "Read more" opens them */
+.fx-clamped { max-height: var(--fx-clamp-h); overflow: hidden;
+  -webkit-mask-image: linear-gradient(#000 55%, transparent); mask-image: linear-gradient(#000 55%, transparent); }
+
+/* Footer columns become dropdowns on phones */
+.fx-fh { all: unset; font: inherit; color: inherit; letter-spacing: inherit; text-transform: inherit; }
+@media (max-width: 720px) {
+  footer .footer-inner { grid-template-columns: 1fr; gap: 0; }
+  footer .footer-brand { margin-bottom: 24px; }
+  .fx-fcol { border-top: 1px solid rgba(255,255,255,.1); }
+  .fx-fcol:last-child { border-bottom: 1px solid rgba(255,255,255,.1); }
+  .fx-fcol .footer-heading { margin: 0; }
+  .fx-fh { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 16px 0; cursor: pointer; box-sizing: border-box; }
+  .fx-fh::after { content: "+"; font-size: 20px; font-weight: 400; transition: transform 300ms var(--fx-ease); }
+  .fx-fcol.open .fx-fh::after { transform: rotate(135deg); }
+  .fx-fcol:not(.open) .footer-links { display: none; }
+  .fx-fcol .footer-links { padding-bottom: 18px; }
+}
+
+/* Table of contents: collapsible, plus a floating "On this page" menu */
+.fx-toc-btn {
+  all: unset; display: flex; justify-content: space-between; align-items: center; width: 100%;
+  font-weight: 700; cursor: pointer; margin-bottom: 6px; box-sizing: border-box;
+}
+.fx-toc-btn::after { content: "+"; font-size: 20px; color: var(--fx-blue); transform: rotate(135deg); transition: transform 300ms var(--fx-ease); }
+.fx-toc.closed .fx-toc-btn { margin-bottom: 0; }
+.fx-toc.closed .fx-toc-btn::after { transform: none; }
+.fx-toc.closed > ol, .fx-toc.closed > ul { display: none; }
+.fx-otp {
+  position: fixed; inset-inline-start: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 95;
+  opacity: 0; transform: translateY(12px); pointer-events: none;
+  transition: opacity var(--fx-mid) var(--fx-ease), transform 300ms var(--fx-ease);
+}
+.fx-otp.show { opacity: 1; transform: none; pointer-events: auto; }
+.fx-otp-pill {
+  display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 999px;
+  border: 1px solid rgba(13,37,63,.1); background: #fff; color: #0d253f;
+  font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; box-shadow: 0 10px 30px rgba(13,37,63,.16);
+}
+.fx-otp-pill::before {
+  content: ""; width: 14px; height: 10px; background-repeat: no-repeat;
+  background-image: linear-gradient(currentColor 0 0), linear-gradient(currentColor 0 0), linear-gradient(currentColor 0 0);
+  background-size: 100% 2px, 70% 2px, 85% 2px; background-position: left top, left center, left bottom;
+}
+[dir="rtl"] .fx-otp-pill::before { background-position: right top, right center, right bottom; }
+.fx-otp-panel {
+  position: absolute; bottom: calc(100% + 10px); inset-inline-start: 0;
+  width: min(340px, calc(100vw - 32px)); max-height: min(60vh, 460px); overflow: auto; padding: 8px;
+  background: #fff; border: 1px solid rgba(13,37,63,.1); border-radius: 14px; box-shadow: 0 20px 50px rgba(13,37,63,.2);
+  opacity: 0; transform: translateY(8px) scale(.98); visibility: hidden;
+  transition: opacity var(--fx-fast) var(--fx-ease), transform var(--fx-mid) var(--fx-ease), visibility 0s linear var(--fx-mid);
+}
+.fx-otp.open .fx-otp-panel { opacity: 1; transform: none; visibility: visible; transition: opacity var(--fx-fast) var(--fx-ease), transform var(--fx-mid) var(--fx-ease); }
+.fx-otp-panel a { display: block; padding: 9px 12px; border-radius: 9px; color: #42526b; text-decoration: none; font-size: 14px; line-height: 1.4; }
+.fx-otp-panel a:hover { background: #f2f7fd; color: #0d253f; }
+.fx-otp-panel a.active { background: #eaf3fd; color: var(--fx-blue); font-weight: 700; }
+
+/* Back to top (fades in after 600px) */
+.fx-top {
+  position: fixed; inset-inline-end: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 95;
+  width: 44px; height: 44px; padding: 0; border-radius: 50%; border: 1px solid rgba(13,37,63,.1);
+  background: #fff; color: var(--fx-blue); cursor: pointer; display: grid; place-items: center;
+  box-shadow: 0 10px 30px rgba(13,37,63,.16); opacity: 0; transform: translateY(12px); pointer-events: none;
+  transition: opacity var(--fx-mid) var(--fx-ease), transform 300ms var(--fx-ease);
+}
+.fx-top.show { opacity: 1; transform: none; pointer-events: auto; }
+.fx-top:hover { background: #f2f7fd; }
+.fx-top svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+/* sit above the homepage phone CTA while it is showing */
+body:has(.m-cta.show) .fx-top { bottom: calc(84px + env(safe-area-inset-bottom)); }
+
+/* data-tabs */
+.fx-tablist { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; border-bottom: 1px solid var(--border, #e3e8ef); }
+.fx-tab {
+  position: relative; padding: 10px 14px; background: none; border: 0; font: inherit; font-weight: 700; font-size: 14px;
+  color: var(--mid, #5b6b80); cursor: pointer;
+}
+.fx-tab::after {
+  content: ""; position: absolute; inset-inline: 10px; bottom: -1px; height: 2px; background: var(--fx-blue);
+  transform: scaleX(0); transition: transform var(--fx-mid) var(--fx-ease);
+}
+.fx-tab[aria-selected="true"] { color: var(--fx-blue); }
+.fx-tab[aria-selected="true"]::after { transform: scaleX(1); }
+.fx-tabpanel:not([hidden]) { animation: fx-rise var(--fx-mid) var(--fx-ease); }
+
+/* ── Hero product shot: polish ── */
+.hero-shot.hero-shot { isolation: isolate; }
+.hero-shot.hero-shot::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  inset: 6% 4% -4%;
+  background:
+    radial-gradient(48% 60% at 30% 55%, rgba(9,188,204,.22), transparent 70%),
+    radial-gradient(52% 62% at 72% 45%, rgba(22,121,215,.20), transparent 70%);
+  filter: blur(40px);
+}
+.hero-shot.hero-shot .browser-win {
+  border: 1px solid rgba(13,37,63,.09);
+  box-shadow: 0 1px 0 rgba(255,255,255,.8) inset, 0 40px 90px -30px rgba(16,42,77,.35), 0 12px 30px rgba(16,42,77,.08);
+}
+.hero-shot.hero-shot .browser-bar { direction: ltr; background: linear-gradient(#fcfdfe, #f6f8fa); }
+.hero-shot.hero-shot .browser-bar i { box-shadow: inset 0 0 0 .5px rgba(0,0,0,.12); }
+.hero-shot.hero-shot .phone {
+  box-shadow: 0 40px 70px -24px rgba(16,42,77,.45), 0 14px 30px rgba(16,42,77,.16), inset 0 0 0 1px rgba(255,255,255,.14);
+}
+
+/* ── Scroll-linked movement (tied to scroll position, not time) ──
+   Browsers without scroll-driven animations show the static layout. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .hero-shot { perspective: 1400px; }
+    .hero-shot .browser-win {
+      transform-origin: 50% 100%;
+      animation: fx-flatten linear both;
+      animation-timeline: scroll(root); animation-range: 0 60vh;
+    }
+    .hero-shot .phone {
+      animation: fx-drift-fast linear both;
+      animation-timeline: view(); animation-range: cover 0% cover 100%;
+    }
+    .onb-visual .phone, .ts-visual .phone {
+      animation: fx-drift linear both;
+      animation-timeline: view(); animation-range: cover 0% cover 100%;
+    }
+    .showcase .browser { overflow: hidden; }
+    .showcase .browser-shot {
+      transform-origin: 50% 0;
+      animation: fx-zoom-out linear both;
+      animation-timeline: view(); animation-range: entry 0% cover 50%;
+    }
+    /* Setup steps: a line grows from each number to the next; numbers light up as you reach them */
+    .onb-steps .ts-point { position: relative; }
+    .onb-steps .ts-point:not(:last-child)::before,
+    .onb-steps .ts-point:not(:last-child)::after {
+      content: ""; position: absolute; inset-inline-start: 17px; top: 42px; bottom: -16px; width: 2px; border-radius: 2px;
+    }
+    .onb-steps .ts-point:not(:last-child)::before { background: var(--border, #e3e8ef); }
+    .onb-steps .ts-point:not(:last-child)::after {
+      background: linear-gradient(var(--fx-blue), var(--teal, #09bccc));
+      transform-origin: 50% 0;
+      animation: fx-fill linear both;
+      animation-timeline: view(); animation-range: cover 35% cover 65%;
+    }
+    .onb-steps .ts-num {
+      position: relative; z-index: 1;
+      animation: fx-light linear both;
+      animation-timeline: view(); animation-range: entry 100% cover 45%;
+    }
+  }
+}
+@keyframes fx-flatten { from { transform: rotateX(9deg) scale(.965) translateY(18px); } to { transform: none; } }
+@keyframes fx-drift-fast { from { transform: translateY(36px); } to { transform: translateY(-36px); } }
+@keyframes fx-drift { from { transform: translateY(48px); } to { transform: translateY(-48px); } }
+@keyframes fx-zoom-out { from { transform: scale(1.12); } to { transform: none; } }
+@keyframes fx-fill { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes fx-light { from { opacity: .4; transform: scale(.85); } to { opacity: 1; transform: none; } }
+
+/* ── Scroll steps (data-steps): phone shows the step being read ── */
+.fx-steps .phone-screen > img:not(.fx-step-shot) { visibility: hidden; } /* keeps the size; the step shots sit on top */
+.fx-step-shot {
+  position: absolute; inset: 0;
+  opacity: 0; transform: scale(1.02);
+  transition: opacity var(--fx-slow) var(--fx-ease), transform var(--fx-slow) var(--fx-ease);
+}
+.fx-step-shot.is-on { opacity: 1; transform: none; }
+.fx-steps .ts-point { transition: opacity var(--fx-mid) var(--fx-ease); }
+.fx-steps .ts-point .ts-num { transition: background-color var(--fx-mid) var(--fx-ease), color var(--fx-mid) var(--fx-ease), transform var(--fx-mid) var(--fx-ease); }
+.fx-steps .ts-point.is-current .ts-num { background: var(--fx-blue); color: #fff; transform: scale(1.08); }
+/* Wide screens (JS adds .fx-pin): the block pins and each step holds for --fx-hold of scrolling */
+.fx-steps-track.fx-pin {
+  --fx-hold: 50vh;
+  position: relative;
+  height: calc(var(--fx-block-h, 720px) + var(--fx-n, 6) * var(--fx-hold));
+  margin-top: 56px;
+}
+.fx-pin > .fx-steps.onb-inner { position: sticky; top: var(--fx-pin-top, 80px); margin-top: 0; }
+.fx-pin .onb-visual .phone { width: min(300px, calc((100vh - 120px) * .46)); animation: none; }
+.fx-pin .onb-steps { gap: 10px; }
+.fx-pin .ts-point { opacity: .45; cursor: pointer; padding: 8px 10px; margin-inline: -10px; border-radius: 14px; transition: opacity var(--fx-mid) var(--fx-ease), background-color var(--fx-mid) var(--fx-ease); }
+.fx-pin .ts-point.is-done { opacity: .75; }
+.fx-pin .ts-point.is-current { opacity: 1; background: rgba(26,115,232,.06); }
+.fx-pin .ts-point p { font-size: 13.5px; }
+.fx-pin .ts-num { animation: none; }
+/* step line: fills once a step is done, instead of following the scroll position */
+.fx-pin .onb-steps .ts-point:not(:last-child)::before,
+.fx-pin .onb-steps .ts-point:not(:last-child)::after { inset-inline-start: 27px; top: 50px; bottom: -12px; }
+.fx-pin .onb-steps .ts-point:not(:last-child)::after {
+  animation: none; transform: scaleY(0);
+  transition: transform var(--fx-slow) var(--fx-ease);
+}
+.fx-pin .onb-steps .ts-point.is-done::after { transform: none; }
+/* phones and short screens: the stacked layout stays, the phone sits above the list */
+
+/* ── Reduced motion: switch it all off ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important; transition-delay: 0s !important; scroll-behavior: auto !important;
+  }
+  .fx [data-reveal], .js .reveal { opacity: 1 !important; transform: none !important; animation: none !important; }
+  .scroll-progress { display: none; }
+  nav.fx-nav-hide, .tilt.tilting, .btn:hover, .btn.btn:active { transform: none; }
+}

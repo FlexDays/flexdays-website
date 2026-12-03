@@ -767,6 +767,39 @@
       .waitlist-card { padding: 38px 22px; }
     }
 
+    /* ── Primary menu: section in view ── */
+    .nav-menu a.active { color: var(--blue); }
+
+    /* ── Mobile sticky CTA ── */
+    .m-cta {
+      position: fixed; left: 16px; right: 16px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 90;
+      display: none; justify-content: center; padding: 14px 20px; border-radius: 14px;
+      box-shadow: 0 12px 30px rgba(22,121,215,.35);
+      transform: translateY(160%); transition: transform .35s cubic-bezier(.16,1,.3,1);
+    }
+    .m-cta.show { transform: none; }
+    @media (max-width: 720px) { .m-cta { display: flex; } }
+
+    /* ── Merged comparison note ── */
+    .replace .cmp-note { text-align: start; font-size: 14px; margin-top: 16px; }
+
+    /* ── Pricing calculator ── */
+    .price-math .calc { flex: 0 0 360px; margin: 0; padding: 20px 22px; }
+    .calc { max-width: 860px; margin: 28px auto 0; padding: 26px 30px; border: 1px solid var(--border); border-radius: 18px; background: var(--bg); }
+    .calc-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+    .calc-top label { font-family: var(--font-display); font-weight: 700; font-size: 17px; color: var(--dark); }
+    .calc-top output { font-family: var(--font-display); font-weight: 800; font-size: 22px; color: var(--blue); min-width: 3ch; text-align: end; }
+    .calc input[type=range] { width: 100%; margin: 18px 0 16px; accent-color: var(--blue); cursor: pointer; }
+    .calc-result { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 20px; flex-wrap: wrap; }
+    .calc-result strong { font-family: var(--font-display); font-size: 36px; font-weight: 800; color: var(--dark); }
+    .calc-per { color: var(--mid); font-weight: 600; }
+    .calc-result p { font-size: 14px; color: var(--mid); margin: 0; }
+    .calc-vs { font-size: 13px; color: var(--mid); margin: 8px 0 0; }
+    .calc-vs s { color: var(--mid); }
+    .calc-foot { font-size: 13px; color: var(--mid); margin: 12px 0 0; padding-top: 12px; border-top: 1px solid var(--border); }
+    @media (max-width: 760px) { .price-math .calc { flex: none; } }
+    @media (max-width: 560px) { .calc { padding: 22px 18px; } .calc-result strong { font-size: 30px; } }
+
     /* ── Scroll reveal & motion ── */
     .js .reveal { opacity: 0; }
     .js .reveal.in {
@@ -870,7 +903,6 @@
       background: #fff; border-radius: 18px; overflow: hidden;
       border: 1px solid rgba(13,37,63,.06);
       box-shadow: 0 30px 60px -22px rgba(22,121,215,.4), 0 12px 28px rgba(13,37,63,.1);
-      animation: float-window 6s ease-in-out infinite;
       will-change: transform;
     }
     @keyframes float-window { 50% { transform: translateY(-10px); } }
@@ -916,7 +948,7 @@
       background: #fff; border: 1px solid rgba(13,37,63,.08);
       border-radius: 14px; padding: 12px 16px;
       box-shadow: 0 16px 34px rgba(13,37,63,.16);
-      animation: float-window 6s ease-in-out infinite; animation-delay: .8s;
+
     }
     .hero-toast-ic {
       width: 30px; height: 30px; border-radius: 9px; flex-shrink: 0;
@@ -937,7 +969,7 @@
       border-radius: 40px;
       border: 1px solid rgba(255,255,255,.08);
       box-shadow: 0 20px 40px -20px rgba(13,37,63,.34), 0 6px 16px rgba(13,37,63,.12);
-      animation: float-window 6s ease-in-out infinite;
+
       will-change: transform;
     }
     .phone-screen {
@@ -1358,37 +1390,10 @@
     background-size: 250% 100%;
     -webkit-background-clip: text; background-clip: text;
     color: transparent; -webkit-text-fill-color: transparent;
-    animation:
-      oa-boom .95s cubic-bezier(.18,1.5,.4,1) .75s both,
-      oa-shimmer 3.2s linear 1.8s infinite,
-      oa-pulse 6s ease-in-out 2.6s infinite;
+    animation: oa-rise .8s cubic-bezier(.16,1,.3,1) .45s both;
     will-change: transform;
   }
-  @keyframes oa-boom {
-    0%   { opacity: 0; transform: scale(.25) rotate(-8deg); filter: blur(10px); }
-    55%  { opacity: 1; transform: scale(1.18) rotate(2deg); filter: blur(0); }
-    75%  { transform: scale(.95) rotate(-1deg); }
-    100% { opacity: 1; transform: scale(1) rotate(0); }
-  }
-  @keyframes oa-shimmer { to { background-position: -250% 0; } }
-  @keyframes oa-pulse {
-    0%, 86%, 100% { transform: scale(1); }
-    90% { transform: scale(1.07); }
-    94% { transform: scale(.98); }
-  }
-  /* shockwave ring */
-  .one-app::before {
-    content: ''; position: absolute; left: 50%; top: 50%;
-    width: 120%; aspect-ratio: 1; border-radius: 50%;
-    border: 4px solid rgba(9,188,204,.8); box-shadow: 0 0 24px rgba(22,121,215,.35);
-    transform: translate(-50%,-50%) scale(0); opacity: 0;
-    animation: oa-ring .9s cubic-bezier(.2,.7,.3,1) 1.05s both;
-    pointer-events: none;
-  }
-  @keyframes oa-ring {
-    0%   { transform: translate(-50%,-50%) scale(.2); opacity: .9; }
-    100% { transform: translate(-50%,-50%) scale(1.45); opacity: 0; }
-  }
+  @keyframes oa-rise { from { opacity: 0; transform: translateY(.25em); filter: blur(6px); } }
   /* swoosh underline */
   .oa-swoosh {
     position: absolute; left: 2%; right: 2%; bottom: -.06em; width: 96%; height: .26em;
@@ -1398,29 +1403,11 @@
   .oa-swoosh path {
     fill: none; stroke: url(#oa-grad); stroke-width: 7; stroke-linecap: round;
     stroke-dasharray: 340; stroke-dashoffset: 340;
-    animation: oa-draw .7s cubic-bezier(.6,0,.2,1) 1.35s forwards;
+    animation: oa-draw .7s cubic-bezier(.6,0,.2,1) .95s forwards;
   }
   @keyframes oa-draw { to { stroke-dashoffset: 0; } }
-  /* sparks */
-  .oa-spark {
-    position: absolute; width: .24em; height: .24em; border-radius: 50%; box-shadow: 0 0 .3em currentColor;
-    left: 50%; top: 50%; opacity: 0; pointer-events: none;
-    animation: oa-spark .8s cubic-bezier(.15,.8,.3,1) 1.05s both;
-  }
-  .oa-spark:nth-of-type(1) { background: #1679d7; --tx: -2.4em; --ty: -1.1em; }
-  .oa-spark:nth-of-type(2) { background: #09bccc; --tx:  2.5em; --ty: -1em;  animation-delay: 1.1s; }
-  .oa-spark:nth-of-type(3) { background: #f5b731; --tx: -2.1em; --ty:  .9em;  animation-delay: 1.12s; }
-  .oa-spark:nth-of-type(4) { background: #06bbae; --tx:  2.2em; --ty:  1em;  animation-delay: 1.08s; }
-  .oa-spark:nth-of-type(5) { background: #f5b731; --tx:  .3em;  --ty: -1.5em; animation-delay: 1.15s; width: .18em; height: .18em; }
-  .oa-spark:nth-of-type(6) { background: #1679d7; --tx: -.4em;  --ty:  1.4em; animation-delay: 1.18s; width: .18em; height: .18em; }
-  @keyframes oa-spark {
-    0%   { opacity: 0; transform: translate(-50%,-50%) scale(.2); }
-    20%  { opacity: 1; }
-    100% { opacity: 0; transform: translate(calc(-50% + var(--tx)), calc(-50% + var(--ty))) scale(1.1); }
-  }
   @media (prefers-reduced-motion: reduce) {
-    .one-app, .one-app::before, .oa-spark { animation: none !important; }
-    .one-app::before, .oa-spark { display: none; }
+    .one-app { animation: none !important; }
     .oa-swoosh path { animation: none; stroke-dashoffset: 0; }
   }
 </style>
@@ -1438,6 +1425,7 @@
   }
   </script>
   <link rel="stylesheet" href="/lang-menu.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
 </head>
 <body>
 
@@ -1502,7 +1490,7 @@
     <div class="hero-eyebrow">
       <a class="hero-news" href="https://play.google.com/store/apps/details?id=com.flexdays.flexdaysMobile" target="_blank" rel="noopener"><span class="hero-news-tag">جديد</span><span>FlexDays متاح الآن على Google Play</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
-    <h1>الإجازات والجداول الزمنية وتتبّع الوقت. <span class="hero-accent">أخيرًا في <span class="one-app">تطبيق موارد بشرية واحد.<svg class="oa-swoosh" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="oa-grad" x1="0" x2="1"><stop offset="0" stop-color="#1679d7"/><stop offset=".55" stop-color="#09bccc"/><stop offset="1" stop-color="#06bbae"/></linearGradient></defs><path d="M6 14 C 70 4, 170 2, 294 11"/></svg><i class="oa-spark" aria-hidden="true"></i><i class="oa-spark" aria-hidden="true"></i><i class="oa-spark" aria-hidden="true"></i><i class="oa-spark" aria-hidden="true"></i><i class="oa-spark" aria-hidden="true"></i><i class="oa-spark" aria-hidden="true"></i></span></span></h1>
+    <h1>الإجازات والجداول الزمنية وتتبّع الوقت. <span class="hero-accent">أخيرًا في <span class="one-app">تطبيق موارد بشرية واحد.<svg class="oa-swoosh" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="oa-grad" x1="0" x2="1"><stop offset="0" stop-color="#1679d7"/><stop offset=".55" stop-color="#09bccc"/><stop offset="1" stop-color="#06bbae"/></linearGradient></defs><path d="M6 14 C 70 4, 170 2, 294 11"/></svg></span></span></h1>
     <p class="hero-lede">طلبات وموافقات وأرصدة وساعات عمل متطابقة دائمًا، لأنها كلها تعمل على جدول واحد. الإعداد في خمس دقائق، ومجاني لأول 10 موظفين.</p>
     <div class="hero-actions">
       <a href="https://portal.flexdays.app/register" class="btn btn-primary">ابدأ مجانًا</a>
@@ -1567,7 +1555,7 @@
 </section>
 
 <!-- ── Replace Legacy ── -->
-<section class="replace">
+<section class="replace" id="compare">
   <div class="container">
     <div class="replace-inner">
       <div class="replace-left reveal">
@@ -1592,9 +1580,29 @@
             <span class="vs-good"><svg class="icon"><use href="#i-check"/></svg> أقل من 5 دقائق</span>
           </div>
           <div class="vs-row">
-            <span class="vs-label">التسعير</span>
-            <span class="vs-bad"><svg class="icon"><use href="#i-x"/></svg> مكلفة أو يدوية</span>
-            <span class="vs-good"><svg class="icon"><use href="#i-check"/></svg> أول 10 موظفين مجانًا</span>
+            <span class="vs-label">أرصدة الإجازات</span>
+            <span class="vs-bad"><svg class="icon"><use href="#i-x"/></svg> معادلات تنحرف وتتعطّل</span>
+            <span class="vs-good"><svg class="icon"><use href="#i-check"/></svg> تتحدّث بعد كل موافقة</span>
+          </div>
+          <div class="vs-row">
+            <span class="vs-label">طلب الإجازة</span>
+            <span class="vs-bad"><svg class="icon"><use href="#i-x"/></svg> بريد أو واتساب أو كلمة في الممر</span>
+            <span class="vs-good"><svg class="icon"><use href="#i-check"/></svg> بلمسة في التطبيق أو البوابة</span>
+          </div>
+          <div class="vs-row">
+            <span class="vs-label">الموافقات</span>
+            <span class="vs-bad"><svg class="icon"><use href="#i-x"/></svg> ملاحقة المديرين لانتظار الرد</span>
+            <span class="vs-good"><svg class="icon"><use href="#i-check"/></svg> بعدة مستويات مع إشعارات</span>
+          </div>
+          <div class="vs-row">
+            <span class="vs-label">العطلات الرسمية</span>
+            <span class="vs-bad"><svg class="icon"><use href="#i-x"/></svg> تُكتب يدويًا كل عام</span>
+            <span class="vs-good"><svg class="icon"><use href="#i-check"/></svg> تلقائيًا حسب الدولة والموقع</span>
+          </div>
+          <div class="vs-row">
+            <span class="vs-label">من في إجازة هذا الأسبوع</span>
+            <span class="vs-bad"><svg class="icon"><use href="#i-x"/></svg> مخفيّ بين الأوراق والملفات</span>
+            <span class="vs-good"><svg class="icon"><use href="#i-check"/></svg> تقويم مشترك للفريق</span>
           </div>
           <div class="vs-row">
             <span class="vs-label">الإجازات والجداول الزمنية وتتبّع الوقت</span>
@@ -1602,21 +1610,12 @@
             <span class="vs-good"><svg class="icon"><use href="#i-check"/></svg> كلها في مكان واحد</span>
           </div>
           <div class="vs-row">
-            <span class="vs-label">العطلات في عدة دول</span>
-            <span class="vs-bad"><svg class="icon"><use href="#i-x"/></svg> إدخال يدوي</span>
-            <span class="vs-good"><svg class="icon"><use href="#i-check"/></svg> تلقائيًا حسب الموقع</span>
-          </div>
-          <div class="vs-row">
-            <span class="vs-label">موافقات متعددة المستويات</span>
-            <span class="vs-bad"><svg class="icon"><use href="#i-x"/></svg> مسارات عمل جامدة</span>
-            <span class="vs-good"><svg class="icon"><use href="#i-check"/></svg> قابلة للتخصيص بالكامل</span>
-          </div>
-          <div class="vs-row">
-            <span class="vs-label">الجوال أولًا</span>
-            <span class="vs-bad"><svg class="icon"><use href="#i-x"/></svg> الحاسوب أولًا</span>
-            <span class="vs-good"><svg class="icon"><use href="#i-check"/></svg> مصمَّم للجوال أولًا</span>
+            <span class="vs-label">التكلفة</span>
+            <span class="vs-bad"><svg class="icon"><use href="#i-x"/></svg> مجاني، لكنه يكلّف ساعات كل شهر</span>
+            <span class="vs-good"><svg class="icon"><use href="#i-check"/></svg> أول 10 موظفين مجانًا</span>
           </div>
         </div>
+        <p class="cmp-note">لست مستعدًا للانتقال بعد؟ ابدأ <a href="/free-leave-tracker">بجدول تتبّع الإجازات المجاني</a> (بالإنجليزية)، ثم انتقل إلى FlexDays حين يكبر فريقك.</p>
       </div>
     </div>
   </div>
@@ -1689,43 +1688,6 @@
   </div>
 </section>
 
-<!-- ── Modules ── -->
-<section class="modules" id="modules">
-  <div class="container">
-    <div class="text-center reveal">
-      <span class="tag tag-vision tag--lead">متاح اليوم</span>
-      <h2 class="section-title">أربع وحدات، متاحة اليوم.</h2>
-      <p class="section-sub mt-sm">الإجازات والجداول الزمنية وتتبّع الوقت وأخبار الشركة تتشارك الأشخاص وجداول العمل والتقويم نفسها. اختر واحدة لترى كيف تعمل.</p>
-    </div>
-    <div class="mod-grid" data-stagger>
-      <a class="mod-card mod-blue" href="/ar/#features">
-        <div class="mod-ic" aria-hidden="true"><svg class="icon"><use href="#i-calendar"/></svg></div>
-        <h3>إدارة الإجازات</h3>
-        <p>طلبات في ثوانٍ، وموافقات بلمسة واحدة، وأرصدة صحيحة دائمًا.</p>
-        <span class="mod-go">استكشف الإجازات <span aria-hidden="true">←</span></span>
-      </a>
-      <a class="mod-card mod-teal" href="/ar/timesheet-software">
-        <div class="mod-ic" aria-hidden="true"><svg class="icon"><use href="#i-clock"/></svg></div>
-        <h3>الجداول الزمنية</h3>
-        <p>تُعبّأ من جداول العمل والإجازات والوقت المسجّل. قدّم ووافق وصدّر.</p>
-        <span class="mod-go">استكشف الجداول الزمنية <span aria-hidden="true">←</span></span>
-      </a>
-      <a class="mod-card mod-green" href="/ar/time-tracking-software">
-        <div class="mod-ic" aria-hidden="true"><svg class="icon"><use href="#i-timer"/></svg></div>
-        <h3>متتبّع الوقت</h3>
-        <p>مؤقت بلمسة واحدة على المشاريع، أو حضور وانصراف مع الاستراحات. والتقارير مشمولة.</p>
-        <span class="mod-go">استكشف تتبّع الوقت <span aria-hidden="true">←</span></span>
-      </a>
-      <a class="mod-card mod-amber" href="/ar/announcements-and-events">
-        <div class="mod-ic" aria-hidden="true"><svg class="icon"><use href="#i-megaphone"/></svg></div>
-        <h3>الإعلانات والفعاليات</h3>
-        <p>أخبار الشركة وفعالياتها للأشخاص المعنيين بالضبط، مع إشعار فوري.</p>
-        <span class="mod-go">استكشف الإعلانات <span aria-hidden="true">←</span></span>
-      </a>
-    </div>
-  </div>
-</section>
-
 <!-- ── Timesheet Deep Dive ── -->
 <section class="timesheet">
   <div class="container">
@@ -1790,7 +1752,7 @@
     <div class="onb-inner">
       <div class="onb-visual reveal">
         <div class="phone">
-          <div class="phone-screen">
+          <div class="phone-screen" data-steps="/img/onboarding/ar-1.webp, /img/onboarding/ar-2.webp, /img/onboarding/ar-3.webp, /img/onboarding/ar-4.webp, /img/onboarding/ar-5.webp, /img/onboarding/ar-6.webp">
             <img src="/ar/img/app-onboarding.webp" width="700" height="1501" loading="lazy" decoding="async" alt="قائمة إعداد مساحة العمل في FlexDays تعرض خطوات الإعداد الست ونسبة التقدّم" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
             <div class="phone-fallback">لقطة شاشة إعداد مساحة العمل غير متاحة حاليًا.</div>
           </div>
@@ -1842,33 +1804,6 @@
       </div>
     </div>
     <p class="how-done reveal">✓ هذا كل شيء، اكتمل الإعداد. يقدّم الموظفون الطلبات، ويعتمدها المديرون، وتطّلع الموارد البشرية على كل شيء.</p>
-  </div>
-</section>
-
-<!-- ── Spreadsheet vs FlexDays ── -->
-<section class="compare" id="compare">
-  <div class="container">
-    <div class="text-center reveal">
-      <span class="tag tag-blue">جدول بيانات أم تطبيق</span>
-      <h2 class="section-title mt-sm">جدول البيانات مقابل FlexDays</h2>
-      <p class="cmp-intro">تبدو جداول البيانات مجانية، لكن الفرق تدفع ثمنها من وقتها: تحديث الأرصدة، وملاحقة الموافقات، وإصلاح المعادلات المعطّلة. إليك مقارنة بين جدول البيانات وFlexDays.</p>
-    </div>
-    <div class="cmp-wrap reveal">
-      <table class="cmp-table">
-        <thead><tr><th><span class="sr-only">الميزة</span></th><th>جدول البيانات</th><th class="cmp-good">FlexDays</th></tr></thead>
-        <tbody>
-          <tr><td>أرصدة الإجازات</td><td class="cmp-bad">معادلات يدوية تنحرف وتتعطّل</td><td class="cmp-good">تتحدّث تلقائيًا بعد كل موافقة</td></tr>
-          <tr><td>طلب الإجازة</td><td class="cmp-bad">بريد إلكتروني أو واتساب أو كلمة في الممر</td><td class="cmp-good">بلمسة واحدة في تطبيق الجوال أو بوابة الويب</td></tr>
-          <tr><td>الموافقات</td><td class="cmp-bad">ملاحقة المديرين لانتظار الرد</td><td class="cmp-good">موافقات حسب الفريق وبعدة مستويات مع إشعارات</td></tr>
-          <tr><td>العطلات الرسمية</td><td class="cmp-bad">تُكتب يدويًا كل عام</td><td class="cmp-good">تُطبَّق تلقائيًا حسب الدولة والموقع</td></tr>
-          <tr><td>من في إجازة هذا الأسبوع</td><td class="cmp-bad">مخفيّ بين الأوراق والملفات</td><td class="cmp-good">تقويم مشترك للفريق</td></tr>
-          <tr><td>الجداول الزمنية</td><td class="cmp-bad">ملف منفصل تجب مطابقته</td><td class="cmp-good">متزامنة مع الإجازات وجداول العمل</td></tr>
-          <tr><td>على الجوال</td><td class="cmp-bad">صعب القراءة والتعديل على الهاتف</td><td class="cmp-good">تطبيق Android الآن، وiOS قريبًا</td></tr>
-          <tr><td>التكلفة</td><td class="cmp-bad">مجاني، لكنه يكلّف ساعات كل شهر</td><td class="cmp-good">مجاني حتى 10 موظفين، ثم $2 شهريًا لكل موظف إضافي</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="cmp-note">لست مستعدًا للانتقال بعد؟ ابدأ <a href="/ar/free-leave-tracker">بجدول تتبّع الإجازات المجاني</a> (بالإنجليزية)، ثم انتقل إلى FlexDays حين يكبر فريقك.</p>
   </div>
 </section>
 
@@ -1925,14 +1860,19 @@
         <p>في التسعير لكل مستخدم، يُحتسب كل موظف بمجرد تجاوز الحد المجاني. أما FlexDays فيحتسب فقط الموظفين بعد أول 10، وتتبّع الوقت مشمول دون أي تكلفة إضافية.</p>
         <p class="pm-note">بعد تجاوز 10 موظفين، توفّر <bdi>$240</bdi> كل عام.</p>
       </div>
-      <table class="pm-table">
-        <thead><tr><th>حجم الفريق</th><th>كل موظف بـ <bdi>$2</bdi></th><th class="pm-us">FlexDays</th></tr></thead>
-        <tbody>
-          <tr><td>25 موظفًا</td><td><bdi>$50</bdi> شهريًا</td><td class="pm-us"><bdi>$30</bdi> شهريًا</td></tr>
-          <tr><td>50 موظفًا</td><td><bdi>$100</bdi> شهريًا</td><td class="pm-us"><bdi>$80</bdi> شهريًا</td></tr>
-          <tr><td>100 موظف</td><td><bdi>$200</bdi> شهريًا</td><td class="pm-us"><bdi>$180</bdi> شهريًا</td></tr>
-        </tbody>
-      </table>
+      <div class="calc">
+        <div class="calc-top">
+          <label for="calc-n">كم عدد موظفيك؟</label>
+          <output id="calc-out" for="calc-n">25</output>
+        </div>
+        <input type="range" id="calc-n" min="1" max="250" value="25" />
+        <div class="calc-result">
+          <div><strong id="calc-total">$30</strong> <span class="calc-per">شهريًا</span></div>
+          <p id="calc-note" data-paid="{p} × $2 للموظفين بعد العشرة الأوائل. أول 10 موظفين مجانًا." data-free="مجاني حتى 10 موظفين، بلا حد زمني.">15 × $2 للموظفين بعد العشرة الأوائل. أول 10 موظفين مجانًا.</p>
+        </div>
+        <p class="calc-vs" id="calc-vs" data-tpl="لو دفعت <bdi>$2</bdi> عن كل موظف: {v} شهريًا"></p>
+        <p class="calc-foot">وأول 30 يومًا مجانًا لأي حجم. بلا رسوم إعداد، ويمكنك الإلغاء في أي وقت.</p>
+      </div>
     </div>
     <div class="sec-strip reveal">
       <div class="sec-head"><h3>بيانات الموارد البشرية في أمان.</h3><a href="/ar/security">كيف نحمي بياناتك ←</a></div>
@@ -1999,12 +1939,14 @@
 </section>
 </main>
 
+<a href="https://portal.flexdays.app/register" class="btn btn-primary m-cta">ابدأ مجانًا</a>
+
 <!-- ── Footer ── -->
 <footer>
   <div class="container">
     <div class="footer-inner">
       <div class="footer-brand">
-        <a href="/ar/" class="brand"><img src="/icon-96.png" alt="" width="48" height="48" /><span class="brand-name">FlexDays</span></a>
+        <a href="/ar/" class="brand"><img loading="lazy" src="/icon-96.png" alt="" width="48" height="48" /><span class="brand-name">FlexDays</span></a>
         <span class="footer-tagline">"تأخير أقل، مرونة أكثر مع FlexDays."</span>
         <div class="footer-social">
           <a href="https://www.linkedin.com/company/flexdays/" aria-label="FlexDays على LinkedIn" target="_blank" rel="noopener">
@@ -2108,6 +2050,36 @@
   }, { passive: true });
   updateNav();
 
+
+  // Mobile sticky CTA: shown once the hero is gone, hidden again near the final sign-up block
+  const mCta = document.querySelector('.m-cta');
+  if (mCta && 'IntersectionObserver' in window) {
+    const seen = new Map();
+    const ctaIO = new IntersectionObserver(entries => {
+      entries.forEach(e => seen.set(e.target, e.isIntersecting));
+      mCta.classList.toggle('show', ![...seen.values()].some(Boolean));
+    });
+    ['.hero', '#get-started', 'footer'].forEach(sel => { const el = document.querySelector(sel); if (el) ctaIO.observe(el); });
+  }
+
+  // Pricing calculator: first 10 employees free, then $2 per employee a month
+  const calcIn = document.getElementById('calc-n');
+  if (calcIn) {
+    const out = document.getElementById('calc-out');
+    const total = document.getElementById('calc-total');
+    const note = document.getElementById('calc-note');
+    const updateCalc = () => {
+      const n = +calcIn.value, paid = Math.max(0, n - 10);
+      out.textContent = n;
+      total.textContent = '$' + paid * 2;
+      note.textContent = paid ? note.dataset.paid.replace('{p}', paid) : note.dataset.free;
+      const vs = document.getElementById('calc-vs');
+      if (vs) vs.innerHTML = vs.dataset.tpl.replace('{v}', () => '<s><bdi>$' + n * 2 + '</bdi></s>');
+    };
+    calcIn.addEventListener('input', updateCalc);
+    updateCalc();
+  }
+
   // Stagger: children of [data-stagger] groups cascade in with incremental delays
   document.querySelectorAll('[data-stagger]').forEach(group => {
     [...group.children].forEach((child, i) => {
@@ -2145,5 +2117,6 @@
   })();
 </script>
 <script src="/lang-menu.js" defer></script>
+<script src="../js/main.js" defer></script>
 </body>
 </html>

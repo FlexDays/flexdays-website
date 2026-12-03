@@ -84,6 +84,12 @@ All prices in US dollars. No setup fees, no annual contract, cancel anytime, 14-
 - [Terms of Service](https://www.flexdays.app/terms): plans, pricing, cancellation, data ownership and acceptable use
 - [Security](https://www.flexdays.app/security): how FlexDays protects company data
 
+## Comparisons
+
+- [Best free leave management apps](https://www.flexdays.app/best-free-leave-management-apps): FlexDays, Connecteam, LeaveBoard, Zoho People and Jibble compared, with free plan limits and monthly cost at 10, 25 and 50 employees (prices checked 30 November 2026)
+- [FlexDays vs Connecteam](https://www.flexdays.app/flexdays-vs-connecteam): both free for up to 10; FlexDays is one $2 per employee plan beyond 10 with time tracking included, Connecteam is priced per hub and suits shift-based teams
+- [FlexDays vs Zoho People](https://www.flexdays.app/flexdays-vs-zoho-people): FlexDays is free for 10 employees with every feature; Zoho People is free for 5 users and bills every user on paid plans
+
 ## Blog: public holidays 2027
 
 - [US federal holidays 2027](https://www.flexdays.app/blog/us-federal-holidays-2027): all US federal holidays with observed days off and HR rules
