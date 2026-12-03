@@ -1028,6 +1028,50 @@
       gap: 56px; align-items: center; margin-top: 56px;
     }
     .showcase-web { display: grid; gap: 22px; min-width: 0; }
+    /* product tour: right under the hero, with a large play button over the poster */
+    .tour { padding: 72px 0 88px; background: linear-gradient(180deg, #fff 0%, #eef5fd 100%); }
+    .tour-player {
+      position: relative; max-width: 1040px; margin: 40px auto 0; border-radius: 18px; overflow: hidden; background: #0d253f;
+      border: 1px solid rgba(13,37,63,.08); aspect-ratio: 16 / 9;
+      box-shadow: 0 34px 70px -28px rgba(22,121,215,.55), 0 12px 28px rgba(13,37,63,.12);
+    }
+    .tour-player video { display: block; width: 100%; height: 100%; }
+    .tour-play {
+      position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 18px;
+      border: 0; padding: 0; cursor: pointer; font: inherit; color: var(--dark);
+      background: radial-gradient(closest-side, rgba(255,255,255,.0), rgba(13,37,63,.10));
+    }
+    .tour-play-icon {
+      position: relative; width: 92px; height: 92px; border-radius: 50%; display: grid; place-items: center; color: #fff;
+      background: linear-gradient(135deg, #1679D7 0%, #09BCCC 100%);
+      box-shadow: 0 16px 36px -10px rgba(22,121,215,.7);
+      transition: transform .2s ease;
+    }
+    .tour-play-icon svg { display: block; } /* triangle centroid sits on the circle centre */
+    .tour-play-icon::after {
+      content: ""; position: absolute; inset: -10px; border-radius: 50%; border: 3px solid rgba(22,121,215,.45);
+      animation: tour-pulse 2.2s ease-out infinite;
+    }
+    .tour-play-text {
+      display: flex; flex-direction: column; text-align: start; background: rgba(255,255,255,.94);
+      padding: 12px 20px; border-radius: 14px; box-shadow: 0 10px 28px -12px rgba(13,37,63,.35);
+    }
+    .tour-play-text strong { font-size: 19px; font-weight: 800; }
+    .tour-play-text small { font-size: 14px; color: var(--mid); font-weight: 600; }
+    .tour-play:hover .tour-play-icon, .tour-play:focus-visible .tour-play-icon { transform: scale(1.07); }
+    .tour-play:focus-visible { outline: 3px solid #1679D7; outline-offset: -6px; }
+    @keyframes tour-pulse { 0% { transform: scale(.9); opacity: 1; } 100% { transform: scale(1.35); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .tour-play-icon::after { animation: none; opacity: 0; } }
+    @media (max-width: 600px) {
+      .tour { padding: 48px 0 60px; }
+      .tour-player { margin-top: 28px; border-radius: 14px; }
+      .tour-play { flex-direction: column; gap: 10px; }
+      .tour-play-icon { width: 68px; height: 68px; }
+      .tour-play-icon svg { width: 24px; height: 24px; }
+      .tour-play-text { padding: 6px 12px; text-align: center; }
+      .tour-play-text strong { font-size: 15px; }
+      .tour-play-text small { display: none; }
+    }
 
     @media (max-width: 900px) {
       .onb-inner       { grid-template-columns: 1fr; gap: 44px; }
@@ -1171,7 +1215,7 @@
   .hero-shot .browser-url { margin-inline-start: 14px; font-size: 12px; color: var(--mid); background: #f0f2f5; padding: 3px 12px; border-radius: 6px; direction: ltr; }
   .hero-shot .browser-win img { display: block; width: 100%; height: auto; }
   .hero-shot .phone {
-    --pw: clamp(120px, 20cqw, 236px);       /* bezel and corners scale with the phone */
+    --pw: clamp(120px, 24cqw, 290px);       /* bezel and corners scale with the phone */
     flex: 0 0 var(--pw);
     width: var(--pw); max-width: none;
     padding: calc(var(--pw) * .028);
@@ -1338,7 +1382,7 @@
     <p class="hero-lede">Leave, timesheets &amp; onboarding in one app, <br />with local public holidays built in.</p>
     <div class="hero-actions">
       <a href="https://portal.flexdays.app/register" class="btn btn-primary">Get started free</a>
-        <a href="#features" class="btn btn-outline">See features</a>
+        <a href="#tour" class="btn btn-outline" data-tour-start><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="vertical-align:-3px;margin-inline-end:8px"><path fill="currentColor" d="M8 5.6v12.8c0 .8.9 1.3 1.6.8l10-6.4c.6-.4.6-1.3 0-1.7l-10-6.3C8.9 4.3 8 4.8 8 5.6z"/></svg>Watch the 1-min tour</a>
     </div>
     <div class="hero-store"><span class="hero-store-label">Get the app</span><div class="store-btns"><a class="store-btn store-btn-live" href="https://play.google.com/store/apps/details?id=com.flexdays.flexdaysMobile" target="_blank" rel="noopener" aria-label="Get FlexDays on Google Play"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#34A853" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.3 8.5-3.5 3.5 3.5 3.5 3.9-2.2c.9-.5.9-2.1 0-2.6z"/><path fill="#4285F4" d="M3.6 1.8c.3-.1.7-.1 1 .1l12.7 6.6-3.5 3.5z"/><path fill="#EA4335" d="m13.8 12 3.5 3.5-12.7 6.6c-.3.2-.7.2-1 .1z"/></svg><span class="store-btn-new">NEW</span><span><small>GET IT ON</small>Google Play</span></a><span class="store-btn store-btn-soon" aria-disabled="true"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-3.9zM13.9 5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Coming soon to the</small>App Store</span></span></div></div>
     <div class="hero-social-proof">
@@ -1352,7 +1396,7 @@
     <div class="hero-shot">
       <div class="browser-win">
         <div class="browser-bar" aria-hidden="true"><i style="background:#e8574f"></i><i style="background:#f5b731"></i><i style="background:#2eb872"></i><span class="browser-url">portal.flexdays.app</span></div>
-        <img src="/portal-calendar.webp?v=2" width="2000" height="1139" alt="FlexDays web portal team calendar showing leave, pending approvals and public holidays" fetchpriority="high" decoding="async" />
+        <img src="/portal-calendar.webp?v=3" width="2000" height="1473" alt="FlexDays web portal team calendar showing leave, pending approvals and public holidays" fetchpriority="high" decoding="async" />
       </div>
       <div class="phone">
         <div class="phone-screen">
@@ -1377,6 +1421,26 @@
     </div>
   </div>
 </div>
+
+<!-- ── Product tour ── -->
+<section class="tour" id="tour">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="tag tag-blue">Product tour · 1 min</span>
+      <h2 class="section-title mt-sm">See FlexDays in one minute.</h2>
+      <p class="section-sub mt-sm">Request leave on the phone, approve it in the web portal, then the team calendar, timesheets, time tracking and reports.</p>
+    </div>
+    <div class="tour-player reveal">
+      <video id="tour-video" preload="none" playsinline poster="/walkthrough-poster.webp" width="1920" height="1080" aria-label="FlexDays product tour: requesting leave on the mobile app, approvals, the team calendar, timesheets, time tracking, reports, announcements and people in the web portal">
+        <source src="/walkthrough.mp4" type="video/mp4" />
+      </video>
+      <button class="tour-play" type="button" aria-label="Play the 1-minute FlexDays product tour">
+        <span class="tour-play-icon"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M8 5.6v12.8c0 .8.9 1.3 1.6.8l10-6.4c.6-.4.6-1.3 0-1.7l-10-6.3C8.9 4.3 8 4.8 8 5.6z"/></svg></span>
+        <span class="tour-play-text"><strong>Watch the tour</strong><small>1 minute</small></span>
+      </button>
+    </div>
+  </div>
+</section>
 
 <!-- ── Intro (page-specific) ── -->
 <section class="lp-intro">
@@ -1622,50 +1686,6 @@
   </div>
 </section>
 
-<!-- ── Mobile + Web Showcase ── -->
-<section class="showcase">
-  <div class="container">
-    <div class="text-center reveal">
-      <span class="tag tag-teal">Mobile app + web portal</span>
-      <h2 class="section-title mt-sm">One platform,<br />on every screen.</h2>
-      <div class="store-btns"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.flexdays.flexdaysMobile" target="_blank" rel="noopener" aria-label="Get FlexDays on Google Play"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#34A853" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m17.3 8.5-3.5 3.5 3.5 3.5 3.9-2.2c.9-.5.9-2.1 0-2.6z"/><path fill="#4285F4" d="M3.6 1.8c.3-.1.7-.1 1 .1l12.7 6.6-3.5 3.5z"/><path fill="#EA4335" d="m13.8 12 3.5 3.5-12.7 6.6c-.3.2-.7.2-1 .1z"/></svg><span><small>GET IT ON</small>Google Play</span></a><span class="store-btn store-btn-soon" aria-disabled="true"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-3.9zM13.9 5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small>Coming soon to the</small>App Store</span></span></div>
-      <p class="section-sub mt-sm">Employees and admins alike get both the mobile app and the full web portal. Request leave, log hours, approve, and manage your team from whichever you prefer, always in sync.</p>
-    </div>
-    <div class="showcase-inner">
-      <div class="onb-visual reveal">
-        <div class="phone">
-          <div class="phone-screen">
-            <img src="app-home.webp" width="700" height="1501" loading="lazy" decoding="async" alt="FlexDays mobile home screen with next time off, pending approvals, balances, and this week's timesheet" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
-            <div class="phone-fallback">Save the home-screen screenshot as <strong>app-home.png</strong> in the website folder to show it here.</div>
-          </div>
-        </div>
-      </div>
-      <div class="showcase-web" data-stagger>
-        <div class="browser reveal">
-          <div class="browser-bar">
-            <span class="browser-dot" style="background:#ff5f57"></span>
-            <span class="browser-dot" style="background:#febc2e"></span>
-            <span class="browser-dot" style="background:#28c840"></span>
-            <span class="browser-url">portal.flexdays.app/calendar</span>
-          </div>
-          <img class="browser-shot" src="portal-calendar.webp?v=2" width="2000" height="1139" loading="lazy" decoding="async" alt="FlexDays web portal calendar showing team leave, pending approvals, and holidays for the month" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
-          <div class="browser-fallback" style="display:none">Save the portal calendar screenshot as <strong>portal-calendar.png</strong> in the website folder to show it here.</div>
-        </div>
-        <div class="browser reveal">
-          <div class="browser-bar">
-            <span class="browser-dot" style="background:#ff5f57"></span>
-            <span class="browser-dot" style="background:#febc2e"></span>
-            <span class="browser-dot" style="background:#28c840"></span>
-            <span class="browser-url">portal.flexdays.app/sign-in</span>
-          </div>
-          <img class="browser-shot" src="portal-login.webp" width="1400" height="672" loading="lazy" decoding="async" alt="FlexDays web portal sign-in screen with company branding" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
-          <div class="browser-fallback" style="display:none">Save the portal sign-in screenshot as <strong>portal-login.png</strong> in the website folder to show it here.</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ── Pricing ── -->
 <section class="pricing" id="pricing">
   <div class="container">
@@ -1849,6 +1869,18 @@
 
 <script>
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Product tour: the play button swaps in the real controls; the hero button scrolls here and starts it.
+  const tourVideo = document.getElementById('tour-video');
+  const tourPlay = document.querySelector('.tour-play');
+  const startTour = () => {
+    if (!tourVideo) return;
+    if (tourPlay) tourPlay.remove();
+    tourVideo.controls = true;
+    tourVideo.play().catch(() => {});
+  };
+  if (tourPlay) tourPlay.addEventListener('click', startTour);
+  document.querySelectorAll('[data-tour-start]').forEach(a => a.addEventListener('click', startTour));
+  if (tourVideo) tourVideo.addEventListener('ended', () => { tourVideo.currentTime = 0; });
 
   // Hero clip: with reduced motion, hold one frame of the updated team calendar instead of looping.
   const heroClip = document.querySelector('.hero-clip');
