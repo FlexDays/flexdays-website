@@ -1384,6 +1384,62 @@
     .nodemo .btn { flex-shrink: 0; white-space: nowrap; }
     @media (max-width: 760px) { .nodemo { flex-direction: column; align-items: stretch; padding: 24px 20px; gap: 18px; } .nodemo .btn { text-align: center; justify-content: center; } }
     @media (max-width:340px){nav .brand-name{display:none}} /* Arabic nav buttons need the room on 320px phones */
+  
+    /* ── Primary menu (desktop links, phone dropdown) ── */
+    .nav-menu { display: flex; align-items: center; gap: 26px; margin-inline-start: 40px; margin-inline-end: auto; }
+    .nav-menu a { font-size: 14.5px; font-weight: 600; color: var(--dark); text-decoration: none; white-space: nowrap; transition: color .2s; }
+    .nav-menu a:hover, .nav-menu a:focus-visible { color: var(--blue); }
+    .nav-menu .nav-menu-mobile { display: none; }
+    .nav-toggle { display: none; }
+    @media (max-width: 1024px) {
+      .nav-toggle { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; flex-shrink: 0; padding: 0; border: 1px solid var(--border); border-radius: 10px; background: var(--white); color: var(--dark); cursor: pointer; }
+      .nav-toggle svg { width: 20px; height: 20px; }
+      .nav-toggle .ic-close { display: none; }
+      nav.menu-open .nav-toggle .ic-open { display: none; }
+      nav.menu-open .nav-toggle .ic-close { display: block; }
+      .nav-menu { display: none; position: absolute; top: 100%; left: 0; right: 0; margin: 0; flex-direction: column; align-items: stretch; gap: 0; background: var(--white); border-bottom: 1px solid var(--border); box-shadow: 0 14px 28px rgba(30,30,36,.10); padding: 6px 24px 14px; }
+      nav.menu-open .nav-menu { display: flex; }
+      .nav-menu a { padding: 13px 0; font-size: 15.5px; border-bottom: 1px solid #eef0f3; }
+      .nav-menu a:last-child { border-bottom: none; }
+      .nav-menu .nav-menu-mobile { display: block; }
+      .nav-right .btn-signin { display: none; }
+    }
+
+    /* ── Price math ── */
+    .price-math { max-width: 860px; margin: 36px auto 0; padding: 28px 32px; border-radius: var(--radius); background: var(--white); border: 1px solid var(--border); display: flex; align-items: center; gap: 32px; }
+    .pm-copy { flex: 1; min-width: 0; }
+    .pm-copy h3 { font-family: var(--font-display); font-size: 21px; font-weight: 800; color: var(--dark); line-height: 1.3; margin: 0 0 8px; }
+    .pm-copy p { font-size: 15px; color: var(--mid); line-height: 1.65; margin: 0; }
+    .pm-copy .pm-note { margin-top: 10px; font-size: 14px; font-weight: 600; color: #06a296; }
+    .pm-table { flex-shrink: 0; border-collapse: collapse; font-size: 14px; }
+    .pm-table th, .pm-table td { padding: 9px 14px; text-align: start; border-bottom: 1px solid #eef0f3; white-space: nowrap; }
+    .pm-table thead th { font-size: 12.5px; font-weight: 700; color: var(--mid); }
+    .pm-table td { color: var(--mid); }
+    .pm-table td:first-child { font-weight: 600; color: var(--dark); }
+    .pm-table .pm-us { color: var(--blue); font-weight: 800; }
+    .pm-table thead .pm-us { color: var(--blue); }
+    .pm-table tbody tr:last-child td { border-bottom: none; }
+    @media (max-width: 760px) {
+      .price-math { flex-direction: column; align-items: stretch; padding: 24px 20px; gap: 18px; }
+      .pm-table { width: 100%; }
+      .pm-table th, .pm-table td { padding: 9px 8px; white-space: normal; }
+    }
+    @media (max-width: 400px) { .price-math { padding: 20px 14px; } .pm-table { font-size: 13px; } .pm-table th, .pm-table td { padding: 8px 5px; } }
+
+    /* ── Security strip ── */
+    .sec-strip { max-width: 860px; margin: 36px auto 0; }
+    .sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 14px; }
+    .sec-head h3 { font-family: var(--font-display); font-size: 19px; font-weight: 800; color: var(--dark); margin: 0; }
+    .sec-head a { font-size: 14px; font-weight: 600; color: var(--blue); text-decoration: none; }
+    .sec-head a:hover { text-decoration: underline; }
+    .sec-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    .sec-item { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; }
+    .sec-item svg { width: 22px; height: 22px; color: var(--blue); margin-bottom: 8px; }
+    .sec-item b { display: block; font-size: 14.5px; color: var(--dark); margin-bottom: 4px; }
+    .sec-item span { font-size: 13px; color: var(--mid); line-height: 1.55; }
+    @media (max-width: 860px) { .sec-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 359px) { .sec-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 480px) { .sec-item { padding: 14px 12px; } }
   </style>
   <!-- Google Ads tag and Meta Pixel load from consent.js -->
   <script src="/consent.js" defer></script>
@@ -1585,10 +1641,19 @@
         <img src="/icon-96.png" alt="" width="48" height="48" />
         <span class="brand-name">FlexDays</span>
       </a>
+      <div class="nav-menu" id="nav-menu">
+        <a href="#features">المزايا</a>
+        <a href="#pricing">الأسعار</a>
+        <a href="/ar/#faq">الأسئلة الشائعة</a>
+        <a href="/ar/blog/">المدونة</a>
+        <a href="/ar/security">الأمان</a>
+        <a class="nav-menu-mobile" href="https://portal.flexdays.app/login">تسجيل الدخول</a>
+      </div>
       <div class="nav-right">
         <a href="/timesheet-software" class="lang" lang="en" hreflang="en">English</a>
         <a href="https://portal.flexdays.app/login" class="btn btn-signin btn-nav">تسجيل الدخول</a>
         <a href="https://portal.flexdays.app/register" class="btn btn-primary btn-nav"><span class="cta-long">ابدأ مجانًا</span><span class="cta-short">إنشاء حساب</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="القائمة"><svg class="ic-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
       </div>
     </div>
   </div>
@@ -1934,6 +1999,30 @@
         </ul>
       </div>
     </div>
+    <div class="price-math reveal">
+      <div class="pm-copy">
+        <h3>لا تدفع أبدًا عن أول 10 موظفين.</h3>
+        <p>في التسعير لكل مستخدم، يُحتسب كل موظف بمجرد تجاوز الحد المجاني. أما FlexDays فيحتسب فقط الموظفين بعد أول 10، وتتبّع الوقت مشمول دون أي تكلفة إضافية.</p>
+        <p class="pm-note">بعد تجاوز 10 موظفين، توفّر <bdi>$240</bdi> كل عام.</p>
+      </div>
+      <table class="pm-table">
+        <thead><tr><th>حجم الفريق</th><th>كل موظف بـ <bdi>$2</bdi></th><th class="pm-us">FlexDays</th></tr></thead>
+        <tbody>
+          <tr><td>25 موظفًا</td><td><bdi>$50</bdi> شهريًا</td><td class="pm-us"><bdi>$30</bdi> شهريًا</td></tr>
+          <tr><td>50 موظفًا</td><td><bdi>$100</bdi> شهريًا</td><td class="pm-us"><bdi>$80</bdi> شهريًا</td></tr>
+          <tr><td>100 موظف</td><td><bdi>$200</bdi> شهريًا</td><td class="pm-us"><bdi>$180</bdi> شهريًا</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="sec-strip reveal">
+      <div class="sec-head"><h3>بيانات الموارد البشرية في أمان.</h3><a href="/ar/security">كيف نحمي بياناتك ←</a></div>
+      <div class="sec-grid">
+        <div class="sec-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><b>اتصالات مشفّرة</b><span>كل الاتصالات تتم عبر HTTPS (TLS) على الويب وفي تطبيق الجوال.</span></div>
+        <div class="sec-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/></svg><b>خلف Cloudflare</b><span>لا يمكن الوصول إلى خوادمنا إلا عبر جدار حماية Cloudflare.</span></div>
+        <div class="sec-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg><b>عزل بيانات كل شركة</b><span>أمان على مستوى الصفوف في قاعدة البيانات يفصل بيانات كل شركة عن غيرها.</span></div>
+        <div class="sec-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/></svg><b>تسجيل دخول محمي</b><span>تُخزَّن كلمات المرور مُجزّأة بخوارزمية bcrypt، وتنتهي الجلسات سريعًا.</span></div>
+      </div>
+    </div>
     <div class="nodemo reveal">
       <div class="nodemo-copy">
         <h3>بلا عرض توضيحي. بلا مكالمة مبيعات. سجّل وابدأ.</h3>
@@ -2127,6 +2216,17 @@
     revealEls.forEach(el => io.observe(el));
   }
 
+</script>
+<script>
+  // Phone menu: open/close, and close after picking a link
+  (function () {
+    var nav = document.querySelector('nav[aria-label="Primary"]'), btn = nav && nav.querySelector('.nav-toggle');
+    if (!btn) return;
+    function set(open) { nav.classList.toggle('menu-open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+    btn.addEventListener('click', function () { set(!nav.classList.contains('menu-open')); });
+    nav.querySelectorAll('.nav-menu a').forEach(function (a) { a.addEventListener('click', function () { set(false); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+  })();
 </script>
 </body>
 </html>
