@@ -865,8 +865,11 @@
       at(10400, function () { focus(null); });
       at(12400, play);
     }
-    function start() { if (running) return; running = true; play(); }
-    function stop() { running = false; timers.forEach(clearTimeout); timers = []; after(); }
+    // Only when the cards sit side by side: on phones they are stacked, so the
+    // story would play on cards that are off screen. Phones keep the static cards.
+    var sideBySide = window.matchMedia('(min-width: 641px)');
+    function start() { if (running || !sideBySide.matches) return; running = true; play(); }
+    function stop() { if (!running) return; running = false; timers.forEach(clearTimeout); timers = []; after(); }
 
     var visible = false;
     new IntersectionObserver(function (en) {
@@ -875,6 +878,7 @@
       else stop();
     }, { threshold: 0.45 }).observe(trio);
     document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else if (visible) start(); });
+    sideBySide.addEventListener('change', function () { if (!sideBySide.matches) stop(); else if (visible) start(); });
   })();
 
   runScroll();
