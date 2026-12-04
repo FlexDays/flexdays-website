@@ -596,5 +596,129 @@
     steps.forEach(function (s) { io.observe(s); });
   });
 
+  // ── 14. Hero: live cards follow the mouse a little (parallax) ────────────
+  var shot = document.querySelector('.hero-shot');
+  if (shot && finePointer && !reduce && shot.querySelector('.hx-chip')) {
+    var hero = shot.closest('section') || shot, hf = 0;
+    hero.addEventListener('pointermove', function (ev) {
+      cancelAnimationFrame(hf);
+      hf = requestAnimationFrame(function () {
+        var r = hero.getBoundingClientRect();
+        shot.style.setProperty('--hx', ((ev.clientX - r.left) / r.width * 2 - 1).toFixed(3));
+        shot.style.setProperty('--hy', ((ev.clientY - r.top) / r.height * 2 - 1).toFixed(3));
+      });
+    });
+    hero.addEventListener('pointerleave', function () {
+      cancelAnimationFrame(hf);
+      shot.style.setProperty('--hx', 0); shot.style.setProperty('--hy', 0);
+    });
+  }
+
+  // ── 15. data-marquee: one gliding row that loops forever ─────────────────
+  if (!reduce) {
+    $$('[data-marquee]').forEach(function (box) {
+      var items = Array.prototype.slice.call(box.children);
+      if (!items.length) return;
+      // the strip moves as a whole; per-item scroll reveals would leave clones hidden
+      items.forEach(function (el) {
+        el.classList.remove('reveal'); el.removeAttribute('data-reveal');
+        el.style.removeProperty('--d'); el.style.removeProperty('--i');
+      });
+      var track = document.createElement('div');
+      track.className = 'fx-mq-track';
+      items.forEach(function (el) { track.appendChild(el); });
+      box.appendChild(track);
+      box.classList.add('fx-mq');
+      function cloneSet() {
+        items.forEach(function (el) {
+          var c = el.cloneNode(true);
+          c.setAttribute('aria-hidden', 'true');
+          c.classList.add('fx-mq-clone');
+          if (c.matches('a, button')) c.tabIndex = -1;
+          $$('a, button', c).forEach(function (x) { x.tabIndex = -1; });
+          track.appendChild(c);
+        });
+      }
+      // repeat until half the track is wider than the box, then double it
+      var guard = 0;
+      while (track.scrollWidth < box.clientWidth && guard++ < 6) cloneSet();
+      var half = track.children.length;
+      for (var k = 0; k < half; k++) {
+        var c = track.children[k].cloneNode(true);
+        c.setAttribute('aria-hidden', 'true');
+        if (c.matches('a, button')) c.tabIndex = -1;
+        track.appendChild(c);
+      }
+      // constant speed whatever the content width (~45px per second)
+      track.style.setProperty('--mq-dur', Math.max(20, track.scrollWidth / 2 / 45) + 's');
+    });
+  }
+
+  // ── 16. Headings: split into words that blur in one after another ────────
+  if (!reduce && hasIO) {
+    var heads = $$('.section-title, .mods-head h2, [data-words]').filter(function (h) {
+      return !h.closest('nav, footer, .hero') && h.textContent.trim().length;
+    });
+    heads.forEach(function (h) {
+      var n = 0;
+      (function walk(node) {
+        Array.prototype.slice.call(node.childNodes).forEach(function (ch) {
+          if (ch.nodeType === 3) {
+            var frag = document.createDocumentFragment();
+            ch.textContent.split(/(\s+)/).forEach(function (part) {
+              if (!part) return;
+              if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); return; }
+              var s = document.createElement('span');
+              s.className = 'fx-w'; s.textContent = part; s.style.setProperty('--w', n++);
+              frag.appendChild(s);
+            });
+            ch.replaceWith(frag);
+          } else if (ch.nodeType === 1 && !/^(BR|SVG)$/i.test(ch.tagName)) {
+            walk(ch);
+          }
+        });
+      })(h);
+      h.classList.add('fx-words');
+    });
+    onceInView(heads, function (h) { h.classList.add('is-in'); }, { threshold: 0.3 });
+  }
+
+  // ── 17. Cards: light that follows the cursor ─────────────────────────────
+  if (finePointer && !reduce) {
+    $$('.mod, .mtile, .tsf-step, [data-glow]').forEach(function (card) {
+      card.classList.add('fx-glow');
+      var edge = document.createElement('span');
+      edge.className = 'fx-glow-edge'; edge.setAttribute('aria-hidden', 'true');
+      card.appendChild(edge);
+      var gf = 0;
+      card.addEventListener('pointermove', function (ev) {
+        cancelAnimationFrame(gf);
+        gf = requestAnimationFrame(function () {
+          var r = card.getBoundingClientRect();
+          card.style.setProperty('--gx', (ev.clientX - r.left) + 'px');
+          card.style.setProperty('--gy', (ev.clientY - r.top) + 'px');
+          card.classList.add('is-lit');
+        });
+      });
+      card.addEventListener('pointerleave', function () { cancelAnimationFrame(gf); card.classList.remove('is-lit'); });
+    });
+  }
+
+  // ── 18. Buttons: ripple from the click point ─────────────────────────────
+  if (!reduce) {
+    document.addEventListener('pointerdown', function (ev) {
+      var b = ev.target.closest && ev.target.closest('.btn');
+      if (!b) return;
+      var r = b.getBoundingClientRect();
+      var dot = document.createElement('span');
+      dot.className = 'fx-ripple'; dot.setAttribute('aria-hidden', 'true');
+      dot.style.left = (ev.clientX - r.left) + 'px';
+      dot.style.top = (ev.clientY - r.top) + 'px';
+      dot.style.setProperty('--rs', (Math.hypot(r.width, r.height) * 2.2 / 12).toFixed(1));
+      b.appendChild(dot);
+      setTimeout(function () { dot.remove(); }, 700);
+    });
+  }
+
   runScroll();
 })();
