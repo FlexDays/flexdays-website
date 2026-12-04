@@ -217,7 +217,7 @@
       el.textContent = el.dataset.fxText.replace(/\d[\d,.]*/, '0');
     });
     onceInView(counters, function (el) {
-      var target = parseFloat(el.dataset.count) || 0, t0 = performance.now(), D = 400;
+      var target = parseFloat(el.dataset.count) || 0, t0 = performance.now(), D = parseInt(el.dataset.countMs, 10) || 400;
       (function step(now) {
         var p = Math.min((now - t0) / D, 1);
         var v = Math.round(target * (1 - Math.pow(1 - p, 3)));
@@ -719,6 +719,163 @@
       setTimeout(function () { dot.remove(); }, 700);
     });
   }
+
+  // ── 19. Hero: typed word that rotates (.hx-type data-words="a|b|c") ──────
+  $$('.hx-type[data-words]').forEach(function (el) {
+    var words = el.getAttribute('data-words').split('|');
+    if (reduce || words.length < 2) return;
+    var caret = document.createElement('span');
+    caret.className = 'hx-caret';
+    el.after(caret);
+    var w = 0, chars = Array.from(words[0]), n = chars.length;
+    function tick() {
+      if (document.hidden) { setTimeout(tick, 600); return; }
+      if (n >= chars.length && el.dataset.phase !== 'del') {
+        el.dataset.phase = 'del'; setTimeout(tick, 1900); return;  // hold the full word
+      }
+      if (el.dataset.phase === 'del') {
+        n--; el.textContent = chars.slice(0, n).join('');
+        if (n <= 0) { el.dataset.phase = 'type'; w = (w + 1) % words.length; chars = Array.from(words[w]); setTimeout(tick, 280); }
+        else setTimeout(tick, 32);
+        return;
+      }
+      n++; el.textContent = chars.slice(0, n).join('');
+      if (n >= chars.length) el.dataset.phase = 'hold';
+      setTimeout(tick, n >= chars.length ? 0 : 65 + Math.random() * 45);
+    }
+    setTimeout(tick, 1500);
+  });
+
+  // ── 20. Magnetic buttons: lean toward a nearby cursor ────────────────────
+  if (finePointer && !reduce) {
+    var magnets = $$('.waitlist .btn-primary, .hero-actions .btn-primary, .tour-play, [data-magnetic]');
+    magnets.forEach(function (m) { m.classList.add('fx-magnet'); });
+    var mf = 0, mx = 0, my = 0;
+    if (magnets.length) window.addEventListener('pointermove', function (ev) {
+      mx = ev.clientX; my = ev.clientY;
+      if (mf) return;
+      mf = requestAnimationFrame(function () {
+        mf = 0;
+        magnets.forEach(function (m) {
+          var r = m.getBoundingClientRect();
+          var cx = r.left + r.width / 2, cy = r.top + r.height / 2, dx = mx - cx, dy = my - cy;
+          var reach = Math.max(r.width, r.height) / 2 + 60;
+          var near = Math.abs(dx) < reach && Math.abs(dy) < reach;
+          m.classList.toggle('is-near', near);
+          m.style.setProperty('--mgx', near ? Math.max(-12, Math.min(12, dx * 0.22)).toFixed(1) + 'px' : '0px');
+          m.style.setProperty('--mgy', near ? Math.max(-10, Math.min(10, dy * 0.3)).toFixed(1) + 'px' : '0px');
+        });
+      });
+    }, { passive: true });
+  }
+
+  // ── 21. Trio: the four cards act out one leave request, on a loop ────────
+  var trio = document.querySelector('.tsf-steps');
+  var tSteps = trio ? $$(':scope > .tsf-step', trio) : [];
+  if (trio && tSteps.length === 4 && !reduce && hasIO) (function () {
+    var s1 = tSteps[0], s2 = tSteps[1], s3 = tSteps[2], s4 = tSteps[3];
+    var q = function (el, sel) { return el.querySelector(sel); };
+    var cells2 = $$('.tsf-week .leave', s2), label2 = q(s2, '.tsf-label b');
+    var expB = q(s2, '.tsf-sum > div:first-child b'), leaveB = q(s2, '.tsf-sum .is-leave b'), dueB = q(s2, '.tsf-sum .is-due b');
+    var balB = q(s3, '.tsf-bal strong'), balEm = q(s3, '.tsf-bal em'), bar = q(s3, '.tsf-bar'), live = q(s3, '.tsf-live');
+    var row4 = q(s4, '.tsf-row .tsf-week'), cells4 = row4 ? $$('.leave', row4) : [];
+    if (!cells2.length || !label2 || !leaveB || !dueB || !balB || !bar) return;
+
+    var num = function (el) { return parseInt((el.textContent.match(/\d+/) || ['0'])[0], 10); };
+    var orig = { leave: leaveB.textContent, due: dueB.textContent, bal: balB.textContent };
+    var exp = expB ? num(expB) : 40, leaveN = num(leaveB), dueN = num(dueB), balN = num(balB);
+    var balFrom = parseFloat(bar.style.getPropertyValue('--from')) || balN + 2;
+    var setNum = function (el, tpl, v) { el.textContent = tpl.replace(/\d+/, v); };
+    function count(el, tpl, a, b, ms) {
+      var t0 = performance.now();
+      (function step(now) {
+        var p = Math.min((now - t0) / ms, 1), e = 1 - Math.pow(1 - p, 3);
+        setNum(el, tpl, Math.round(a + (b - a) * e));
+        if (p < 1 && running) requestAnimationFrame(step); else if (p >= 1) el.textContent = el === leaveB ? orig.leave : el === dueB ? orig.due : orig.bal;
+      })(t0);
+    }
+
+    var cursor = document.createElement('div');
+    cursor.className = 'fx-cursor'; cursor.setAttribute('aria-hidden', 'true');
+    cursor.innerHTML = '<svg viewBox="0 0 24 24"><path d="M4 2.5 19.5 12l-6.8 1.6 3.9 7.2-2.9 1.5-3.8-7.3L4.8 19.6z" fill="#0d253f" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg>';
+    trio.appendChild(cursor);
+    trio.classList.add('tsf-story');
+
+    function point(el) {
+      var a = el.getBoundingClientRect(), b = trio.getBoundingClientRect();
+      return { x: a.left - b.left + a.width / 2, y: a.top - b.top + a.height / 2 };
+    }
+    function moveTo(el) { var p = point(el); cursor.style.setProperty('--cx', (p.x - 4) + 'px'); cursor.style.setProperty('--cy', (p.y - 3) + 'px'); }
+    function tap(el) {
+      var p = point(el), d = document.createElement('span');
+      d.className = 'fx-tap'; d.style.left = p.x + 'px'; d.style.top = p.y + 'px';
+      trio.appendChild(d); setTimeout(function () { d.remove(); }, 700);
+      cursor.classList.remove('tap'); void cursor.offsetWidth; cursor.classList.add('tap');
+    }
+    function flip(cell) { cell.classList.remove('fx-cell-off'); cell.classList.remove('fx-flip'); void cell.offsetWidth; cell.classList.add('fx-flip'); }
+    function focus(step) { tSteps.forEach(function (s) { s.classList.toggle('fx-on', s === step); }); }
+
+    function before() {                                  // the "not yet approved" state
+      cells2.concat(cells4).forEach(function (c) { c.classList.add('fx-cell-off'); c.classList.remove('fx-flip'); });
+      label2.classList.add('fx-hide');
+      setNum(leaveB, orig.leave, 0); setNum(dueB, orig.due, exp);
+      setNum(balB, orig.bal, balFrom);
+      if (balEm) balEm.classList.add('fx-hide');
+      if (live) live.classList.add('fx-hide');
+      s3.classList.add('fx-bar-full');
+    }
+    function after() {                                   // the page's static state
+      cells2.concat(cells4).forEach(function (c) { c.classList.remove('fx-cell-off', 'fx-flip'); });
+      label2.classList.remove('fx-hide');
+      leaveB.textContent = orig.leave; dueB.textContent = orig.due; balB.textContent = orig.bal;
+      if (balEm) balEm.classList.remove('fx-hide');
+      if (live) live.classList.remove('fx-hide');
+      s3.classList.remove('fx-bar-full');
+      focus(null); cursor.classList.remove('show');
+    }
+
+    var timers = [], running = false;
+    function at(ms, fn) { timers.push(setTimeout(function () { if (running) fn(); }, ms)); }
+    function play() {
+      timers.forEach(clearTimeout); timers = [];
+      before();
+      focus(s1);
+      moveTo(q(s1, '.tsf-week') || s1);
+      at(150, function () { cursor.classList.add('show'); });
+      at(1300, function () { focus(s2); moveTo(cells2[0]); });
+      at(2300, function () { tap(cells2[0]); flip(cells2[0]); });
+      if (cells2[1]) {
+        at(2700, function () { moveTo(cells2[1]); });
+        at(3400, function () { tap(cells2[1]); flip(cells2[1]); });
+      }
+      at(3900, function () {
+        label2.classList.remove('fx-hide');
+        count(leaveB, orig.leave, 0, leaveN, 700); count(dueB, orig.due, exp, dueN, 700);
+      });
+      at(4900, function () { focus(s3); moveTo(bar); });
+      at(5900, function () {
+        s3.classList.remove('fx-bar-full');
+        count(balB, orig.bal, balFrom, balN, 800);
+        if (balEm) balEm.classList.remove('fx-hide');
+        if (live) live.classList.remove('fx-hide');
+      });
+      at(7200, function () { focus(s4); if (cells4[0]) moveTo(cells4[0]); });
+      cells4.forEach(function (c, i) { at(8200 + i * 220, function () { if (i === 0) tap(c); flip(c); }); });
+      at(9400, function () { cursor.classList.remove('show'); });
+      at(10400, function () { focus(null); });
+      at(12400, play);
+    }
+    function start() { if (running) return; running = true; play(); }
+    function stop() { running = false; timers.forEach(clearTimeout); timers = []; after(); }
+
+    var visible = false;
+    new IntersectionObserver(function (en) {
+      visible = en[0].isIntersecting;
+      if (visible && !document.hidden) setTimeout(function () { if (visible) start(); }, 700);
+      else stop();
+    }, { threshold: 0.45 }).observe(trio);
+    document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else if (visible) start(); });
+  })();
 
   runScroll();
 })();
