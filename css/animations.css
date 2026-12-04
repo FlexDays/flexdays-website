@@ -363,6 +363,23 @@ body:has(.m-cta.show) .fx-top { bottom: calc(84px + env(safe-area-inset-bottom))
 .fx-pin .onb-steps .ts-point.is-done::after { transform: none; }
 /* phones and short screens: the stacked layout stays, the phone sits above the list */
 
+/* hero: customer count as a soft chip right under the main buttons */
+.hero-trust {
+  display: flex; width: fit-content; align-items: center; gap: 10px;
+  margin: 18px auto 0; padding: 7px 16px 7px 8px; border-radius: 999px;
+  background: rgba(255,255,255,.75); border: 1px solid rgba(22,121,215,.18);
+  box-shadow: 0 6px 18px -10px rgba(13,37,63,.25);
+  font-size: 14.5px; font-weight: 500; color: var(--dark, #1e1e24);
+  animation: rise .6s cubic-bezier(.22,.61,.36,1) .47s both;
+}
+html[dir="rtl"] .hero-trust { padding: 7px 8px 7px 16px; }
+.hero-trust strong { font-weight: 800; color: var(--blue, #1679d7); }
+.hero-trust-icon {
+  display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%;
+  background: linear-gradient(135deg, #1679d7, #09bccc); color: #fff;
+}
+.hero-trust-icon .icon { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+
 /* ── Homepage features: four core modules + "powered by" tiles (dark band) ── */
 .mods.mods {
   background: radial-gradient(1200px 600px at 50% 0%, #10304a 0%, #0b1a2e 60%);
