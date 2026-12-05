@@ -5565,57 +5565,71 @@ Get started free → See how it works
 
 ---
 
-# China Public Holidays 2027: Spring Festival and National Day
+# China Public Holidays 2027: Official Schedule and Workdays
 
 Source: https://www.flexdays.app/blog/china-public-holidays-2027
-Last updated: 2026-10-09
+Last updated: 2026-12-05
 
 Home › Blog › China public holidays 2027
 
 🇨🇳 Public holidays 2027
 
 ## China public holidays 2027:
-the complete list.
+the official schedule.
 
-All 13 statutory public holiday days in China for 2027, with the dates set by the lunar calendar and what to expect from the official holiday schedule.
+The official 2027 holiday schedule for China from the State Council: every break, the 13 statutory days behind them, and the 5 make-up working days.
 
-By the FlexDays team · Last updated 9 October 2026
+By the FlexDays team · Last updated 5 December 2026
 
-**13**public holiday days off in 2027
+**29**days off across 7 breaks
 
-**4**long weekends & breaks (3+ days)
+**13**statutory holiday days
 
-**7**holidays on a working day
+**5**make-up working days
 
 ### China public holidays 2027: full list
 
-Here's every public holiday day off in China in 2027, with the day of the week so you can plan rosters and leave ahead of time.
+Here's every official holiday break in China in 2027, with the days of the week so you can plan rosters and leave ahead of time.
 
 | Date | Day | Holiday | Status |
 | --- | --- | --- | --- |
-| 1 Jan | Fri | New Year's Day (元旦) 1 statutory day Set by law | Set by law |
-| 5–8 Feb | Fri–Mon | Spring Festival / Chinese New Year (春节) 4 statutory days, from New Year's Eve (5 Feb) to the 3rd day of the new year Set by law | Set by law |
-| 5 Apr | Mon | Qingming Festival (清明节) 1 statutory day Set by law | Set by law |
-| 1–2 May | Sat–Sun | Labour Day (劳动节) 2 statutory days, both on a weekend Set by law | Set by law |
-| 9 Jun | Wed | Dragon Boat Festival (端午节) 1 statutory day Set by law | Set by law |
-| 15 Sep | Wed | Mid-Autumn Festival (中秋节) 1 statutory day Set by law | Set by law |
-| 1–3 Oct | Fri–Sun | National Day (国庆节) 3 statutory days Set by law | Set by law |
+| 1–3 Jan | Fri–Sun | New Year's Day (元旦) 3 days off (1 statutory day) Official | Official |
+| 5–13 Feb | Fri–Sat | Spring Festival / Chinese New Year (春节) 9 days off, from New Year's Eve (5 Feb) to the 8th day of the new year (4 statutory days). Work on Sun 31 Jan and Sun 14 Feb Official | Official |
+| 3–5 Apr | Sat–Mon | Qingming Festival (清明节) 3 days off (1 statutory day) Official | Official |
+| 1–5 May | Sat–Wed | Labour Day (劳动节) 5 days off (2 statutory days). Work on Sat 8 May Official | Official |
+| 9 Jun | Wed | Dragon Boat Festival (端午节) 1 day off Official | Official |
+| 15 Sep | Wed | Mid-Autumn Festival (中秋节) 1 day off Official | Official |
+| 1–7 Oct | Fri–Thu | National Day Golden Week (国庆节) 7 days off (3 statutory days). Work on Sun 26 Sep and Sat 9 Oct Official | Official |
 
-The statutory days are fixed by China's national holiday regulations (13 days since 2025). The State Council usually publishes the full 2027 schedule, including swapped working days, around November 2026.
+Source: the State Council General Office notice on the 2027 holiday schedule (国办发明电〔2026〕10号), published on 5 November 2026 on gov.cn. China has 13 statutory holiday days; the rest of each break is made of weekend days moved by the schedule.
 
-### Long weekends in China in 2027
+### Make-up working days in 2027 (调休上班)
 
-With a Saturday & Sunday weekend, these holidays create breaks of three days or more. They're the busiest times for leave requests, so it pays to plan cover early.
+To create the longer breaks, the schedule moves five weekend days into working days. Employees work as normal on these days, so plan rosters and payroll for them.
+
+| Date | Day | Why it's a working day | Status |
+| --- | --- | --- | --- |
+| 31 Jan | Sun | Before Spring Festival Makes up for the 9-day Spring Festival break Working day | Working day |
+| 14 Feb | Sun | After Spring Festival Makes up for the 9-day Spring Festival break Working day | Working day |
+| 8 May | Sat | After Labour Day Makes up for the 5-day Labour Day break Working day | Working day |
+| 26 Sep | Sun | Before National Day Makes up for the 7-day National Day break Working day | Working day |
+| 9 Oct | Sat | After National Day Makes up for the 7-day National Day break Working day | Working day |
+
+### Long breaks in China in 2027
+
+The official schedule gives five breaks of three days or more. They're the busiest times for leave requests, so it pays to plan cover early.
 
 **Fri 1 – Sun 3 Jan**3 days New Year's Day
 
-**Fri 5 – Mon 8 Feb**4 days Spring Festival / Chinese New Year
+**Fri 5 – Sat 13 Feb**9 days Spring Festival / Chinese New Year
 
 **Sat 3 – Mon 5 Apr**3 days Qingming Festival
 
-**Fri 1 – Sun 3 Oct**3 days National Day
+**Sat 1 – Wed 5 May**5 days Labour Day
 
-These breaks are based on the statutory days plus normal weekends. The official schedule usually extends Spring Festival and National Day into longer breaks with make-up working days.
+**Fri 1 – Thu 7 Oct**7 days National Day Golden Week
+
+Dragon Boat Festival (Wed 9 June) and Mid-Autumn Festival (Wed 15 September) are single midweek days off with no swapped working days.
 
 📋 **Track these China holidays for your team.** Get our free leave tracker with automatic balances.
 
@@ -5629,13 +5643,13 @@ Managing leave for a whole team? FlexDays is leave management software with a mo
 
 China increased its statutory public holidays from 11 to 13 days in 2025: Chinese New Year's Eve became a holiday, and Labour Day became two days.
 
-#### Expect longer breaks and make-up working days
+#### Plan payroll for 5 make-up working days
 
-Each year the State Council turns these statutory days into longer breaks (like the Spring Festival and National Day "Golden Weeks") by moving weekend days. Employees then work on some Saturdays or Sundays to make up for it. The official 2027 schedule usually comes out in November 2026, so plan leave around it.
+The schedule moves weekend days to build the Spring Festival, Labour Day and National Day breaks, so staff work on Sun 31 Jan, Sun 14 Feb, Sat 8 May, Sun 26 Sep and Sat 9 Oct. Treat these as normal working days in rosters and timesheets.
 
 #### Working on a statutory holiday
 
-Under China's Labour Law, employees who work on a statutory public holiday must be paid at least 300% of their normal wage for that day.
+Under China's Labour Law, employees who work on a statutory public holiday must be paid at least 300% of their normal wage for that day. The moved rest days inside a break are not statutory days: employers can give time off in lieu or pay at least 200%.
 
 #### Holidays for some groups only
 
@@ -5645,19 +5659,23 @@ Some days are holidays only for certain people: a half day for women on Internat
 
 **How many public holidays does China have in 2027?**
 
-China has 13 statutory public holiday days in 2027: New Year's Day (1), Spring Festival (4), Qingming (1), Labour Day (2), Dragon Boat Festival (1), Mid-Autumn Festival (1) and National Day (3).
+China has 13 statutory public holiday days in 2027. The official schedule turns them into 29 days off across 7 breaks, with 5 make-up working days: Spring Festival (9 days), National Day (7), Labour Day (5), New Year (3), Qingming (3), Dragon Boat Festival (1) and Mid-Autumn Festival (1).
 
 **When is Chinese New Year 2027?**
 
-Chinese New Year falls on Saturday 6 February 2027. The statutory Spring Festival holiday runs from New Year's Eve on Friday 5 February to Monday 8 February.
+Chinese New Year falls on Saturday 6 February 2027. The official Spring Festival break runs for 9 days, from New Year's Eve on Friday 5 February to Saturday 13 February. Sunday 31 January and Sunday 14 February are working days.
 
-**When will the official 2027 holiday schedule be released?**
+**What are the make-up working days in China in 2027?**
 
-The State Council usually publishes the next year's holiday schedule, including make-up working days, in November.
+There are 5 make-up working days in 2027: Sunday 31 January, Sunday 14 February, Saturday 8 May, Sunday 26 September and Saturday 9 October.
+
+**When is Golden Week 2027 in China?**
+
+The National Day Golden Week runs from Friday 1 October to Thursday 7 October 2027. The Labour Day break runs from Saturday 1 May to Wednesday 5 May.
 
 **How much do employees earn for working on a public holiday in China?**
 
-At least 300% of their normal daily wage, under China's Labour Law.
+At least 300% of their normal daily wage for a statutory holiday day, under China's Labour Law. For the moved rest days inside a break, employers can give time off in lieu or pay at least 200%.
 
 This guide is for planning only and isn't legal advice. Holiday dates can change by official announcement, so always confirm with the relevant government source. We'll keep this page updated as dates are confirmed.
 
