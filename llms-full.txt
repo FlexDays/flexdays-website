@@ -64,7 +64,7 @@ All prices in US dollars. No setup fees, no annual contract, cancel anytime, 14-
 - Is company data secure? All traffic is encrypted over HTTPS and each company's data is separated inside the database, so one company can never see another's data.
 - Who makes FlexDays? beanvoid, a product studio based in Egypt.
 
-This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-03.
+This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-05.
 
 
 ---
@@ -83,6 +83,8 @@ Requests, approvals, balances and hours that always agree with each other, becau
 Get started free
 Watch the 1-min tour
 
+Trusted by **10+ companies**
+
 Get the app NEW GET IT ON Google Play Coming soon to the App Store
 
 No credit card
@@ -92,6 +94,12 @@ No credit card
 English and Arabic
 
 No demo or sales call
+
+**Leave approved**Marcus · Sick day · Today
+
+**Sara clocked in**09:02 · Office
+
+**Annual leave**14 of 21 days left
 
 Leave Management
 Timesheets
@@ -106,6 +114,11 @@ Product tour · 1 min
 ### See FlexDays in one minute.
 
 Request leave on the phone, approve it in the web portal, then the team calendar, timesheets, time tracking and reports.
+
+- 5min to set up your company
+- 10people stay free after your trial
+- 30days free trial, any team size
+- 2languages English and Arabic, built in
 
 Why FlexDays?
 
@@ -3455,7 +3468,7 @@ Built by two founders who were tired of overpriced, bloated HR tools. FlexDays i
 
 ---
 
-# FlexDays vs Connecteam: Leave & Time Tracking Compared (2026) | FlexDays
+# FlexDays vs Connecteam: Leave & Time Tracking Compared (2026)
 
 Source: https://www.flexdays.app/flexdays-vs-connecteam
 Last updated: 2026-11-30
@@ -3563,7 +3576,7 @@ Built by two founders who were tired of overpriced, bloated HR tools. FlexDays i
 
 ---
 
-# FlexDays vs Zoho People: HR & Leave Software Compared (2026) | FlexDays
+# FlexDays vs Zoho People: HR & Leave Software Compared (2026)
 
 Source: https://www.flexdays.app/flexdays-vs-zoho-people
 Last updated: 2026-11-30
@@ -3896,7 +3909,7 @@ Questions about billing or refunds: support@beanvoid.com.
 
 ---
 
-# US Federal Holidays 2027: Full List & Dates | FlexDays
+# US Federal Holidays 2027: All 11 Dates and Observed Days
 
 Source: https://www.flexdays.app/blog/us-federal-holidays-2027
 Last updated: 2026-10-09
@@ -4039,7 +4052,7 @@ Get started free → See how it works
 
 ---
 
-# UAE Public Holidays 2027: Full List | FlexDays
+# UAE Public Holidays 2027: Eid Al Fitr and Eid Al Adha Dates
 
 Source: https://www.flexdays.app/blog/uae-public-holidays-2027
 Last updated: 2026-10-09
@@ -4169,7 +4182,7 @@ Get started free → See how it works
 
 ---
 
-# Saudi Arabia Public Holidays 2027: Eid & SAMA | FlexDays
+# Saudi Arabia Public Holidays 2027: Eid and SAMA Bank Dates
 
 Source: https://www.flexdays.app/blog/saudi-arabia-public-holidays-2027
 Last updated: 2026-11-25
@@ -4315,7 +4328,7 @@ Get started free → See how it works
 
 ---
 
-# Egypt Public Holidays 2027: Full List & Eid Dates | FlexDays
+# Egypt Public Holidays 2027: Eid, Sham El-Nessim and More
 
 Source: https://www.flexdays.app/blog/egypt-public-holidays-2027
 Last updated: 2026-11-25
@@ -4453,7 +4466,7 @@ Get started free → See how it works
 
 ---
 
-# Qatar Public Holidays 2027: Full List & Eid Dates | FlexDays
+# Qatar Public Holidays 2027: Eid al-Fitr and Eid al-Adha Dates
 
 Source: https://www.flexdays.app/blog/qatar-public-holidays-2027
 Last updated: 2026-11-25
@@ -4574,7 +4587,7 @@ Get started free → See how it works
 
 ---
 
-# Kuwait Public Holidays 2027 & Eid Dates | FlexDays
+# Kuwait Public Holidays 2027: National Day and Eid Dates
 
 Source: https://www.flexdays.app/blog/kuwait-public-holidays-2027
 Last updated: 2026-11-25
@@ -4709,7 +4722,7 @@ Get started free → See how it works
 
 ---
 
-# Malaysia Public Holidays 2027: Full List | FlexDays
+# Malaysia Public Holidays 2027: National and State List
 
 Source: https://www.flexdays.app/blog/malaysia-public-holidays-2027
 Last updated: 2026-10-09
@@ -4856,7 +4869,7 @@ Get started free → See how it works
 
 ---
 
-# Singapore Public Holidays 2027: Full List | FlexDays
+# Singapore Public Holidays 2027: All 11 Dates and Long Weekends
 
 Source: https://www.flexdays.app/blog/singapore-public-holidays-2027
 Last updated: 2026-10-09
@@ -4988,7 +5001,7 @@ Get started free → See how it works
 
 ---
 
-# Philippines Holidays 2027: Full List | FlexDays
+# Philippines Holidays 2027: Regular and Special Days List
 
 Source: https://www.flexdays.app/blog/philippines-holidays-2027
 Last updated: 2026-10-09
@@ -5134,7 +5147,7 @@ Get started free → See how it works
 
 ---
 
-# Indonesia Public Holidays 2027 & Cuti Bersama | FlexDays
+# Indonesia Holidays 2027: Libur Nasional and Cuti Bersama
 
 Source: https://www.flexdays.app/blog/indonesia-public-holidays-2027
 Last updated: 2026-11-25
@@ -5284,7 +5297,7 @@ Get started free → See how it works
 
 ---
 
-# India Public Holidays 2027: Gazetted Holiday List | FlexDays
+# India Public Holidays 2027: Gazetted Holiday List and Dates
 
 Source: https://www.flexdays.app/blog/india-public-holidays-2027
 Last updated: 2026-11-25
@@ -5422,7 +5435,7 @@ Get started free → See how it works
 
 ---
 
-# Vietnam Public Holidays 2027: Tet & Full List | FlexDays
+# Vietnam Public Holidays 2027: Tet Dates and Full List
 
 Source: https://www.flexdays.app/blog/vietnam-public-holidays-2027
 Last updated: 2026-11-25
@@ -5552,7 +5565,7 @@ Get started free → See how it works
 
 ---
 
-# China Public Holidays 2027: Full List | FlexDays
+# China Public Holidays 2027: Spring Festival and National Day
 
 Source: https://www.flexdays.app/blog/china-public-holidays-2027
 Last updated: 2026-10-09
