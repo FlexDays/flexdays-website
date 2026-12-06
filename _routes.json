@@ -1,8 +1,0 @@
-{
-  "version": 1,
-  "include": ["/*"],
-  "exclude": [
-    "/*.webp", "/*.png", "/*.jpg", "/*.ico", "/*.mp4", "/*.xlsx", "/*.css", "/*.js", "/*.txt", "/*.xml",
-    "/*.webmanifest", "/img/*", "/css/*", "/js/*", "/ar/img/*", "/blog/*", "/ar/blog/*"
-  ]
-}

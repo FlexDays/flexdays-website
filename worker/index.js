@@ -12,7 +12,7 @@ const EGYPT_NOTE = {
 
 function visitorCountry(request) {
   const url = new URL(request.url);
-  const testHost = url.hostname === 'localhost' || url.hostname.endsWith('.pages.dev');
+  const testHost = url.hostname === 'localhost' || url.hostname.endsWith('.workers.dev');
   const override = url.searchParams.get('country');
   if (testHost && override) return override.toUpperCase();
   return request.cf?.country;
@@ -31,23 +31,21 @@ function toEgyptPrices(html) {
   return html.slice(0, bodyStart) + body;
 }
 
-// Legal pages already state both prices, so they stay the same for everyone.
-const UNCHANGED_PATHS = /^\/(ar\/)?(terms|privacy-policy|refund-policy|delete-account|security)(\.html)?\/?$/;
+// Only the price pages listed under run_worker_first in wrangler.jsonc reach this Worker; every other file is served directly.
+export default {
+  async fetch(request, env) {
+    if (visitorCountry(request) !== 'EG') return env.ASSETS.fetch(request);
 
-export async function onRequest(context) {
-  const { request } = context;
-  if (visitorCountry(request) !== 'EG' || UNCHANGED_PATHS.test(new URL(request.url).pathname)) return context.next();
+    const headers = new Headers(request.headers);
+    headers.delete('If-None-Match');
+    headers.delete('If-Modified-Since');
+    const response = await env.ASSETS.fetch(new Request(request, { headers }));
+    if (response.status !== 200 || !(response.headers.get('Content-Type') || '').includes('text/html')) return response;
 
-  const headers = new Headers(request.headers);
-  headers.delete('If-None-Match');
-  headers.delete('If-Modified-Since');
-  const response = await context.next(new Request(request, { headers }));
-  if (response.status !== 200 || !(response.headers.get('Content-Type') || '').includes('text/html')) return response;
-
-  const html = toEgyptPrices(await response.text());
-  const out = new Response(html, response);
-  out.headers.delete('Content-Length');
-  out.headers.delete('ETag');
-  out.headers.set('Cache-Control', 'private, no-cache');
-  return out;
-}
+    const out = new Response(toEgyptPrices(await response.text()), response);
+    out.headers.delete('Content-Length');
+    out.headers.delete('ETag');
+    out.headers.set('Cache-Control', 'private, no-cache');
+    return out;
+  },
+};

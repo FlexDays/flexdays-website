@@ -1,0 +1,9 @@
+worker/
+wrangler.jsonc
+scripts/
+.claude/
+.wrangler/
+.gitignore
+.assetsignore
+.git/
+.DS_Store
