@@ -1,13 +1,19 @@
-// Visitors in Egypt see the Egypt price ($1 per employee); everyone else gets the static pages unchanged.
-// Rough USD to EGP rate for the "about EGP X" note: update it by hand when the rate moves more than ~10%.
+// Visitors in Egypt see every FlexDays price in EGP (the $1 Egypt price); everyone else gets the static pages unchanged.
+// Rough USD to EGP rate: update it by hand when the rate moves more than ~10%.
 const EGP_PER_USD = 53;
 
 // Every FlexDays amount the pages show at $2 per employee, and the same amount at $1.
 const EGYPT_AMOUNTS = { 2: 1, 30: 15, 50: 25, 80: 40, 100: 50, 180: 90, 200: 100, 240: 120 };
 
+const egp = (usd, arabic) => {
+  const amount = (usd * EGP_PER_USD).toLocaleString('en-US');
+  return arabic ? `${amount} ج.م` : `EGP ${amount}`;
+};
+
+// Under the Pro price: the EGP figures are approximate because the charge is 1 US dollar per employee.
 const EGYPT_NOTE = {
-  en: `For companies based in Egypt: about EGP ${EGP_PER_USD} per employee, charged in US dollars, so your bank sets the final amount in pounds. Companies outside Egypt pay <bdi>$2</bdi>.`,
-  ar: `للشركات التي مقرها مصر: حوالي ${EGP_PER_USD} جنيهًا لكل موظف، وتُحصَّل بالدولار الأمريكي، لذا يحدد بنكك المبلغ النهائي بالجنيه. الشركات خارج مصر تدفع <bdi>$2</bdi>.`,
+  en: `About EGP ${EGP_PER_USD} per employee, charged as 1 US dollar, so the exact amount in pounds depends on your bank.`,
+  ar: `حوالي ${EGP_PER_USD} ج.م لكل موظف، ويُحصَّل 1 دولار أمريكي، لذا يعتمد المبلغ الدقيق بالجنيه على بنكك.`,
 };
 
 function visitorCountry(request) {
@@ -22,10 +28,12 @@ function toEgyptPrices(html) {
   const bodyStart = html.indexOf('<body');
   if (bodyStart < 0) return html;
   const arabic = /<html[^>]*\blang="ar"/.test(html);
+  const calc = arabic ? 'data-prefix="" data-suffix=" ج.م"' : 'data-prefix="EGP " data-suffix=""';
   const body = html
     .slice(bodyStart)
-    .replace(/\$(\d+)(?![\d.,])/g, (match, amount) => (amount in EGYPT_AMOUNTS ? '$' + EGYPT_AMOUNTS[amount] : match))
-    .replace('id="calc-n"', 'id="calc-n" data-seat="1"')
+    .replace(/\$(\d+)(?![\d.,])/g, (match, amount) => (amount in EGYPT_AMOUNTS ? egp(EGYPT_AMOUNTS[amount], arabic) : match))
+    .replace(/(EGP [\d,]+) in US dollars/g, '$1, charged in US dollars')
+    .replace('id="calc-n"', `id="calc-n" data-seat="${EGP_PER_USD}" ${calc}`)
     .replace(/<div class="plan-price plan-price-sm">[\s\S]*?<\/div>/g, price =>
       `${price}<div class="plan-desc" style="margin-bottom:12px">${arabic ? EGYPT_NOTE.ar : EGYPT_NOTE.en}</div>`);
   return html.slice(0, bodyStart) + body;

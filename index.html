@@ -2086,7 +2086,7 @@
     ['.hero', '#get-started', 'footer'].forEach(sel => { const el = document.querySelector(sel); if (el) ctaIO.observe(el); });
   }
 
-  // Pricing calculator: first 10 employees free, then data-seat dollars per employee a month (set for Egypt by functions/_middleware.js)
+  // Pricing calculator: first 10 employees free, then data-seat per employee a month (worker/index.js sets it in EGP for Egypt)
   const calcIn = document.getElementById('calc-n');
   if (calcIn) {
     const out = document.getElementById('calc-out');
@@ -2094,11 +2094,12 @@
     const note = document.getElementById('calc-note');
     const updateCalc = () => {
       const n = +calcIn.value, paid = Math.max(0, n - 10), seat = +(calcIn.dataset.seat || 2);
+      const money = v => (calcIn.dataset.prefix ?? '$') + v.toLocaleString('en-US') + (calcIn.dataset.suffix ?? '');
       out.textContent = n;
-      total.textContent = '$' + paid * seat;
+      total.textContent = money(paid * seat);
       note.textContent = paid ? note.dataset.paid.replace('{p}', paid) : note.dataset.free;
       const vs = document.getElementById('calc-vs');
-      if (vs) vs.innerHTML = vs.dataset.tpl.replace('{v}', () => '<s><bdi>$' + n * seat + '</bdi></s>');
+      if (vs) vs.innerHTML = vs.dataset.tpl.replace('{v}', () => '<s><bdi>' + money(n * seat) + '</bdi></s>');
     };
     calcIn.addEventListener('input', updateCalc);
     updateCalc();
