@@ -9,8 +9,8 @@ FlexDays is built for companies that want to replace spreadsheets, email chains,
 
 - Product: FlexDays, the HR super app
 - Status: live. Sign up free at https://portal.flexdays.app/register (web portal); the Android app is live on Google Play (https://play.google.com/store/apps/details?id=com.flexdays.flexdaysMobile); the iOS app is coming soon to the App Store
-- Pricing: every company gets its first 30 days free at any size; after that, the first 10 employees are free, with no time limit and no credit card; $2 per employee per month above 10 employees (you only pay for employees over 10); no setup fees; cancel anytime; 14-day refunds
-- Self-serve: no demo, sales call or quote needed; pricing is public and the same for every company, and you can sign up and start on your own in about five minutes
+- Pricing: every company gets its first 30 days free at any size; after that, the first 10 employees are free, with no time limit and no credit card; $2 per employee per month above 10 employees (you only pay for employees over 10); $1 per employee per month for companies based in Egypt, charged in US dollars; prices exclude VAT or sales tax; no setup fees; cancel anytime; 14-day refunds
+- Self-serve: no demo, sales call or quote needed; pricing is public and set by the country your company is in, and you can sign up and start on your own in about five minutes
 - Billing: handled securely by Paddle
 - Platforms: native Android app (iOS coming soon) plus a full web portal, always in sync
 - Setup: under 5 minutes with a guided 6-step checklist (company, public holidays, working days, leave types, org structure, employee import)
@@ -27,7 +27,7 @@ FlexDays is built for companies that want to replace spreadsheets, email chains,
 | 50 employees | $80 (40 paid employees x $2) |
 | 100 employees | $180 (90 paid employees x $2) |
 
-All prices in US dollars. No setup fees, no annual contract, cancel anytime, 14-day refunds.
+All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt pay $1 per employee instead of $2. No setup fees, no annual contract, cancel anytime, 14-day refunds.
 
 ## Features
 
@@ -64,7 +64,7 @@ All prices in US dollars. No setup fees, no annual contract, cancel anytime, 14-
 - Is company data secure? All traffic is encrypted over HTTPS and each company's data is separated inside the database, so one company can never see another's data.
 - Who makes FlexDays? beanvoid, a product studio based in Egypt.
 
-This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-05.
+This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-06.
 
 
 ---
@@ -370,7 +370,7 @@ Pro
 
 $2 / employee / month
 
-For teams with more than 10 employees.
+For teams with more than 10 employees. Prices exclude VAT or sales tax, which is added at checkout where it applies.
 
 - **Everything in Starter**
 - Scales with your headcount
@@ -391,7 +391,7 @@ $30 / month
 
 15 × $2 for employees over 10. Your first 10 are free.
 
-Plus your first 30 days free at any size. No setup fees, cancel anytime.
+Plus your first 30 days free at any size. No setup fees, cancel anytime. Tax not included.
 
 #### Your HR data, protected.
 
@@ -407,12 +407,12 @@ How we protect your data →
 
 #### No demo. No sales call. Just sign up.
 
-You don't need to talk to anyone to start. The price is right here on the page and it's the same for every company, so there's nothing to negotiate. Create your account and you're running in five minutes.
+You don't need to talk to anyone to start. The price is right here on the page, so there's nothing to negotiate. Create your account and you're running in five minutes.
 
 - No demo to book
 - No sales call
 - No quote to request
-- Same price for everyone
+- Public pricing
 
 Get started free
 
@@ -434,7 +434,7 @@ A flat $2 per employee per month, and you only pay for employees beyond the firs
 
 **Do I need to book a demo or talk to sales?**
 
-No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com.
+No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and set by the country your company is in, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com.
 
 **How long does setup take?**
 
@@ -716,7 +716,7 @@ Pro
 
 $2 / employee / month
 
-Everything in Starter, for teams with more than 10 employees.
+Everything in Starter, for teams with more than 10 employees. Prices exclude VAT or sales tax, which is added at checkout where it applies.
 
 - Everything in Starter
 - **Scales with your headcount**
@@ -750,12 +750,12 @@ How we protect your data →
 
 #### No demo. No sales call. Just sign up.
 
-You don't need to talk to anyone to start. The price is right here on the page and it's the same for every company, so there's nothing to negotiate. Create your account and you're running in five minutes.
+You don't need to talk to anyone to start. The price is right here on the page, so there's nothing to negotiate. Create your account and you're running in five minutes.
 
 - No demo to book
 - No sales call
 - No quote to request
-- Same price for everyone
+- Public pricing
 
 Get started free
 
@@ -794,7 +794,7 @@ Yes. FlexDays is a free leave management system for teams of up to 10 employees,
 
 **Do I need to book a demo or talk to sales?**
 
-No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com.
+No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and set by the country your company is in, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com.
 
 **Can it handle different leave types and multi-country holidays?**
 
@@ -1086,7 +1086,7 @@ Yes. FlexDays is free for teams of up to 10 employees, with no time limit and no
 
 **Do I need to book a demo or talk to sales?**
 
-No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com.
+No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and set by the country your company is in, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com.
 
 **Can timesheets be weekly or monthly?**
 
@@ -1139,7 +1139,7 @@ Pro
 
 $2 / employee / month
 
-Everything in Starter, for teams with more than 10 employees.
+Everything in Starter, for teams with more than 10 employees. Prices exclude VAT or sales tax, which is added at checkout where it applies.
 
 - Everything in Starter
 - **Scales with your headcount**
@@ -1173,12 +1173,12 @@ How we protect your data →
 
 #### No demo. No sales call. Just sign up.
 
-You don't need to talk to anyone to start. The price is right here on the page and it's the same for every company, so there's nothing to negotiate. Create your account and you're running in five minutes.
+You don't need to talk to anyone to start. The price is right here on the page, so there's nothing to negotiate. Create your account and you're running in five minutes.
 
 - No demo to book
 - No sales call
 - No quote to request
-- Same price for everyone
+- Public pricing
 
 Get started free
 
@@ -1421,7 +1421,7 @@ Yes. FlexDays is free for teams of up to 10 employees, with no time limit and no
 
 **Do I need to book a demo or talk to sales?**
 
-No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com.
+No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and set by the country your company is in, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com.
 
 **Can employees clock in and out?**
 
@@ -1474,7 +1474,7 @@ Pro
 
 $2 / employee / month
 
-Everything in Starter, for teams with more than 10 employees.
+Everything in Starter, for teams with more than 10 employees. Prices exclude VAT or sales tax, which is added at checkout where it applies.
 
 - Everything in Starter
 - **Scales with your headcount**
@@ -1508,12 +1508,12 @@ How we protect your data →
 
 #### No demo. No sales call. Just sign up.
 
-You don't need to talk to anyone to start. The price is right here on the page and it's the same for every company, so there's nothing to negotiate. Create your account and you're running in five minutes.
+You don't need to talk to anyone to start. The price is right here on the page, so there's nothing to negotiate. Create your account and you're running in five minutes.
 
 - No demo to book
 - No sales call
 - No quote to request
-- Same price for everyone
+- Public pricing
 
 Get started free
 
@@ -1794,7 +1794,7 @@ Yes, for teams of up to 10 employees, with no time limit and no credit card, and
 
 **Do I need to book a demo or talk to sales?**
 
-No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com.
+No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and set by the country your company is in, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com.
 
 Pricing
 
@@ -1827,7 +1827,7 @@ Pro
 
 $2 / employee / month
 
-Everything in Starter, for teams with more than 10 employees.
+Everything in Starter, for teams with more than 10 employees. Prices exclude VAT or sales tax, which is added at checkout where it applies.
 
 - Everything in Starter
 - **Scales with your headcount**
@@ -1861,12 +1861,12 @@ How we protect your data →
 
 #### No demo. No sales call. Just sign up.
 
-You don't need to talk to anyone to start. The price is right here on the page and it's the same for every company, so there's nothing to negotiate. Create your account and you're running in five minutes.
+You don't need to talk to anyone to start. The price is right here on the page, so there's nothing to negotiate. Create your account and you're running in five minutes.
 
 - No demo to book
 - No sales call
 - No quote to request
-- Same price for everyone
+- Public pricing
 
 Get started free
 
@@ -2160,7 +2160,7 @@ Pro
 
 $2 / employee / month
 
-Everything in Starter, for teams with more than 10 employees.
+Everything in Starter, for teams with more than 10 employees. Prices exclude VAT or sales tax, which is added at checkout where it applies.
 
 - Everything in Starter
 - **Scales with your headcount**
@@ -2194,12 +2194,12 @@ How we protect your data →
 
 #### No demo. No sales call. Just sign up.
 
-You don't need to talk to anyone to start. The price is right here on the page and it's the same for every company, so there's nothing to negotiate. Create your account and you're running in five minutes.
+You don't need to talk to anyone to start. The price is right here on the page, so there's nothing to negotiate. Create your account and you're running in five minutes.
 
 - No demo to book
 - No sales call
 - No quote to request
-- Same price for everyone
+- Public pricing
 
 Get started free
 
@@ -2246,7 +2246,7 @@ Your first 30 days are free at any size. After that, a flat $2 per employee/mont
 
 **Do I need to book a demo or talk to sales?**
 
-No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com.
+No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and set by the country your company is in, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com.
 
 **Can we bring over our existing leave balances?**
 
@@ -2524,7 +2524,7 @@ Pro
 
 $2 / employee / month
 
-Everything in Starter, for teams with more than 10 employees.
+Everything in Starter, for teams with more than 10 employees. Prices exclude VAT or sales tax, which is added at checkout where it applies.
 
 - Everything in Starter
 - **Scales with your headcount**
@@ -2558,12 +2558,12 @@ How we protect your data →
 
 #### No demo. No sales call. Just sign up.
 
-You don't need to talk to anyone to start. The price is right here on the page and it's the same for every company, so there's nothing to negotiate. Create your account and you're running in five minutes.
+You don't need to talk to anyone to start. The price is right here on the page, so there's nothing to negotiate. Create your account and you're running in five minutes.
 
 - No demo to book
 - No sales call
 - No quote to request
-- Same price for everyone
+- Public pricing
 
 Get started free
 
@@ -2583,7 +2583,7 @@ Yes, a flat $2 per employee/month above the free 10-employee tier, the same rate
 
 **Do I need to book a demo or talk to sales?**
 
-No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com.
+No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and set by the country your company is in, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com.
 
 **Can we start small and add people over time?**
 
@@ -2849,7 +2849,7 @@ Pro
 
 $2 / employee / month
 
-Everything in Starter, for teams with more than 10 employees.
+Everything in Starter, for teams with more than 10 employees. Prices exclude VAT or sales tax, which is added at checkout where it applies.
 
 - Everything in Starter
 - **Scales with your headcount**
@@ -2883,12 +2883,12 @@ How we protect your data →
 
 #### No demo. No sales call. Just sign up.
 
-You don't need to talk to anyone to start. The price is right here on the page and it's the same for every company, so there's nothing to negotiate. Create your account and you're running in five minutes.
+You don't need to talk to anyone to start. The price is right here on the page, so there's nothing to negotiate. Create your account and you're running in five minutes.
 
 - No demo to book
 - No sales call
 - No quote to request
-- Same price for everyone
+- Public pricing
 
 Get started free
 
@@ -2912,7 +2912,7 @@ Every company gets its first 30 days free, at any size. After that, your first 1
 
 **Do I need to book a demo or talk to sales?**
 
-No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com.
+No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and set by the country your company is in, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com.
 
 **Does it work for teams spread across several MENA markets?**
 
@@ -3178,7 +3178,7 @@ Pro
 
 $2 / employee / month
 
-Everything in Starter, for teams with more than 10 employees.
+Everything in Starter, for teams with more than 10 employees. Prices exclude VAT or sales tax, which is added at checkout where it applies.
 
 - Everything in Starter
 - **Scales with your headcount**
@@ -3212,12 +3212,12 @@ How we protect your data →
 
 #### No demo. No sales call. Just sign up.
 
-You don't need to talk to anyone to start. The price is right here on the page and it's the same for every company, so there's nothing to negotiate. Create your account and you're running in five minutes.
+You don't need to talk to anyone to start. The price is right here on the page, so there's nothing to negotiate. Create your account and you're running in five minutes.
 
 - No demo to book
 - No sales call
 - No quote to request
-- Same price for everyone
+- Public pricing
 
 Get started free
 
@@ -3241,7 +3241,7 @@ Every company gets its first 30 days free, at any size. After that, your first 1
 
 **Do I need to book a demo or talk to sales?**
 
-No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and the same for every company, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com.
+No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and set by the country your company is in, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com.
 
 **Does it work for remote teams across several countries?**
 

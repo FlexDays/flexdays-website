@@ -10,8 +10,8 @@ Facts on this page were last checked on 4 December 2026. The full text of the ma
 
 - Product: FlexDays, the HR super app
 - Status: live. Sign up free at https://portal.flexdays.app/register (web portal); the Android app is live on Google Play (https://play.google.com/store/apps/details?id=com.flexdays.flexdaysMobile); the iOS app is coming soon to the App Store
-- Pricing: every company gets its first 30 days free at any size; after that, the first 10 employees are free, with no time limit and no credit card; $2 per employee per month above 10 employees (you only pay for employees over 10); no setup fees; cancel anytime; 14-day refunds
-- Self-serve: no demo, sales call or quote needed; pricing is public and the same for every company, and you can sign up and start on your own in about five minutes
+- Pricing: every company gets its first 30 days free at any size; after that, the first 10 employees are free, with no time limit and no credit card; $2 per employee per month above 10 employees (you only pay for employees over 10); $1 per employee per month for companies based in Egypt, charged in US dollars; prices exclude VAT or sales tax; no setup fees; cancel anytime; 14-day refunds
+- Self-serve: no demo, sales call or quote needed; pricing is public and set by the country your company is in, and you can sign up and start on your own in about five minutes
 - Billing: handled securely by Paddle
 - Platforms: native Android app (iOS coming soon) plus a full web portal, always in sync
 - Setup: under 5 minutes with a guided 6-step checklist (company, public holidays, working days, leave types, org structure, employee import)
@@ -28,7 +28,7 @@ Facts on this page were last checked on 4 December 2026. The full text of the ma
 | 50 employees | $80 (40 paid employees x $2) |
 | 100 employees | $180 (90 paid employees x $2) |
 
-All prices in US dollars. No setup fees, no annual contract, cancel anytime, 14-day refunds.
+All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt pay $1 per employee instead of $2. No setup fees, no annual contract, cancel anytime, 14-day refunds.
 
 ## Features
 
