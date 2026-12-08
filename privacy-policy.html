@@ -96,7 +96,7 @@
     .policy table { width:100%; border-collapse:collapse; margin:10px 0 18px; font-size:15px; }
     .policy th { text-align:left; background:var(--bg); padding:10px 12px; font-family:var(--font-display); font-size:14px; border-bottom:1px solid var(--border); }
     .policy td { padding:10px 12px; border-bottom:1px solid #eef1f5; vertical-align:top; color:#33333b; }
-    .policy td:first-child { font-weight:600; white-space:nowrap; }
+    .policy td:first-child { font-weight:600; min-width:9em; } /* long names wrap instead of squeezing the next column */
     .callout { background:#f4f8fd; border-left:4px solid var(--blue); padding:14px 16px; border-radius:8px; margin:14px 0; }
     .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:8px 0 18px; }
     .scard { background:#fff; border:1px solid var(--border); border-radius:14px; padding:18px 20px; }

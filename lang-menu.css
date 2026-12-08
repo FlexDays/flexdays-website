@@ -23,3 +23,5 @@
 .lang-menu-list a:hover, .lang-menu-list a:focus-visible { background: #f2f6fb; outline: none; }
 .lang-menu-list a[aria-current="page"] { color: var(--blue, #1679D7); }
 .lang-menu-list a svg { flex: none; }
+/* Pages that style every `details summary::after` (FAQ "+" / "–") must not reach the globe button. */
+.lang-menu > summary::after, .lang-menu[open] > summary::after { content: none !important; display: none !important; }
