@@ -65,7 +65,7 @@
   var ICON_X = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
 
   var CSS =
-    '.fdsb{position:relative;z-index:101;background:linear-gradient(90deg,#0f5fae,#1679d7 45%,#0aa9b8);color:#fff;font-family:inherit}' +
+    '.fdsb{position:sticky;top:0;z-index:101;background:linear-gradient(90deg,#0f5fae,#1679d7 45%,#0aa9b8);color:#fff;font-family:inherit}' +
     '.fdsb-in{max-width:1200px;margin:0 auto;padding:9px 48px;display:flex;align-items:center;justify-content:center;gap:14px;font-size:14px;line-height:1.4;text-align:center}' +
     '.fdsb-ic{display:flex;width:20px;height:20px;flex-shrink:0}.fdsb-ic svg{width:20px;height:20px}' +
     '.fdsb-short{display:none}' +
@@ -243,12 +243,19 @@
     var nav = document.querySelector('nav[aria-label="Primary"]') || document.querySelector('body > nav');
     if (nav && nav.parentNode) nav.parentNode.insertBefore(bar, nav);
     else document.body.insertBefore(bar, document.body.firstChild);
+    // The bar stays pinned at the top while scrolling; the sticky nav sits just below it.
+    // When main.js slides the nav away on scroll down, it tucks behind the bar.
+    function pinNav() { if (nav) nav.style.top = bar.offsetHeight + 'px'; }
+    pinNav();
+    if (window.ResizeObserver) new ResizeObserver(pinNav).observe(bar);
+    else window.addEventListener('resize', pinNav);
     // On phones the whole bar is the button (the pill is hidden to keep it to one line).
     bar.querySelector('.fdsb-in').addEventListener('click', open);
     bar.querySelector('.fdsb-x').addEventListener('click', function (e) {
       e.stopPropagation();
       try { localStorage.setItem(HIDE_KEY, String(Date.now())); } catch (_) {}
       bar.remove();
+      if (nav) nav.style.top = '';
     });
   }
 
