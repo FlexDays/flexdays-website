@@ -39,9 +39,133 @@ function toEgyptPrices(html) {
   return html.slice(0, bodyStart) + body;
 }
 
-// Only the price pages listed under run_worker_first in wrangler.jsonc reach this Worker; every other file is served directly.
+// ── Free setup call requests (POST /api/setup-call) ─────────────────────────────────
+// The form in /setup-call.js posts here. The request is saved as a contact in a Brevo list
+// (BREVO_SETUP_LIST_ID) and the team gets an email they can reply to directly.
+// Needs the secret BREVO_API_KEY: npx wrangler secret put BREVO_API_KEY
+const ALLOWED_ORIGINS = ['https://flexdays.app', 'https://www.flexdays.app', 'https://portal.flexdays.app'];
+const TEAM_SIZES = ['1-10', '11-50', '51-200', '200+'];
+
+const json = (status, body, origin) => {
+  const headers = { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' };
+  if (origin) Object.assign(headers, { 'Access-Control-Allow-Origin': origin, Vary: 'Origin' });
+  return new Response(JSON.stringify(body), { status, headers });
+};
+
+const clean = (value, max) => String(value ?? '').replace(/[\u0000-\u001f\u007f]/g, ' ').trim().slice(0, max);
+const escapeHtml = (s) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+
+function allowedOrigin(request) {
+  const origin = request.headers.get('Origin');
+  if (!origin) return null;
+  const host = new URL(request.url).hostname;
+  const local = host === 'localhost' || host === '127.0.0.1' || host.endsWith('.workers.dev');
+  if (ALLOWED_ORIGINS.includes(origin) || (local && new URL(origin).hostname === host)) return origin;
+  return null;
+}
+
+async function brevo(env, path, body) {
+  return fetch(`https://api.brevo.com/v3${path}`, {
+    method: 'POST',
+    headers: { 'api-key': env.BREVO_API_KEY, 'Content-Type': 'application/json', Accept: 'application/json' },
+    body: JSON.stringify(body),
+  });
+}
+
+async function handleSetupCall(request, env) {
+  const origin = allowedOrigin(request);
+  if (request.method === 'OPTIONS') {
+    if (!origin) return new Response(null, { status: 403 });
+    return new Response(null, {
+      status: 204,
+      headers: {
+        'Access-Control-Allow-Origin': origin,
+        'Access-Control-Allow-Methods': 'POST',
+        'Access-Control-Allow-Headers': 'Content-Type',
+        'Access-Control-Max-Age': '86400',
+        Vary: 'Origin',
+      },
+    });
+  }
+  if (request.method !== 'POST') return json(405, { ok: false }, origin);
+  if (!origin) return json(403, { ok: false }, null);
+  if (!env.BREVO_API_KEY || !env.BREVO_SETUP_LIST_ID) return json(503, { ok: false, error: 'not_configured' }, origin);
+
+  let data;
+  try {
+    data = await request.json();
+  } catch {
+    return json(400, { ok: false, error: 'invalid' }, origin);
+  }
+  // Honeypot: real people never fill the hidden "website" field. Answer as if it worked.
+  if (clean(data.website, 200)) return json(200, { ok: true }, origin);
+
+  const name = clean(data.name, 80);
+  const email = clean(data.email, 120).toLowerCase();
+  const company = clean(data.company, 120);
+  const teamSize = TEAM_SIZES.includes(data.teamSize) ? data.teamSize : '';
+  const phone = clean(data.phone, 30);
+  const language = data.language === 'ar' ? 'Arabic' : 'English';
+  const hasAccount = data.hasAccount === true;
+  const notes = clean(data.notes, 600);
+  const source = clean(data.source, 200);
+  const timezone = clean(data.timezone, 60);
+  if (!name || !company || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json(400, { ok: false, error: 'invalid' }, origin);
+
+  const [firstName, ...rest] = name.split(/\s+/);
+  const attributes = {
+    FIRSTNAME: firstName,
+    LASTNAME: rest.join(' '),
+    COMPANY: company,
+    TEAM_SIZE: teamSize,
+    PHONE_WHATSAPP: phone,
+    PREFERRED_LANGUAGE: language,
+    HAS_ACCOUNT: hasAccount ? 'Yes' : 'No',
+    SETUP_NOTES: notes,
+  };
+  const contact = { email, attributes, listIds: [Number(env.BREVO_SETUP_LIST_ID)], updateEnabled: true };
+
+  let saved = await brevo(env, '/contacts', contact);
+  // A custom attribute missing in Brevo fails the whole call: save the contact with the names only
+  // rather than lose the request (the team email below still carries every detail).
+  if (saved.status === 400) {
+    saved = await brevo(env, '/contacts', { ...contact, attributes: { FIRSTNAME: firstName, LASTNAME: rest.join(' ') } });
+  }
+  const savedOk = saved.ok || saved.status === 204;
+
+  const rows = [
+    ['Name', name],
+    ['Email', email],
+    ['Company', company],
+    ['Team size', teamSize || 'Not given'],
+    ['WhatsApp / phone', phone || 'Not given'],
+    ['Call language', language],
+    ['Already has an account', hasAccount ? 'Yes' : 'No'],
+    ['Time zone', timezone || 'Unknown'],
+    ['Needs help with', notes || 'Not given'],
+    ['Sent from', source || 'Unknown'],
+    ['Saved to Brevo list', savedOk ? 'Yes' : `No (status ${saved.status})`],
+  ];
+  const mailed = await brevo(env, '/smtp/email', {
+    sender: { email: env.SENDER_EMAIL, name: 'FlexDays website' },
+    to: [{ email: env.NOTIFY_EMAIL }],
+    replyTo: { email, name },
+    subject: `Setup call request: ${company} (${teamSize || 'size not given'})`,
+    htmlContent:
+      '<p>A new free setup call request came in. Reply to this email to answer them directly.</p><table cellpadding="6" style="border-collapse:collapse">' +
+      rows.map(([k, v]) => `<tr><td style="color:#6B6B76">${k}</td><td><b>${escapeHtml(v)}</b></td></tr>`).join('') +
+      '</table>',
+  }).catch(() => null);
+
+  if (!savedOk && !(mailed && mailed.ok)) return json(502, { ok: false, error: 'upstream' }, origin);
+  return json(200, { ok: true }, origin);
+}
+
+// Only /api/setup-call and the price pages listed under run_worker_first in wrangler.jsonc reach this Worker;
+// every other file is served directly.
 export default {
   async fetch(request, env) {
+    if (new URL(request.url).pathname === '/api/setup-call') return handleSetupCall(request, env);
     if (visitorCountry(request) !== 'EG') return env.ASSETS.fetch(request);
 
     const headers = new Headers(request.headers);

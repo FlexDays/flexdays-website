@@ -2,12 +2,21 @@
   "name": "flexdays-website",
   "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
+  // Free setup call form (/api/setup-call). The Brevo API key is a secret: npx wrangler secret put BREVO_API_KEY
+  "vars": {
+    // Id of the Brevo list "Setup call requests" (scripts/brevo-setup-call.mjs creates it and prints the id).
+    "BREVO_SETUP_LIST_ID": "6",
+    // Who gets the email for each request, and the sender it comes from (must be a sender or domain verified in Brevo).
+    "NOTIFY_EMAIL": "hello@beanvoid.com",
+    "SENDER_EMAIL": "hello@beanvoid.com"
+  },
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    // Only pages that show prices run the Worker (Egypt pricing); everything else is served as plain static files.
+    // Only the setup call form endpoint and the pages that show prices run the Worker (Egypt pricing); everything else is served as plain static files.
     "run_worker_first": [
+      "/api/setup-call",
       "/",
       "/index.html",
       "/ar",
