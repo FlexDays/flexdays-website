@@ -3309,7 +3309,7 @@ Already have an account? Sign in
 # Best Free Leave Management Apps for Small Teams (2026) | FlexDays
 
 Source: https://www.flexdays.app/best-free-leave-management-apps
-Last updated: 2026-11-30
+Last updated: 2026-12-09
 
 Comparison
 
@@ -3332,7 +3332,7 @@ How each free plan compares, based on each vendor's public pricing page on 30 No
 | | FlexDays | Connecteam | LeaveBoard | Zoho People | Jibble |
 | --- | --- | --- | --- | --- | --- |
 | Free plan | Up to 10 employees, no time limit | Up to 10 users, free for life | Up to 9 employees | Up to 5 users, free forever | Unlimited users, free forever |
-| After the free plan | $2 per employee/month, only for employees beyond 10 | Priced per hub: HR hub from $29/month for the first 30 users (billed yearly) | $1.35 per employee/month, every employee | Per user/month for every user, priced by region | Paid tiers per user; check the vendor for current prices |
+| After the free plan | $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt) | Priced per hub: HR hub from $29/month for the first 30 users (billed yearly) | $1.35 per employee/month, every employee | Per user/month for every user, priced by region | Paid tiers per user; check the vendor for current prices |
 | Leave balances and approvals | Yes, free | Yes; balances with carryover need HR Advanced on paid plans | Yes | Yes, on the free edition | Time-off module with policies and accruals |
 | Timesheets and time tracking | Yes, included | Time clock is a separate Operations hub | Not included | Not in the free edition | Yes, its main strength |
 | Public holidays by country | Automatic by country and location | Not checked | Not checked | Not checked | Not checked |
@@ -3358,7 +3358,7 @@ FlexDays is an HR app for leave management, timesheets, a one-tap time tracker, 
 
 ##### Worth knowing
 
-- $2 per employee/month, only for employees beyond 10
+- $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt)
 - Web portal live now; iOS and Android apps arriving this month
 - Payroll is not built in yet
 
@@ -3443,7 +3443,7 @@ Monthly cost for the cheapest plan that tracks leave balances, using each vendor
 | 50 employees | $80 | $79 (HR Advanced), or $124 with the time clock hub | $67.50 | 50 × E£43.75 = E£2,187.50 |
 | Includes time tracking? | Yes | Only with the Operations hub | No | Not in the free edition |
 
-FlexDays: (employees − 10) × $2. Connecteam HR & Skills Advanced: $49 for the first 30 users plus $1.50 per additional user; Operations Basic: $29 for the first 30 users plus $0.80 per additional user. LeaveBoard PRO: $1.35 × employees (the free plan ends at 9). Zoho People's prices differ by country, so we show the Egyptian list price rather than convert currencies. Taxes are extra where they apply.
+FlexDays: (employees − 10) × $2, or × $1 for companies based in Egypt ($15 at 25 employees and $40 at 50, next to the Egyptian Zoho prices). Connecteam HR & Skills Advanced: $49 for the first 30 users plus $1.50 per additional user; Operations Basic: $29 for the first 30 users plus $0.80 per additional user. LeaveBoard PRO: $1.35 × employees (the free plan ends at 9). Zoho People's prices differ by country, so we show the Egyptian list price rather than convert currencies. Taxes are extra where they apply.
 
 How to choose
 
@@ -3622,7 +3622,7 @@ Built by two founders who were tired of overpriced, bloated HR tools. FlexDays i
 # FlexDays vs Zoho People: HR & Leave Software Compared (2026)
 
 Source: https://www.flexdays.app/flexdays-vs-zoho-people
-Last updated: 2026-11-30
+Last updated: 2026-12-09
 
 Comparison
 
@@ -3634,7 +3634,7 @@ Updated 30 November 2026. Written by the FlexDays team; competitor prices checke
 
 ### Short answer
 
-Choose **FlexDays** if you want simple leave management, timesheets and time tracking that are free for your first 10 employees and $2 per employee per month only beyond that, set up in under 5 minutes. Choose **Zoho People** if you already use Zoho's apps and want a broad HR suite with more modules, and are fine paying for every user once you pass its 5-user free edition.
+Choose **FlexDays** if you want simple leave management, timesheets and time tracking that are free for your first 10 employees and $2 per employee per month only beyond that ($1 for companies based in Egypt), set up in under 5 minutes. Choose **Zoho People** if you already use Zoho's apps and want a broad HR suite with more modules, and are fine paying for every user once you pass its 5-user free edition.
 
 Side by side
 
@@ -3644,7 +3644,7 @@ Side by side
 | --- | --- | --- |
 | Free plan | First 10 employees, no time limit | Up to 5 users, free forever |
 | Free plan includes | Every feature: leave, timesheets, time tracker, approvals, holidays | Employee database and time-off management |
-| Paid pricing | $2 per employee/month, only for employees beyond 10 | Per user/month for every user, priced by region (Egypt: from E£43.75 billed yearly) |
+| Paid pricing | $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt) | Per user/month for every user, priced by region (Egypt: from E£43.75 billed yearly) |
 | Time tracking and timesheets | Included | Not in the free edition |
 | Public holidays | Applied automatically by country and location | Not checked |
 | Languages | English and Arabic with right-to-left layout | Arabic website available; check the product for your language |
@@ -3655,14 +3655,14 @@ Cost
 
 ### What you'd pay each month
 
-| Team size | FlexDays | Zoho People Essential HR (Egypt list price) |
+| Team size | FlexDays (Egypt price) | Zoho People Essential HR (Egypt list price) |
 | --- | --- | --- |
 | 5 employees | $0 | Free edition |
 | 10 employees | $0 | E£437.50 |
-| 25 employees | $30 | E£1,093.75 |
-| 50 employees | $80 | E£2,187.50 |
+| 25 employees | $15 | E£1,093.75 |
+| 50 employees | $40 | E£2,187.50 |
 
-Zoho People prices differ by country and are shown here as Zoho's Egyptian list price for Essential HR (E£43.75 per user per month, billed yearly, local taxes extra) rather than converted. Check Zoho's pricing page for your region. FlexDays: (employees − 10) × $2 in US dollars. Prices checked 30 November 2026.
+Both columns show the price for a company based in Egypt. Zoho People prices differ by country and are shown here as Zoho's Egyptian list price for Essential HR (E£43.75 per user per month, billed yearly, local taxes extra) rather than converted. Check Zoho's pricing page for your region. FlexDays in Egypt: (employees − 10) × $1 in US dollars; elsewhere it is $2, so $30 at 25 employees and $80 at 50. Prices checked 30 November 2026.
 
 Verdict
 
@@ -3694,7 +3694,7 @@ Yes. FlexDays is free for your first 10 employees with every feature, while Zoho
 
 **How does pricing differ after the free plan?**
 
-FlexDays charges $2 per employee per month only for employees beyond the first 10. Zoho People charges per user for every user, with prices set by region; in Egypt, Essential HR starts at E£43.75 per user per month billed yearly.
+FlexDays charges $2 per employee per month ($1 for companies based in Egypt) only for employees beyond the first 10. Zoho People charges per user for every user, with prices set by region; in Egypt, Essential HR starts at E£43.75 per user per month billed yearly.
 
 **Does FlexDays support Arabic like Zoho?**
 
@@ -3819,11 +3819,11 @@ That's exactly what FlexDays is for. It automates leave, timesheets, approvals, 
 # Security | FlexDays
 
 Source: https://www.flexdays.app/security
-Last updated: 2026-10-10
+Last updated: 2026-12-09
 
 ## Security at FlexDays
 
-Last updated 10 October 2026 · Effective 10 October 2026
+Last updated 9 December 2026 · Effective 9 December 2026
 
 Your company's HR data is sensitive, and we treat it that way. Here is how FlexDays protects it, in plain language. We only list what is actually in place today.
 
@@ -3833,6 +3833,7 @@ Your company's HR data is sensitive, and we treat it that way. Here is how FlexD
 - Company data isolation
 - Account protection
 - Access and audit trail
+- Attendance proof
 - Payments
 - Privacy by design
 - Report a security issue
@@ -3881,17 +3882,37 @@ On iOS and Android, sign-in tokens are kept in the Keychain or Keystore, the sec
 
 ### 5. Access and audit trail
 
-FlexDays shows each person only what their role allows: employees see their own records, managers see their teams, and administrators manage the workspace. Changes are recorded in an audit trail (who changed what, and when), so administrators have a clear history.
+FlexDays shows each person only what their role allows: employees see their own records, managers see their teams, and administrators manage the workspace. Attendance records are seen only by the employee and by HR and administrators. Changes are recorded in an audit trail (who changed what, and when), so administrators have a clear history.
 
-### 6. Payments
+### 6. Attendance proof
+
+#### Signed by the employee's phone
+
+When an employee registers their phone, the app creates a key inside the phone's secure hardware (the Secure Enclave on iPhone, the Keystore on Android). The key never leaves the phone. Each arrival and departure is signed with it, and FlexDays checks the signature before marking the record as verified.
+
+#### Face ID or fingerprint, on the phone only
+
+The key works only after the phone checks the owner's Face ID or fingerprint, and it stops working if a new face or fingerprint is added. The check happens on the phone: FlexDays never receives biometric data.
+
+#### One phone per employee
+
+Each employee has one registered phone, and a phone can belong to only one employee. A new phone waits for HR to approve it, so a colleague can't record attendance for someone else from their own phone.
+
+#### Exact position never stored
+
+The phone's location is used only to match the employee to the company's location pins, then discarded. Only the result is kept, such as "Head office" or "Outside". Fake locations reported by the phone are flagged for HR.
+
+Nothing is blocked: a record that can't be proven is still saved and flagged for HR to review. HR's edits and voids keep who made them and why, and a voided record is kept, marked voided, rather than deleted.
+
+### 7. Payments
 
 Payments are handled by **Paddle**, our Merchant of Record and a PCI DSS compliant payment provider. Card details go straight to Paddle and never touch FlexDays' servers. Payment notifications from Paddle are verified with a cryptographic signature, so they can't be forged.
 
-### 7. Privacy by design
+### 8. Privacy by design
 
 The FlexDays apps and web portal contain no advertising or analytics trackers. We collect what the service needs, and our Privacy Policy lists every provider that processes data for us.
 
-### 8. Report a security issue
+### 9. Report a security issue
 
 If you think you've found a security problem in FlexDays, please email support@beanvoid.com with the details. Please don't access other people's data or disrupt the service while testing. We'll reply quickly, keep you updated, and credit you if you'd like.
 

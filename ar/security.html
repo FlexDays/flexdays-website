@@ -10,7 +10,7 @@
   <link rel="alternate" hreflang="ar" href="https://www.flexdays.app/ar/security" />
   <link rel="alternate" hreflang="x-default" href="https://www.flexdays.app/security" />
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebPage","@id":"https://www.flexdays.app/ar/security#webpage","url":"https://www.flexdays.app/ar/security","name":"الأمان | FlexDays","description":"كيف يحمي FlexDays بيانات شركتك: اتصالات مشفّرة، وحماية Cloudflare، وعزل بيانات الشركات على مستوى قاعدة البيانات، وكلمات مرور مجزّأة، ومدفوعات آمنة.","inLanguage":"ar","dateModified":"2026-10-10","isPartOf":{"@type":"WebSite","@id":"https://www.flexdays.app/#website","url":"https://www.flexdays.app/","name":"FlexDays"},"publisher":{"@type":"Organization","@id":"https://www.flexdays.app/#organization","name":"FlexDays","url":"https://www.flexdays.app/"}}
+  {"@context":"https://schema.org","@type":"WebPage","@id":"https://www.flexdays.app/ar/security#webpage","url":"https://www.flexdays.app/ar/security","name":"الأمان | FlexDays","description":"كيف يحمي FlexDays بيانات شركتك: اتصالات مشفّرة، وحماية Cloudflare، وعزل بيانات الشركات على مستوى قاعدة البيانات، وكلمات مرور مجزّأة، وحضور موقَّع من الهاتف، ومدفوعات آمنة.","inLanguage":"ar","dateModified":"2026-12-09","isPartOf":{"@type":"WebSite","@id":"https://www.flexdays.app/#website","url":"https://www.flexdays.app/","name":"FlexDays"},"publisher":{"@type":"Organization","@id":"https://www.flexdays.app/#organization","name":"FlexDays","url":"https://www.flexdays.app/"}}
   </script>
   <link rel="icon" href="/favicon.ico?v=2" sizes="any" />
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=2" />
@@ -132,9 +132,9 @@
 <main>
 <header class="hero"><div class="container">
   <h1>الأمان في FlexDays</h1>
-  <p class="updated">آخر تحديث 10 أكتوبر 2026 · سارية من 10 أكتوبر 2026</p>
+  <p class="updated">آخر تحديث 9 ديسمبر 2026 · سارية من 9 ديسمبر 2026</p>
   <p class="intro">بيانات الموارد البشرية لشركتك حساسة، ونتعامل معها على هذا الأساس. إليك كيف يحميها FlexDays، بلغة واضحة. ولا نذكر إلا ما هو مطبَّق فعلًا اليوم.</p>
-  <div class="toc"><strong>المحتويات</strong><ol><li><a href="#transit">البيانات أثناء النقل</a></li><li><a href="#network">حماية الشبكة</a></li><li><a href="#isolation">عزل بيانات الشركات</a></li><li><a href="#accounts">حماية الحسابات</a></li><li><a href="#access">الصلاحيات وسجل التدقيق</a></li><li><a href="#payments">المدفوعات</a></li><li><a href="#privacy">الخصوصية منذ التصميم</a></li><li><a href="#report">الإبلاغ عن مشكلة أمنية</a></li></ol></div>
+  <div class="toc"><strong>المحتويات</strong><ol><li><a href="#transit">البيانات أثناء النقل</a></li><li><a href="#network">حماية الشبكة</a></li><li><a href="#isolation">عزل بيانات الشركات</a></li><li><a href="#accounts">حماية الحسابات</a></li><li><a href="#access">الصلاحيات وسجل التدقيق</a></li><li><a href="#attendance">إثبات الحضور</a></li><li><a href="#payments">المدفوعات</a></li><li><a href="#privacy">الخصوصية منذ التصميم</a></li><li><a href="#report">الإبلاغ عن مشكلة أمنية</a></li></ol></div>
 </div></header>
 
 <div class="container policy">
@@ -151,15 +151,19 @@
   <div class="grid2"><div class="scard"><h3>كلمات مرور مجزّأة</h3><p>تُخزَّن كلمات المرور فقط كتجزئات bcrypt، فلا نستطيع رؤية كلمة مرورك أو استعادتها.</p></div><div class="scard"><h3>القفل المؤقت</h3><p>تؤدي محاولات تسجيل الدخول الفاشلة المتكررة إلى قفل الحساب مؤقتًا، ولرموز التحقق عدد محدود من المحاولات.</p></div><div class="scard"><h3>جلسات قصيرة الأجل</h3><p>تنتهي صلاحية رموز الوصول بعد 15 دقيقة. وتُخزَّن رموز الجلسات كتجزئات أحادية الاتجاه، وتغيير كلمة المرور يُنهي جلساتك الأخرى.</p></div><div class="scard"><h3>تخزين آمن على الهواتف</h3><p>على iOS وAndroid، تُحفظ رموز تسجيل الدخول في Keychain أو Keystore، وهما مساحتا التخزين الآمن المدمجتان في الهاتف.</p></div></div>
 
   <h2 id="access">5. الصلاحيات وسجل التدقيق</h2>
-  <p>يعرض FlexDays لكل شخص ما يسمح به دوره فقط: يرى الموظفون سجلاتهم، ويرى المديرون فرقهم، ويدير المسؤولون مساحة العمل. وتُسجَّل التغييرات في سجل تدقيق (من غيّر ماذا ومتى)، ليكون لدى المسؤولين سجل واضح.</p>
+  <p>يعرض FlexDays لكل شخص ما يسمح به دوره فقط: يرى الموظفون سجلاتهم، ويرى المديرون فرقهم، ويدير المسؤولون مساحة العمل. ولا يرى سجلات الحضور إلا الموظف نفسه وفريق الموارد البشرية والمسؤولون. وتُسجَّل التغييرات في سجل تدقيق (من غيّر ماذا ومتى)، ليكون لدى المسؤولين سجل واضح.</p>
 
-  <h2 id="payments">6. المدفوعات</h2>
+  <h2 id="attendance">6. إثبات الحضور</h2>
+  <div class="grid2"><div class="scard"><h3>موقَّع من هاتف الموظف</h3><p>عندما يسجّل الموظف هاتفه، ينشئ التطبيق مفتاحًا داخل العتاد الآمن في الهاتف (Secure Enclave على iPhone، وKeystore على Android). ولا يغادر المفتاح الهاتف أبدًا. ويُوقَّع به كل وصول ومغادرة، ويتحقق FlexDays من التوقيع قبل اعتبار السجل موثَّقًا.</p></div><div class="scard"><h3>Face ID أو بصمة الإصبع، على الهاتف فقط</h3><p>لا يعمل المفتاح إلا بعد أن يتحقق الهاتف من Face ID أو بصمة إصبع صاحبه، ويتوقف عن العمل إذا أُضيف وجه أو بصمة جديدة. ويجري التحقق على الهاتف: لا يتلقى FlexDays أي بيانات حيوية أبدًا.</p></div><div class="scard"><h3>هاتف واحد لكل موظف</h3><p>لكل موظف هاتف مسجَّل واحد، ولا يمكن أن ينتمي الهاتف إلا إلى موظف واحد. وينتظر الهاتف الجديد موافقة فريق الموارد البشرية، فلا يستطيع زميل تسجيل حضور شخص آخر من هاتفه.</p></div><div class="scard"><h3>الموقع الدقيق لا يُخزَّن أبدًا</h3><p>يُستخدم موقع الهاتف فقط لمطابقة الموظف مع دبابيس مواقع الشركة، ثم يُتخلَّص منه. ولا يُحفظ إلا النتيجة، مثل "المقر الرئيسي" أو "خارج المواقع". وتُميَّز المواقع المزيّفة التي يُبلغ عنها الهاتف لمراجعة فريق الموارد البشرية.</p></div></div>
+  <p>لا يُمنع أي تسجيل: فالسجل الذي يتعذّر إثباته يُحفظ مع ذلك ويُميَّز لمراجعة فريق الموارد البشرية. وتحتفظ تعديلات فريق الموارد البشرية وإلغاءاته بمن أجراها ولماذا، ويبقى السجل الملغى محفوظًا ومُعلَّمًا بأنه ملغى بدل حذفه.</p>
+
+  <h2 id="payments">7. المدفوعات</h2>
   <p>تتولى المدفوعات <strong>Paddle</strong>، البائع المسجَّل (Merchant of Record) لدينا ومزوّد دفع متوافق مع معيار PCI DSS. تذهب تفاصيل البطاقات مباشرة إلى Paddle ولا تمر أبدًا بخوادم FlexDays. ويُتحقق من إشعارات الدفع الواردة من Paddle بتوقيع مشفّر، فلا يمكن تزويرها.</p>
 
-  <h2 id="privacy">7. الخصوصية منذ التصميم</h2>
+  <h2 id="privacy">8. الخصوصية منذ التصميم</h2>
   <p>لا تحتوي تطبيقات FlexDays وبوابة الويب على أي أدوات تتبّع إعلانية أو تحليلية. نجمع ما تحتاجه الخدمة فقط، وتذكر <a href="/ar/privacy-policy">سياسة الخصوصية</a> كل مزوّد يعالج البيانات لصالحنا.</p>
 
-  <h2 id="report">8. الإبلاغ عن مشكلة أمنية</h2>
+  <h2 id="report">9. الإبلاغ عن مشكلة أمنية</h2>
   <p>إذا اعتقدت أنك وجدت مشكلة أمنية في FlexDays، فيُرجى مراسلتنا على <a href="mailto:support@beanvoid.com">support@beanvoid.com</a> مع التفاصيل. ونرجو ألا تصل إلى بيانات الآخرين أو تعطّل الخدمة أثناء الاختبار. سنرد سريعًا، ونُطلعك على المستجدات، وننسب إليك الفضل إن رغبت.</p>
 
 </div>
@@ -199,6 +203,7 @@
           <li><a href="/ar/time-tracking-software">متتبّع الوقت</a></li>
           <li><a href="/ar/announcements-and-events">الإعلانات والفعاليات</a></li>
           <li><a href="/ar/free-hr-software-for-small-teams">برنامج موارد بشرية مجاني</a></li>
+          <li><a href="/ar/hr-software-growing-companies">الشركات النامية</a></li>
           <li><a href="/ar/hr-software-mena">الشرق الأوسط</a></li>
         </ul>
       </div>
@@ -206,6 +211,9 @@
         <p class="footer-heading">الموارد</p>
         <ul class="footer-links">
           <li><a href="/ar/blog/">المدونة</a></li>
+          <li><a href="/ar/best-free-leave-management-apps">أفضل تطبيقات الإجازات المجانية</a></li>
+          <li><a href="/ar/flexdays-vs-connecteam">FlexDays مقابل Connecteam</a></li>
+          <li><a href="/ar/flexdays-vs-zoho-people">FlexDays مقابل Zoho People</a></li>
           <li><a href="/ar/security">الأمان</a></li>
           <li><a href="mailto:hello@beanvoid.com">تواصل معنا</a></li>
           <li><a href="/security" lang="en" hreflang="en">English</a></li>

@@ -10,7 +10,7 @@
   <link rel="alternate" hreflang="ar" href="https://www.flexdays.app/ar/security" />
   <link rel="alternate" hreflang="x-default" href="https://www.flexdays.app/security" />
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebPage","@id":"https://www.flexdays.app/security#webpage","url":"https://www.flexdays.app/security","name":"Security | FlexDays","description":"How FlexDays protects company data: encrypted connections, Cloudflare protection, database isolation between companies, hashed passwords and secure payments.","inLanguage":"en","dateModified":"2026-10-10","isPartOf":{"@type":"WebSite","@id":"https://www.flexdays.app/#website","url":"https://www.flexdays.app/","name":"FlexDays"},"publisher":{"@type":"Organization","@id":"https://www.flexdays.app/#organization","name":"FlexDays","url":"https://www.flexdays.app/"}}
+  {"@context":"https://schema.org","@type":"WebPage","@id":"https://www.flexdays.app/security#webpage","url":"https://www.flexdays.app/security","name":"Security | FlexDays","description":"How FlexDays protects company data: encrypted connections, Cloudflare protection, database isolation between companies, hashed passwords, phone-signed attendance and secure payments.","inLanguage":"en","dateModified":"2026-12-09","isPartOf":{"@type":"WebSite","@id":"https://www.flexdays.app/#website","url":"https://www.flexdays.app/","name":"FlexDays"},"publisher":{"@type":"Organization","@id":"https://www.flexdays.app/#organization","name":"FlexDays","url":"https://www.flexdays.app/"}}
   </script>
   <link rel="icon" href="/favicon.ico?v=2" sizes="any" />
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=2" />
@@ -136,9 +136,9 @@
 <main>
 <header class="hero"><div class="container">
   <h1>Security at FlexDays</h1>
-  <p class="updated">Last updated 10 October 2026 · Effective 10 October 2026</p>
+  <p class="updated">Last updated 9 December 2026 · Effective 9 December 2026</p>
   <p style="margin-top:14px;max-width:760px;color:#33333b">Your company's HR data is sensitive, and we treat it that way. Here is how FlexDays protects it, in plain language. We only list what is actually in place today.</p>
-  <div class="toc"><strong>Contents</strong><ol><li><a href="#transit">Data in transit</a></li><li><a href="#network">Network protection</a></li><li><a href="#isolation">Company data isolation</a></li><li><a href="#accounts">Account protection</a></li><li><a href="#access">Access and audit trail</a></li><li><a href="#payments">Payments</a></li><li><a href="#privacy">Privacy by design</a></li><li><a href="#report">Report a security issue</a></li></ol></div>
+  <div class="toc"><strong>Contents</strong><ol><li><a href="#transit">Data in transit</a></li><li><a href="#network">Network protection</a></li><li><a href="#isolation">Company data isolation</a></li><li><a href="#accounts">Account protection</a></li><li><a href="#access">Access and audit trail</a></li><li><a href="#attendance">Attendance proof</a></li><li><a href="#payments">Payments</a></li><li><a href="#privacy">Privacy by design</a></li><li><a href="#report">Report a security issue</a></li></ol></div>
 </div></header>
 
 <div class="container policy">
@@ -155,15 +155,19 @@
   <div class="grid2"><div class="scard"><h3>Hashed passwords</h3><p>Passwords are stored only as bcrypt hashes. We can't see or recover your password.</p></div><div class="scard"><h3>Lockout</h3><p>Repeated failed sign-in attempts temporarily lock the account, and verification codes allow a limited number of tries.</p></div><div class="scard"><h3>Short-lived sessions</h3><p>Access tokens expire after 15 minutes. Session tokens are stored as one-way hashes, and changing your password signs out your other sessions.</p></div><div class="scard"><h3>Secure storage on phones</h3><p>On iOS and Android, sign-in tokens are kept in the Keychain or Keystore, the secure storage built into the phone.</p></div></div>
 
   <h2 id="access">5. Access and audit trail</h2>
-  <p>FlexDays shows each person only what their role allows: employees see their own records, managers see their teams, and administrators manage the workspace. Changes are recorded in an audit trail (who changed what, and when), so administrators have a clear history.</p>
+  <p>FlexDays shows each person only what their role allows: employees see their own records, managers see their teams, and administrators manage the workspace. Attendance records are seen only by the employee and by HR and administrators. Changes are recorded in an audit trail (who changed what, and when), so administrators have a clear history.</p>
 
-  <h2 id="payments">6. Payments</h2>
+  <h2 id="attendance">6. Attendance proof</h2>
+  <div class="grid2"><div class="scard"><h3>Signed by the employee's phone</h3><p>When an employee registers their phone, the app creates a key inside the phone's secure hardware (the Secure Enclave on iPhone, the Keystore on Android). The key never leaves the phone. Each arrival and departure is signed with it, and FlexDays checks the signature before marking the record as verified.</p></div><div class="scard"><h3>Face ID or fingerprint, on the phone only</h3><p>The key works only after the phone checks the owner's Face ID or fingerprint, and it stops working if a new face or fingerprint is added. The check happens on the phone: FlexDays never receives biometric data.</p></div><div class="scard"><h3>One phone per employee</h3><p>Each employee has one registered phone, and a phone can belong to only one employee. A new phone waits for HR to approve it, so a colleague can't record attendance for someone else from their own phone.</p></div><div class="scard"><h3>Exact position never stored</h3><p>The phone's location is used only to match the employee to the company's location pins, then discarded. Only the result is kept, such as "Head office" or "Outside". Fake locations reported by the phone are flagged for HR.</p></div></div>
+  <p>Nothing is blocked: a record that can't be proven is still saved and flagged for HR to review. HR's edits and voids keep who made them and why, and a voided record is kept, marked voided, rather than deleted.</p>
+
+  <h2 id="payments">7. Payments</h2>
   <p>Payments are handled by <strong>Paddle</strong>, our Merchant of Record and a PCI DSS compliant payment provider. Card details go straight to Paddle and never touch FlexDays' servers. Payment notifications from Paddle are verified with a cryptographic signature, so they can't be forged.</p>
 
-  <h2 id="privacy">7. Privacy by design</h2>
+  <h2 id="privacy">8. Privacy by design</h2>
   <p>The FlexDays apps and web portal contain no advertising or analytics trackers. We collect what the service needs, and our <a href="/privacy-policy">Privacy Policy</a> lists every provider that processes data for us.</p>
 
-  <h2 id="report">8. Report a security issue</h2>
+  <h2 id="report">9. Report a security issue</h2>
   <p>If you think you've found a security problem in FlexDays, please email <a href="mailto:support@beanvoid.com">support@beanvoid.com</a> with the details. Please don't access other people's data or disrupt the service while testing. We'll reply quickly, keep you updated, and credit you if you'd like.</p>
 
 </div>
