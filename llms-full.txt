@@ -43,6 +43,10 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 - Smart notifications: real-time push notifications for approvals, balance reminders and team updates
 - Events and announcements: share company news and events with everyone, a location, a department, a team or specific people, with a push notification and a spot on the team calendar
 
+## Coming soon (not available yet)
+
+- Attendance (coming very soon, announced December 2026): employees tap Arrive and Leave in the mobile app, or are recorded automatically when they clock in and out. Each record is matched to the company's office locations (a pin with a radius) and signed with the employee's registered phone plus Face ID or fingerprint, which stops buddy punching. Nothing is ever blocked: records from another phone, outside every office or with fake GPS are flagged for HR to review. HR gets a daily attendance view (late arrivals, early leavers, missing departures) and seven reports with Excel or CSV export. Only the matched location is stored, never the employee's exact position. Off by default until an Admin or HR turns it on, and planned for every plan, including the free plan. Until it ships, the time tracker's clock in and out mode already gives HR a daily attendance report.
+
 ## FlexDays compared with a spreadsheet leave tracker
 
 - Leave balances: a spreadsheet needs manual formulas that drift and break; FlexDays updates balances automatically after every approval
@@ -62,9 +66,10 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 - Does FlexDays handle Friday-Saturday work weeks and local holidays? Yes. Working days, weekends and shifts are set per location, and public holidays are applied automatically by country, which suits teams in Saudi Arabia, the UAE, Egypt, Qatar, Kuwait and across Southeast Asia.
 - How long does setup take? Under 5 minutes with a guided 6-step checklist. Employees and existing leave balances can be imported from Excel.
 - Is company data secure? All traffic is encrypted over HTTPS and each company's data is separated inside the database, so one company can never see another's data.
+- Does FlexDays have attendance tracking? Today, the time tracker's clock in and out mode gives HR a daily attendance report. A dedicated Attendance module with phone and biometric proof, office location matching and late or early reports is coming very soon, included in every plan.
 - Who makes FlexDays? beanvoid, a product studio based in Egypt.
 
-This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-06.
+This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-09.
 
 
 ---
@@ -72,7 +77,7 @@ This file holds the full text of the main FlexDays pages (English). The short in
 # FlexDays (Flex Days) | HR Super App for Leave & Timesheets
 
 Source: https://www.flexdays.app/
-Last updated: 2026-12-03
+Last updated: 2026-12-09
 
 New FlexDays is now on Google Play
 
@@ -234,6 +239,40 @@ Summary, detailed, weekly and attendance reports. Export to Excel or CSV.
 ##### Smart notifications
 
 Real-time push for approvals, decisions and announcements.
+
+Coming very soon
+New module
+
+### Attendance tracking, proven by the phone in their pocket.
+
+Employees tap Arrive and Leave in the app. FlexDays matches each one to your office pins and signs it with their registered phone and Face ID or fingerprint. Buddy punching stops, and nobody is ever locked out.
+
+#### Phone + biometric proof
+
+One registered phone per employee. A new phone waits for HR approval.
+
+#### Office pins with a radius
+
+Each arrival matches any of your locations, or shows as Outside.
+
+#### Fake GPS gets flagged
+
+Spoofed locations and unproven records land in HR's review list.
+
+#### Late, early and missing
+
+One daily view of who came, when and where, with late arrivals and early leavers.
+
+#### Exact position never saved
+
+Only the matched location is stored. Off until Admin or HR turns it on.
+
+#### Seven reports, ready to export
+
+Summaries, absences, headcount per location and more, in Excel or CSV.
+
+Start free today
+Included in every plan, the free plan too.
 
 Timesheets × Leave × Schedule
 
@@ -455,6 +494,10 @@ Managers and HR use the web portal in any browser, with nothing to install. Empl
 **Is our company data secure?**
 
 Yes. All traffic is encrypted over HTTPS, and each company's data is separated inside the database itself, so one company can never see another's data. Read more on our security page.
+
+**Does FlexDays have attendance tracking?**
+
+Today, the time tracker's clock in and out mode gives HR an attendance report for every day. A dedicated Attendance module is coming very soon: employees tap Arrive and Leave in the app, each record is matched to your office locations and signed with their registered phone and Face ID or fingerprint, and HR gets a daily view and reports of late arrivals, early leavers and flagged records. Exact positions are never saved, and it will be included in every plan.
 
 Live now
 

@@ -27,6 +27,8 @@ const decode = s => s.replace(/&(#x?[0-9a-f]+|\w+);/gi, (m, e) =>
 
 function toMarkdown(html) {
   let s = (html.match(/<main[\s\S]*?<\/main>/i) || [html])[0];
+  // drop blocks marked <!-- llms:skip --> ... <!-- /llms:skip --> (decorative demo mock-ups)
+  s = s.replace(/<!--\s*llms:skip\s*-->[\s\S]*?<!--\s*\/llms:skip\s*-->/g, '');
   // drop non-content
   s = s.replace(/<(script|style|svg|noscript|form|button|video|template|nav|dialog)\b[\s\S]*?<\/\1>/gi, '');
   s = s.replace(/<[^>]+(aria-hidden="true"|class="[^"]*\b(sr-only|visually-hidden)\b[^"]*")[^>]*>[\s\S]*?<\/(span|div)>/gi, '');
