@@ -11,6 +11,7 @@ FlexDays is built for companies that want to replace spreadsheets, email chains,
 - Status: live. Sign up free at https://portal.flexdays.app/register (web portal); the Android app is live on Google Play (https://play.google.com/store/apps/details?id=com.flexdays.flexdaysMobile); the iOS app is coming soon to the App Store
 - Pricing: every company gets its first 30 days free at any size; after that, the first 10 employees are free, with no time limit and no credit card; $2 per employee per month above 10 employees (you only pay for employees over 10); $1 per employee per month for companies based in Egypt, charged in US dollars; prices exclude VAT or sales tax; no setup fees; cancel anytime; 14-day refunds
 - Self-serve: no demo, sales call or quote needed; pricing is public and set by the country your company is in, and you can sign up and start on your own in about five minutes
+- Free setup call (optional): companies that want a hand can request a free 15-minute setup call, in English or Arabic, from https://www.flexdays.app/. The FlexDays team emails to pick a time, then sets up the company with them: public holidays, leave types and employees
 - Billing: handled securely by Paddle
 - Platforms: native Android app (iOS coming soon) plus a full web portal, always in sync
 - Setup: under 5 minutes with a guided 6-step checklist (company, public holidays, working days, leave types, org structure, employee import)
@@ -61,7 +62,7 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 
 - Is FlexDays free? Yes. The first 10 employees are free forever, with no credit card. Every company also gets its first 30 days free at any size.
 - What is a good free leave management app for a small business? FlexDays is free for teams of up to 10 employees and covers leave requests, approvals, balances, timesheets and time tracking on Android and the web, with iOS coming soon.
-- Do I need a demo or a sales call? No. FlexDays is fully self-serve with public pricing; sign up and start in about five minutes.
+- Do I need a demo or a sales call? No. FlexDays is fully self-serve with public pricing; sign up and start in about five minutes. If you'd like a hand, you can request a free 15-minute setup call (English or Arabic) and the team will set up your company with you.
 - Does FlexDays support Arabic? Yes. The web portal and apps are fully available in English and Arabic, including right-to-left layout.
 - Does FlexDays handle Friday-Saturday work weeks and local holidays? Yes. Working days, weekends and shifts are set per location, and public holidays are applied automatically by country, which suits teams in Saudi Arabia, the UAE, Egypt, Qatar, Kuwait and across Southeast Asia.
 - How long does setup take? Under 5 minutes with a guided 6-step checklist. Employees and existing leave balances can be imported from Excel.
@@ -69,7 +70,7 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 - Does FlexDays have attendance tracking? Today, the time tracker's clock in and out mode gives HR a daily attendance report. A dedicated Attendance module with phone and biometric proof, office location matching and late or early reports is coming very soon, included in every plan.
 - Who makes FlexDays? beanvoid, a product studio based in Egypt.
 
-This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-09.
+This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-10.
 
 
 ---
@@ -448,10 +449,12 @@ How we protect your data →
 
 You don't need to talk to anyone to start. The price is right here on the page, so there's nothing to negotiate. Create your account and you're running in five minutes.
 
-- No demo to book
+- No demo needed
 - No sales call
 - No quote to request
 - Public pricing
+
+Prefer a hand? Book a free 15-minute setup call and we'll set up your company with you.
 
 Get started free
 
@@ -473,7 +476,7 @@ A flat $2 per employee per month, and you only pay for employees beyond the firs
 
 **Do I need to book a demo or talk to sales?**
 
-No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and set by the country your company is in, so there's no quote to request and nothing to negotiate. If you ever have a question, email us at hello@beanvoid.com.
+No. FlexDays is fully self-serve. Sign up, follow the setup checklist and you're live in about five minutes. Pricing is public and set by the country your company is in, so there's no quote to request and nothing to negotiate. If you'd like a hand, book a free 15-minute setup call and we'll set up your company with you. For anything else, email us at hello@beanvoid.com.
 
 **How long does setup take?**
 
