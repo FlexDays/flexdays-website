@@ -97,6 +97,10 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 - [Best free leave management apps](https://www.flexdays.app/best-free-leave-management-apps): FlexDays, Connecteam, LeaveBoard, Zoho People and Jibble compared, with free plan limits and monthly cost at 10, 25 and 50 employees (prices checked 30 November 2026)
 - [FlexDays vs Connecteam](https://www.flexdays.app/flexdays-vs-connecteam): both free for up to 10; FlexDays is one $2 per employee plan beyond 10 with time tracking included, Connecteam is priced per hub and suits shift-based teams
 - [FlexDays vs Zoho People](https://www.flexdays.app/flexdays-vs-zoho-people): FlexDays is free for 10 employees with every feature; Zoho People is free for 5 users and bills every user on paid plans
+- [FlexDays vs Jisr](https://www.flexdays.app/flexdays-vs-jisr): FlexDays is self-serve with public pricing (free for 10, then $2 per employee) for leave and time; Jisr is a Saudi HR and payroll suite with WPS, GOSI and government integrations, priced by quote after a demo
+- [FlexDays vs ZenHR](https://www.flexdays.app/flexdays-vs-zenhr): FlexDays is self-serve with public pricing for leave and time in any country; ZenHR is a MENA HR and payroll platform localized for 11 countries, quoted by headcount, countries and bundle
+- [FlexDays vs Bayzat](https://www.flexdays.app/flexdays-vs-bayzat): FlexDays is self-serve and live in minutes with public pricing; Bayzat bundles HR, payroll with WPS and health insurance for the UAE and Saudi Arabia, priced after a consultation
+- [FlexDays vs Daftra](https://www.flexdays.app/flexdays-vs-daftra): FlexDays is a focused leave and time app, free for 10 employees; Daftra is an all-in-one ERP (accounting, invoicing, POS) whose HR module costs 107.80 L.E. per employee per month on top of a plan in Egypt
 
 ## Blog: public holidays 2027
 

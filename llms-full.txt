@@ -70,7 +70,7 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 - Does FlexDays have attendance tracking? Today, the time tracker's clock in and out mode gives HR a daily attendance report. A dedicated Attendance module with phone and biometric proof, office location matching and late or early reports is coming very soon, included in every plan.
 - Who makes FlexDays? beanvoid, a product studio based in Egypt.
 
-This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-10.
+This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-12.
 
 
 ---
@@ -2968,6 +2968,8 @@ Yes, with configurable working schedules (including different weekend structures
 
 Yes. Download the balance template, add each employee's email and the days they have left for each leave type, and upload it. FlexDays previews every change before applying it, and if any row has a mistake nothing is changed.
 
+Compare FlexDays with: Jisr · ZenHR · Bayzat · Daftra
+
 Live now
 
 ### Start using FlexDays today.
@@ -3338,10 +3340,6 @@ How each free plan compares, based on each vendor's public pricing page on 30 No
 | After the free plan | $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt) | Priced per hub: HR hub from $29/month for the first 30 users (billed yearly) | $1.35 per employee/month, every employee | Per user/month for every user, priced by region | Paid tiers per user; check the vendor for current prices |
 | Leave balances and approvals | Yes, free | Yes; balances with carryover need HR Advanced on paid plans | Yes | Yes, on the free edition | Time-off module with policies and accruals |
 | Timesheets and time tracking | Yes, included | Time clock is a separate Operations hub | Not included | Not in the free edition | Yes, its main strength |
-| Public holidays by country | Automatic by country and location | Not checked | Not checked | Not checked | Not checked |
-| Interface languages | English and Arabic (right-to-left) | Not checked | Not checked | Not checked | Not checked |
-
-"Not checked" means we did not verify it on the vendor's pricing page, not that the feature is missing. Always confirm current plans with the vendor before you buy.
 
 The apps
 
@@ -3498,7 +3496,7 @@ Yes. FlexDays works fully in English and Arabic, including a right-to-left layou
 
 You can, and we offer a free leave tracker spreadsheet. Spreadsheets work for a handful of people, but balances, approvals and public holidays all have to be updated by hand, which is why most teams move to an app as they grow.
 
-FlexDays vs Connecteam FlexDays vs Zoho People Free leave tracker spreadsheet Leave management software
+FlexDays vs Connecteam FlexDays vs Zoho People Free leave tracker spreadsheet Leave management software FlexDays vs Jisr FlexDays vs ZenHR FlexDays vs Bayzat FlexDays vs Daftra
 
 Live now
 
@@ -3543,8 +3541,6 @@ Side by side
 | Pricing model | One plan: $2 per employee/month beyond 10 | Per hub (Operations, Communications, HR & Skills), each from $29/month for the first 30 users, billed yearly |
 | Leave balances and carryover | Included | HR & Skills Advanced ($49/month billed yearly) adds 9 policies with balances and carryover limits |
 | Timesheets and time tracking | Included: one-tap timer, clock in/out, projects and reports | Operations hub: GPS time clock and scheduling |
-| Public holidays | Applied automatically by country and location | Not checked |
-| Languages | English and Arabic with right-to-left layout | Not checked |
 | Scheduling, chat, training | Working schedules and announcements; no chat or courses | Yes, a major strength |
 | Free trial of paid features | First 30 days free at any size | 14-day free trial |
 | Setup | Under 5 minutes, self-serve | Self-serve or demo |
@@ -3606,7 +3602,7 @@ FlexDays is built for office, hybrid and remote teams that need leave, timesheet
 
 Yes. Import your employees from Excel, then upload each person's remaining leave balances with the balance template. FlexDays previews every change before applying it.
 
-Best free leave management apps FlexDays vs Zoho People Time tracking software
+Best free leave management apps FlexDays vs Zoho People Time tracking software FlexDays vs ZenHR FlexDays vs Bayzat
 
 Live now
 
@@ -3649,7 +3645,6 @@ Side by side
 | Free plan includes | Every feature: leave, timesheets, time tracker, approvals, holidays | Employee database and time-off management |
 | Paid pricing | $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt) | Per user/month for every user, priced by region (Egypt: from E£43.75 billed yearly) |
 | Time tracking and timesheets | Included | Not in the free edition |
-| Public holidays | Applied automatically by country and location | Not checked |
 | Languages | English and Arabic with right-to-left layout | Arabic website available; check the product for your language |
 | Free trial of paid features | First 30 days free at any size | 30-day free trial |
 | Best known for | Simple, fast setup for leave and time | Broad HR suite inside the Zoho ecosystem |
@@ -3711,7 +3706,453 @@ FlexDays is designed to be live in under 5 minutes with a guided checklist and E
 
 Yes. Export your employees, import them into FlexDays from Excel, then upload remaining leave balances with the balance template. FlexDays previews every change before applying it.
 
-Best free leave management apps FlexDays vs Connecteam HR software for MENA
+Best free leave management apps FlexDays vs Connecteam HR software for MENA FlexDays vs Daftra FlexDays vs Jisr
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+Built by two founders who were tired of overpriced, bloated HR tools. FlexDays is our answer: simple, affordable HR that just works.
+
+
+---
+
+# Jisr Alternative: FlexDays vs Jisr for Leave & HR in Saudi Arabia (2026)
+
+Source: https://www.flexdays.app/flexdays-vs-jisr
+Last updated: 2026-12-11
+
+Comparison
+
+## Jisr alternative: FlexDays vs Jisr
+
+A self-serve leave and time app against a full Saudi HR and payroll suite. Here's how they compare on price, setup and everyday leave management.
+
+Updated 11 December 2026. Written by the FlexDays team; competitor details checked on each vendor's own website.
+
+### Short answer
+
+Choose **FlexDays** if you want leave management, timesheets and time tracking you can start yourself today, free for your first 10 employees and $2 per employee per month only beyond that, with public pricing and setup in under 5 minutes. Choose **Jisr** if you need a full Saudi HR suite with payroll, WPS and GOSI processing and integrations with government systems such as Mudad, Muqeem and Qiwa, and you're happy to book a demo and get a quote.
+
+Side by side
+
+### FlexDays vs Jisr at a glance
+
+| | FlexDays | Jisr |
+| --- | --- | --- |
+| Free plan | First 10 employees, no time limit | No free plan shown on its pricing page |
+| Pricing | Public: $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt) | Quoted on request; a Monshaat startup offer starts from 3,000 SAR per year |
+| How you start | Sign up yourself in about 5 minutes; optional free 15-minute setup call | Book a demo with Jisr's sales team |
+| Leave management | Leave requests in seconds, automatic balances, custom leave types, carry-over, multi-level approvals | Leave management with labor law compliance |
+| Payroll, WPS and GOSI | Not included. FlexDays focuses on leave and time | Included: payroll with WPS and GOSI, plus Mudad, Muqeem and Qiwa integrations |
+| Time and attendance | Timesheets and a one-tap time tracker included, with clock in and out | Attendance tracking and shift scheduling |
+| Languages and apps | English and Arabic with right-to-left layout; Android app and web portal, iOS coming soon | Arabic and English website; iOS and Android apps |
+| Best known for | Simple, affordable leave and time for any size | Saudi HR, payroll and compliance suite |
+
+Cost
+
+### What you can see and try before you pay
+
+| | FlexDays | Jisr |
+| --- | --- | --- |
+| Start without talking to sales | Yes: sign up and start in about 5 minutes | No: starts with booking a demo |
+| Published price list | Yes: $2 per employee/month beyond 10 ($1 in Egypt) | No: quoted on request |
+| Free for small teams | First 10 employees free, no time limit | No free plan shown |
+| Free period at any size | First 30 days free | Not stated; a demo comes first |
+| Cost for 25 employees | $30 a month | Ask for a quote |
+
+FlexDays: (employees − 10) × $2 per month in US dollars; companies based in Egypt pay $1. Every company also gets its first 30 days free at any size, with no setup fees. Jisr doesn't publish prices: its plans (Core HR, Talent and Spend) are quoted on request, and its pricing page lists a Monshaat startup offer from 3,000 SAR per year (see Jisr's offer terms). Jisr says it serves companies with 50 to 3,000 employees across Saudi Arabia. Checked on Jisr's own site on 11 December 2026.
+
+Verdict
+
+### Which one fits your company?
+
+#### FlexDays is the better fit if…
+
+- leave, timesheets and time tracking are what you need
+- you want public pricing and to start today without a sales call
+- you have up to 10 people and want to stay free, or a small team that is growing
+- you already run payroll elsewhere, for example with your accountant
+
+#### Jisr is the better fit if…
+
+- you want payroll, WPS and GOSI in the same system as HR
+- you need integrations with Saudi government systems such as Mudad, Muqeem and Qiwa
+- you have roughly 50 to 3,000 employees, the range Jisr says it serves
+- you also want recruiting, performance or expense tools from one vendor
+- flexdays.app pricing
+- jisr.net pricing
+- jisr.net
+
+FAQ
+
+### Questions, answered.
+
+**What is a good alternative to Jisr for leave management?**
+
+If you mainly need leave management, timesheets and time tracking, FlexDays is a self-serve alternative with public pricing: free for your first 10 employees, then $2 per employee per month only beyond that, and you can sign up and start in about 5 minutes without a demo. It doesn't include payroll, WPS or GOSI, so it suits companies that run payroll elsewhere.
+
+**Does Jisr have a free plan?**
+
+Jisr's pricing page doesn't show a free plan or published prices; its plans are quoted on request through a demo. FlexDays is free for your first 10 employees with every feature, and $2 per employee per month only beyond that.
+
+**Does FlexDays replace Jisr's payroll?**
+
+No. FlexDays covers leave, timesheets, time tracking, approvals and company announcements, and doesn't run payroll, WPS or GOSI. If you need payroll and government integrations in one system, Jisr is built for that.
+
+**Does FlexDays handle Saudi leave and public holidays?**
+
+Yes. Saudi public holidays are applied automatically, you can set working days per location such as a Friday and Saturday weekend, and you can create annual, sick and custom leave types with automatic balances and carry-over.
+
+**Which is faster to set up?**
+
+FlexDays is self-serve: sign up and follow a guided checklist to be live in under 5 minutes, with Excel import for employees and leave balances. If you'd like a hand, you can request a free 15-minute setup call in English or Arabic. Jisr starts with booking a demo with its sales team.
+
+**Can I switch from Jisr to FlexDays?**
+
+Yes. Export your employees, import them into FlexDays from Excel, then upload remaining leave balances with the balance template. FlexDays previews every change before applying it.
+
+FlexDays vs ZenHR FlexDays vs Bayzat Saudi public holidays 2027
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+Built by two founders who were tired of overpriced, bloated HR tools. FlexDays is our answer: simple, affordable HR that just works.
+
+
+---
+
+# ZenHR Alternative: FlexDays vs ZenHR for Leave & HR in MENA (2026)
+
+Source: https://www.flexdays.app/flexdays-vs-zenhr
+Last updated: 2026-12-11
+
+Comparison
+
+## ZenHR alternative: FlexDays vs ZenHR
+
+A self-serve leave and time app against a MENA HR and payroll platform. Here's how they compare on price, setup and everyday leave management.
+
+Updated 11 December 2026. Written by the FlexDays team; competitor details checked on each vendor's own website.
+
+### Short answer
+
+Choose **FlexDays** if you want leave management, timesheets and time tracking you can start yourself today, free for your first 10 employees and $2 per employee per month only beyond that, with public pricing and setup in under 5 minutes. Choose **ZenHR** if you need HR and payroll localized across several MENA countries, with attendance devices, loans and end-of-service in one platform, and you're happy to request a demo and a quote.
+
+Side by side
+
+### FlexDays vs ZenHR at a glance
+
+| | FlexDays | ZenHR |
+| --- | --- | --- |
+| Free plan | First 10 employees, no time limit | No free plan shown on its pricing page |
+| Pricing | Public: $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt) | Quoted per organization based on headcount, countries and bundle (Value or Advanced) |
+| How you start | Sign up yourself in about 5 minutes; optional free 15-minute setup call | Request a demo or contact sales |
+| Leave management | Leave requests in seconds, automatic balances, custom leave types, carry-over, multi-level approvals | Localized leave types, balances and approvals with automated rules |
+| Payroll | Not included. FlexDays focuses on leave and time | Included: multi-payroll with WPS and bank transfers, plus end-of-service |
+| Time and attendance | Timesheets and a one-tap time tracker included, with clock in and out | Attendance with geolocation, ZKTeco devices and shifts |
+| Countries | Any country, with public holidays set automatically by country | Localized across 11 MENA countries |
+| Languages and apps | English and Arabic with right-to-left layout; Android app and web portal, iOS coming soon | Arabic and English; employee and manager self-service mobile app |
+| Best known for | Simple, affordable leave and time for any size | MENA HR and payroll with deep localization |
+
+Cost
+
+### What you can see and try before you pay
+
+| | FlexDays | ZenHR |
+| --- | --- | --- |
+| Start without talking to sales | Yes: sign up and start in about 5 minutes | No: starts with a demo request or a sales call |
+| Published price list | Yes: $2 per employee/month beyond 10 ($1 in Egypt) | No: quoted on request |
+| Free for small teams | First 10 employees free, no time limit | No free plan shown |
+| Free period at any size | First 30 days free | Not stated; a demo comes first |
+| Cost for 25 employees | $30 a month | Ask for a quote |
+
+FlexDays: (employees − 10) × $2 per month in US dollars; companies based in Egypt pay $1. Every company also gets its first 30 days free at any size, with no setup fees. ZenHR doesn't publish prices; its pricing page says pricing is quoted per organization based on headcount, countries and bundle. Checked on ZenHR's own site on 11 December 2026.
+
+Verdict
+
+### Which one fits your company?
+
+#### FlexDays is the better fit if…
+
+- leave, timesheets and time tracking are what you need
+- you want public pricing and to start today without a sales call
+- you have up to 10 people and want to stay free, or a small team that is growing
+- you already run payroll elsewhere, for example with your accountant
+
+#### ZenHR is the better fit if…
+
+- you run payroll in several MENA countries and want it localized in one place
+- you use attendance devices or need geolocation check-in
+- you need loans, business trips, air tickets or end-of-service handled by HR
+- you want advanced options such as SSO and open APIs
+- flexdays.app pricing
+- zenhr.com pricing
+- zenhr.com
+
+FAQ
+
+### Questions, answered.
+
+**What is a good alternative to ZenHR for leave management?**
+
+If you mainly need leave management, timesheets and time tracking, FlexDays is a self-serve alternative with public pricing: free for your first 10 employees, then $2 per employee per month only beyond that, and you can sign up and start in about 5 minutes without a demo. It doesn't include payroll, so it suits companies that run payroll elsewhere or with their accountant.
+
+**Does ZenHR publish its prices?**
+
+No. ZenHR quotes each organization based on headcount, countries and bundle, through a demo or its sales team. FlexDays has one public price: free for your first 10 employees, then $2 per employee per month only beyond that ($1 for companies based in Egypt).
+
+**Does FlexDays do payroll like ZenHR?**
+
+No. FlexDays covers leave, timesheets, time tracking, approvals and company announcements, and doesn't run payroll. If you need payroll localized across several MENA countries, ZenHR is built for that.
+
+**Which countries does FlexDays support?**
+
+Any country. Public holidays and working weeks are set automatically by country and location, so teams in Jordan, Saudi Arabia, Egypt, the UAE or anywhere else each get the right days off.
+
+**Which is faster to set up?**
+
+FlexDays is self-serve: sign up and follow a guided checklist to be live in under 5 minutes, with Excel import for employees and leave balances. If you'd like a hand, you can request a free 15-minute setup call in English or Arabic. ZenHR starts with a demo request or a conversation with its sales team.
+
+**Can I switch from ZenHR to FlexDays?**
+
+Yes. Export your employees, import them into FlexDays from Excel, then upload remaining leave balances with the balance template. FlexDays previews every change before applying it.
+
+FlexDays vs Jisr FlexDays vs Bayzat HR software for MENA
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+Built by two founders who were tired of overpriced, bloated HR tools. FlexDays is our answer: simple, affordable HR that just works.
+
+
+---
+
+# Bayzat Alternative: FlexDays vs Bayzat for Leave & HR (2026)
+
+Source: https://www.flexdays.app/flexdays-vs-bayzat
+Last updated: 2026-12-11
+
+Comparison
+
+## Bayzat alternative: FlexDays vs Bayzat
+
+A self-serve leave and time app against an HR, payroll and insurance platform for the Gulf. Here's how they compare on price, setup and everyday leave management.
+
+Updated 11 December 2026. Written by the FlexDays team; competitor details checked on each vendor's own website.
+
+### Short answer
+
+Choose **FlexDays** if you want leave management, timesheets and time tracking you can start yourself today, free for your first 10 employees and $2 per employee per month only beyond that, with public pricing and setup in under 5 minutes. Choose **Bayzat** if you want HR, payroll with WPS, and health insurance and benefits from one provider in the UAE or Saudi Arabia, and you're happy to book a demo, get a quote and plan a rollout.
+
+Side by side
+
+### FlexDays vs Bayzat at a glance
+
+| | FlexDays | Bayzat |
+| --- | --- | --- |
+| Free plan | First 10 employees, no time limit | No free plan stated; a free demo is offered |
+| Pricing | Public: $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt) | Not published; quoted by company size and modules after a free consultation |
+| How you start | Sign up yourself in about 5 minutes; optional free 15-minute setup call | Book a free demo; Bayzat says most companies are live in 2 to 4 weeks |
+| Leave management | Leave requests in seconds, automatic balances, custom leave types, carry-over, multi-level approvals | Annual, sick, maternity, compassionate, Hajj and unpaid leave, with accruals, carry-over, encashment and multi-level approvals |
+| Payroll and insurance | Not included. FlexDays focuses on leave and time | Included: payroll with WPS (MOHRE in the UAE, Mudad in Saudi Arabia), group health insurance and benefits |
+| Time and attendance | Timesheets and a one-tap time tracker included, with clock in and out | Attendance, shift scheduling and mobile check-in |
+| Countries | Any country, with public holidays set automatically by country | UAE and Saudi Arabia |
+| Languages and apps | English and Arabic with right-to-left layout; Android app and web portal, iOS coming soon | Arabic and English; iOS and Android app |
+| Best known for | Simple, affordable leave and time for any size | HR, payroll and insurance in one platform |
+
+Cost
+
+### What you can see and try before you pay
+
+| | FlexDays | Bayzat |
+| --- | --- | --- |
+| Start without talking to sales | Yes: sign up and start in about 5 minutes | No: starts with a free demo |
+| Published price list | Yes: $2 per employee/month beyond 10 ($1 in Egypt) | No: quoted on request |
+| Free for small teams | First 10 employees free, no time limit | No free plan shown |
+| Free period at any size | First 30 days free | Not stated; a free demo and consultation come first |
+| Cost for 25 employees | $30 a month | Ask for a quote |
+
+FlexDays: (employees − 10) × $2 per month in US dollars; companies based in Egypt pay $1. Every company also gets its first 30 days free at any size, with no setup fees. Bayzat doesn't publish prices; its site says pricing depends on company size, the modules you need and your requirements, with a quote after a free consultation. Checked on Bayzat's own site on 11 December 2026.
+
+Verdict
+
+### Which one fits your company?
+
+#### FlexDays is the better fit if…
+
+- leave, timesheets and time tracking are what you need
+- you want public pricing and to start today without a sales call
+- you want to be live in minutes rather than weeks
+- you have up to 10 people and want to stay free, or a small team that is growing
+
+#### Bayzat is the better fit if…
+
+- you want payroll with WPS in the same system as HR
+- you want to buy group health insurance and benefits through your HR provider
+- you need leave encashment and detailed accrual policies
+- you also want expenses, corporate cards or recruiting from one vendor
+- flexdays.app pricing
+- bayzat.com
+- bayzat.com leave management
+
+FAQ
+
+### Questions, answered.
+
+**What is a good alternative to Bayzat for leave management?**
+
+If you mainly need leave management, timesheets and time tracking, FlexDays is a self-serve alternative with public pricing: free for your first 10 employees, then $2 per employee per month only beyond that, and you can be live in minutes rather than weeks, without a demo. It doesn't include payroll or insurance, so it suits companies that handle those elsewhere.
+
+**How much does Bayzat cost?**
+
+Bayzat doesn't publish prices. Its site says pricing depends on your company size, the modules you need and your requirements, and you get a quote after a free consultation. FlexDays is free for your first 10 employees, then $2 per employee per month only beyond that.
+
+**Does FlexDays include payroll or insurance like Bayzat?**
+
+No. FlexDays covers leave, timesheets, time tracking, approvals and company announcements. It doesn't run payroll or sell insurance, so if you want those from the same provider, Bayzat is built for that.
+
+**Does FlexDays support Gulf leave types like Hajj leave?**
+
+Yes. You can create custom leave types such as Hajj or compassionate leave alongside annual and sick leave, with automatic balances, carry-over and multi-level approvals. UAE and Saudi public holidays are applied automatically.
+
+**Which is faster to set up?**
+
+FlexDays is self-serve: sign up and follow a guided checklist to be live in under 5 minutes, with Excel import for employees and leave balances. If you'd like a hand, you can request a free 15-minute setup call in English or Arabic. Bayzat starts with a demo, and its site says most companies are fully live within 2 to 4 weeks.
+
+**Can I switch from Bayzat to FlexDays?**
+
+Yes. Export your employees, import them into FlexDays from Excel, then upload remaining leave balances with the balance template. FlexDays previews every change before applying it.
+
+FlexDays vs Jisr FlexDays vs ZenHR UAE public holidays 2027
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+Built by two founders who were tired of overpriced, bloated HR tools. FlexDays is our answer: simple, affordable HR that just works.
+
+
+---
+
+# Daftra Alternative for HR: FlexDays vs Daftra Leave Management (2026)
+
+Source: https://www.flexdays.app/flexdays-vs-daftra
+Last updated: 2026-12-11
+
+Comparison
+
+## Daftra alternative for HR: FlexDays vs Daftra
+
+A focused HR app against an all-in-one business ERP with an HR module. Here's how they compare on price and everyday leave management.
+
+Updated 11 December 2026. Written by the FlexDays team; competitor details checked on each vendor's own website.
+
+### Short answer
+
+Choose **FlexDays** if you want leave management, timesheets and time tracking that are free for your first 10 employees and $2 per employee per month only beyond that ($1 for companies based in Egypt), set up in under 5 minutes. Choose **Daftra** if you want accounting, invoicing (including e-invoicing), POS and inventory in one system, with its HR module for payroll, attendance and leave alongside them.
+
+Side by side
+
+### FlexDays vs Daftra at a glance
+
+| | FlexDays | Daftra |
+| --- | --- | --- |
+| Free plan | First 10 employees, no time limit | 14-day free trial, no credit card |
+| Pricing | Public: $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt) | A plan plus a fee per employee for HR: Basic from 489.50 L.E. a month billed yearly, plus 107.80 L.E. per employee per month (Egypt list prices) |
+| What it covers | Leave, timesheets, time tracking, approvals, announcements and events | Accounting, invoicing, POS, inventory, CRM and HR |
+| Leave management | Leave requests in seconds, automatic balances, custom leave types, carry-over, multi-level approvals | Leave types, public holidays, single or multi-level approvals and leave balance reports |
+| Payroll | Not included. FlexDays focuses on leave and time | Included in all plans |
+| Time and attendance | Timesheets and a one-tap time tracker included, with clock in and out | Fingerprint devices, time kiosks, geofencing and shifts |
+| How you start | Sign up yourself in about 5 minutes; optional free 15-minute setup call | Sign up yourself and start a 14-day trial |
+| Languages and apps | English and Arabic with right-to-left layout; Android app and web portal, iOS coming soon | Arabic and English; several apps, including an employee attendance and self-service app |
+| Best known for | Simple, affordable leave and time for any size | All-in-one ERP for accounting and sales, with e-invoicing |
+
+Cost
+
+### What you'd pay each month
+
+| Team size | FlexDays (Egypt price) | Daftra Basic with HR (Egypt list price) |
+| --- | --- | --- |
+| 5 employees | $0 | 1,028.50 L.E. |
+| 10 employees | $0 | 1,567.50 L.E. |
+| 25 employees | $15 | 3,184.50 L.E. |
+| 50 employees | $40 | 5,879.50 L.E. |
+
+Both columns show the monthly price for a company based in Egypt. Daftra is shown at its Basic plan, 489.50 L.E. a month billed yearly (5,874 L.E. a year), plus 107.80 L.E. per employee per month for HR, as listed on Daftra's plans page with yearly billing; monthly billing costs more and taxes may apply. Daftra's plans also include accounting, invoicing and POS, which FlexDays doesn't. FlexDays in Egypt: (employees − 10) × $1 per month in US dollars; elsewhere it is $2, so $30 at 25 employees and $80 at 50. Checked on Daftra's own site on 11 December 2026.
+
+Verdict
+
+### Which one fits your company?
+
+#### FlexDays is the better fit if…
+
+- leave, timesheets and time tracking are what you need
+- you already have accounting software and don't want another ERP
+- you have up to 10 people and want to stay free
+- you want to pay only for people beyond your first 10
+
+#### Daftra is the better fit if…
+
+- you need accounting, invoicing or e-invoicing (ZATCA or the Egyptian Tax Authority)
+- you want payroll in the same system as your accounts
+- you want one vendor for sales, inventory, POS and HR
+- you use fingerprint devices or time kiosks for attendance
+- flexdays.app pricing
+- daftra.com plans
+- daftra.com attendance and leave
+
+FAQ
+
+### Questions, answered.
+
+**What is a cheaper alternative to Daftra for HR?**
+
+If you only need leave, timesheets and time tracking, FlexDays costs less. For a company in Egypt with 25 employees, FlexDays is $15 a month, while Daftra's Basic plan with HR comes to about 3,184.50 L.E. a month at list prices billed yearly. FlexDays is also free for your first 10 employees. It isn't an accounting system, so keep Daftra or another tool if you need accounting and invoicing.
+
+**Is Daftra free?**
+
+Daftra offers a 14-day free trial with no credit card. After that you pick a paid plan, and HR is charged per employee on top of the plan. FlexDays is free for your first 10 employees with no time limit, and every company also gets its first 30 days free at any size.
+
+**How much does Daftra cost for HR?**
+
+On Daftra's plans page for Egypt, the Basic plan is 489.50 L.E. a month billed yearly, and HR adds 107.80 L.E. per employee per month. For 25 employees that comes to about 3,184.50 L.E. a month, while FlexDays costs $15 a month for a company based in Egypt.
+
+**Is FlexDays an accounting system like Daftra?**
+
+No. FlexDays is focused on leave, timesheets, time tracking, approvals and company announcements. Daftra is an all-in-one ERP, so if you need accounting, invoicing and inventory as well as HR, Daftra covers more.
+
+**Which is faster to set up?**
+
+FlexDays is self-serve: sign up and follow a guided checklist to be live in under 5 minutes, with Excel import for employees and leave balances. If you'd like a hand, you can request a free 15-minute setup call in English or Arabic. Daftra is also self-serve with a 14-day trial, and because it covers your whole business, setup usually involves more than HR.
+
+**Can I switch from Daftra to FlexDays?**
+
+Yes. Export your employees, import them into FlexDays from Excel, then upload remaining leave balances with the balance template. FlexDays previews every change before applying it.
+
+FlexDays vs Zoho People FlexDays vs Jisr Egypt public holidays 2027
 
 Live now
 
