@@ -85,6 +85,7 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 - [HR software for growing companies](https://www.flexdays.app/hr-software-growing-companies): how FlexDays scales from 10 to 500+ employees
 - [HR software for Southeast Asia](https://www.flexdays.app/hr-software-southeast-asia): FlexDays for teams in the Philippines, Indonesia, Vietnam, Malaysia, Singapore and Thailand
 - [HR software for the Middle East & North Africa](https://www.flexdays.app/hr-software-mena): FlexDays for MENA teams, with local work weeks and holidays
+- [Leave management software for Saudi Arabia](https://www.flexdays.app/leave-management-software-saudi-arabia): every leave type in the Saudi Labor Law (annual 21/30 days, sick, 12-week maternity, paternity, Hajj, Ramadan hours) and how to run them in FlexDays; Arabic version: [برنامج إدارة الإجازات في السعودية](https://www.flexdays.app/ar/leave-management-software-saudi-arabia)
 - [Free employee leave tracker](https://www.flexdays.app/free-leave-tracker): a free Excel and Google Sheets leave tracker template
 - [Refund policy](https://www.flexdays.app/refund-policy): 14-day refunds, cancel anytime
 - [Privacy policy](https://www.flexdays.app/privacy-policy): what FlexDays collects across the website, web portal and apps, who processes it, and your rights

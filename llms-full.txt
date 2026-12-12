@@ -3311,6 +3311,140 @@ Already have an account? Sign in
 
 ---
 
+# Leave Management Software for Saudi Arabia (2026 Labor Law)
+
+Source: https://www.flexdays.app/leave-management-software-saudi-arabia
+Last updated: 2026-12-12
+
+Saudi Arabia
+
+## Leave management software for Saudi Arabia
+
+Every leave type in the Saudi Labor Law, what each one gives your employees, and how to run them in FlexDays in English or Arabic.
+
+Updated 12 December 2026. Leave rules checked against the Saudi Labor Law as published by the Ministry of Human Resources, including the amendments by Royal Decree M/44 (8/2/1446H). This page is a guide, not legal advice.
+
+### Short answer
+
+Under the Saudi Labor Law, employees get at least **21 days of paid annual leave** a year, rising to **30 days after 5 continuous years**, plus sick, maternity (**12 weeks at full pay**), paternity (3 days), marriage, bereavement, Hajj and exam leave. **FlexDays** lets you set up each of these as its own leave type with automatic balances, approvals and Saudi public holidays built in. It is free for your first 10 employees and in Arabic or English.
+
+The law
+
+### Saudi leave entitlements at a glance
+
+| Leave type | What the law gives | Article |
+| --- | --- | --- |
+| Annual leave | At least 21 days a year, at least 30 days after 5 continuous years with the employer. Paid in advance. | 109 |
+| Sick leave | Per year: first 30 days at full pay, next 60 days at three-quarters pay, next 30 days unpaid. The year starts from the first sick day. | 117 |
+| Maternity leave | 12 weeks at full pay. The 6 weeks after birth are mandatory; the other 6 can start up to 4 weeks before the expected date. Can be extended by 1 month unpaid. | 151 |
+| Child needing care | 1 extra month at full pay after maternity leave if the baby is ill or has a disability and needs constant care, plus 1 more month unpaid. | 151 |
+| Paternity leave | 3 days at full pay, taken within 7 days of the birth. | 113 |
+| Marriage | 5 days at full pay. | 113 |
+| Bereavement | 5 days at full pay for a spouse, parent, grandparent, child or grandchild; 3 days for a brother or sister. | 113 |
+| Hajj leave | 10 to 15 days with pay, including the Eid al-Adha holiday, once during employment, after 2 continuous years. The employer can limit how many people go each year. | 114 |
+| Exam leave | Paid for the actual exam days if the employer approved the studies and it isn't a repeated year. Request at least 15 days ahead. | 115 |
+| Iddah leave | At least 4 months and 10 days at full pay for a Muslim employee whose husband dies; 15 days for a non-Muslim employee. | 160 |
+| Unpaid leave | By agreement with the employer. Beyond 20 days the contract is suspended unless both sides agree otherwise. | 116 |
+| Public holidays | Paid days off for the holidays set by the Executive Regulations: Eid al-Fitr, Eid al-Adha, Founding Day and National Day. | 112 |
+
+Source: Saudi Labor Law (Royal Decree M/51, 23/8/1426H) as amended up to Royal Decree M/44 (8/2/1446H), published by the Ministry of Human Resources and Social Development.
+
+Watch out
+
+### Rules that catch HR teams out
+
+- **Annual leave must be used in its year.** Employees can't give it up or take cash for it while they are employed, and you must tell them the leave dates at least 30 days ahead (Article 109).
+- **Carry-over needs agreement.** An employee can move leave to the next year with your approval. You can postpone it for up to 90 days for business reasons; beyond that you need their written consent, and never past the end of the following year (Article 110).
+- **Unused leave is paid out at the end.** When someone leaves, they are paid for leave they didn't take, including the part-year they worked (Article 111).
+- **Ramadan hours are capped.** Muslim employees work at most 6 hours a day or 36 a week during Ramadan, against the normal 8 a day or 48 a week (Article 98).
+- **Friday is the weekly rest day**, paid and at least 24 hours in a row. You can give some employees a different day after notifying the labour office (Article 104).
+- **No working elsewhere on leave.** If an employee works for another employer during any leave, you can withhold or recover the leave pay (Article 118).
+
+In FlexDays
+
+### How to run Saudi leave in FlexDays
+
+#### What you can set up
+
+- **One leave type per entitlement.** Create Annual, Sick, Maternity, Paternity, Marriage, Bereavement, Hajj, Exam and Unpaid as custom leave types, each with its own balance.
+- **Balances that stay right.** Balances update the moment a request is approved, cancelled or changed, and carry-over moves unused days into the next year.
+- **Approvals that match your structure.** Route requests to one or more approvers by department, with one-tap approval on the phone or the web.
+- **Saudi public holidays built in.** Eid al-Fitr, Eid al-Adha, Founding Day and National Day are applied automatically, so they are never deducted from annual leave.
+- **Arabic first if you want it.** The whole app works in Arabic with a right-to-left layout, or in English, on Android and the web (iOS coming soon).
+- **Ready for payroll.** Export timesheets and leave to Excel or CSV for whoever runs payroll, and import employees and starting balances from Excel.
+
+#### What FlexDays doesn't do
+
+- It doesn't run payroll, GOSI, WPS or Mudad. Sick pay at three-quarters, and leave paid out at exit, are calculated in your payroll.
+- It doesn't raise annual leave from 21 to 30 days by itself after 5 years. Update that employee's balance when they reach 5 years, for example with the balance template.
+- It doesn't connect to Qiwa or Muqeem. If you need those, see our comparisons with Saudi HR suites below.
+
+Pricing
+
+### What it costs a Saudi company
+
+| Team size | FlexDays per month |
+| --- | --- |
+| Up to 10 employees | Free, no time limit |
+| 25 employees | $30 |
+| 50 employees | $80 |
+| 100 employees | $180 |
+
+Only employees beyond 10 are charged, at $2 each per month in US dollars. Every company gets its first 30 days free at any size, with no setup fees and an optional free 15-minute setup call in Arabic or English.
+
+Start free
+
+- Saudi Labor Law (hrsd.gov.sa, PDF)
+- Women's leave, Articles 151 and 160 (hrsd.gov.sa)
+
+FAQ
+
+### Questions, answered.
+
+**How many days of annual leave do employees get in Saudi Arabia?**
+
+At least 21 days of paid annual leave a year, rising to at least 30 days once the employee has completed 5 continuous years with the same employer (Article 109 of the Saudi Labor Law). The leave is paid in advance and must be taken in the year it is earned.
+
+**How does sick leave work under the Saudi Labor Law?**
+
+Within one year, starting from the first day of sick leave, an employee gets the first 30 days at full pay, the next 60 days at three-quarters pay, and the next 30 days unpaid, whether the days are taken together or separately (Article 117).
+
+**How long is maternity leave in Saudi Arabia?**
+
+Since the 2025 amendments, maternity leave is 12 weeks at full pay. The 6 weeks after birth are mandatory, and the other 6 can start up to 4 weeks before the expected due date. It can be extended by 1 month unpaid, and if the baby is ill or has a disability there is an extra month at full pay (Article 151).
+
+**Is there paternity leave in Saudi Arabia?**
+
+Yes. A father gets 3 days of fully paid leave, taken within 7 days of the birth (Article 113).
+
+**Who is entitled to Hajj leave?**
+
+An employee who has worked at least 2 continuous years for the employer and hasn't performed Hajj before gets 10 to 15 days of paid leave, including the Eid al-Adha holiday, once during their employment. The employer can decide how many employees take it each year (Article 114).
+
+**What are working hours during Ramadan in Saudi Arabia?**
+
+Muslim employees work at most 6 hours a day or 36 hours a week during Ramadan, compared with the normal maximum of 8 hours a day or 48 a week (Article 98).
+
+**Is FlexDays free for Saudi companies, and is it in Arabic?**
+
+Yes. FlexDays is free for your first 10 employees with no time limit, then $2 per employee per month only for employees beyond 10. The whole app is available in Arabic with a right-to-left layout, and in English.
+
+Saudi Arabia holidays 2027 Leave management software FlexDays vs Jisr FlexDays vs ZenHR FlexDays vs Bayzat HR software for the Middle East
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+Built by two founders who were tired of overpriced, bloated HR tools. FlexDays is our answer: simple, affordable HR that just works.
+
+
+---
+
 # Best Free Leave Management Apps for Small Teams (2026) | FlexDays
 
 Source: https://www.flexdays.app/best-free-leave-management-apps
@@ -3722,7 +3856,7 @@ Built by two founders who were tired of overpriced, bloated HR tools. FlexDays i
 
 ---
 
-# Jisr Alternative: FlexDays vs Jisr for Leave & HR in Saudi Arabia (2026)
+# Jisr Alternative: FlexDays vs Jisr in Saudi Arabia (2026)
 
 Source: https://www.flexdays.app/flexdays-vs-jisr
 Last updated: 2026-12-11
@@ -3817,7 +3951,7 @@ FlexDays is self-serve: sign up and follow a guided checklist to be live in unde
 
 Yes. Export your employees, import them into FlexDays from Excel, then upload remaining leave balances with the balance template. FlexDays previews every change before applying it.
 
-FlexDays vs ZenHR FlexDays vs Bayzat Saudi public holidays 2027
+Leave management in Saudi Arabia FlexDays vs ZenHR FlexDays vs Bayzat Saudi public holidays 2027
 
 Live now
 
@@ -3929,7 +4063,7 @@ FlexDays is self-serve: sign up and follow a guided checklist to be live in unde
 
 Yes. Export your employees, import them into FlexDays from Excel, then upload remaining leave balances with the balance template. FlexDays previews every change before applying it.
 
-FlexDays vs Jisr FlexDays vs Bayzat HR software for MENA
+Leave management in Saudi Arabia FlexDays vs Jisr FlexDays vs Bayzat HR software for MENA
 
 Live now
 
@@ -4041,7 +4175,7 @@ FlexDays is self-serve: sign up and follow a guided checklist to be live in unde
 
 Yes. Export your employees, import them into FlexDays from Excel, then upload remaining leave balances with the balance template. FlexDays previews every change before applying it.
 
-FlexDays vs Jisr FlexDays vs ZenHR UAE public holidays 2027
+Leave management in Saudi Arabia FlexDays vs Jisr FlexDays vs ZenHR UAE public holidays 2027
 
 Live now
 

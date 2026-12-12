@@ -10,7 +10,7 @@ const BASE = 'https://www.flexdays.app';
 
 const pages = [
   '', 'leave-management-software', 'timesheet-software', 'time-tracking-software', 'announcements-and-events',
-  'free-hr-software-for-small-teams', 'hr-software-growing-companies', 'hr-software-mena', 'hr-software-southeast-asia',
+  'free-hr-software-for-small-teams', 'hr-software-growing-companies', 'hr-software-mena', 'hr-software-southeast-asia', 'leave-management-software-saudi-arabia',
   'best-free-leave-management-apps', 'flexdays-vs-connecteam', 'flexdays-vs-zoho-people',
   'flexdays-vs-jisr', 'flexdays-vs-zenhr', 'flexdays-vs-bayzat', 'flexdays-vs-daftra',
   'free-leave-tracker', 'security', 'refund-policy',
