@@ -742,6 +742,7 @@ html[dir="rtl"] .hx-meter i { transform-origin: 100% 50%; }
 /* ── Closing call to action and the featured plan: a light runs around the border ── */
 @property --fx-ang { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
 .plan-card.featured { position: relative; isolation: isolate; }
+.plan-card.featured .plan-badge { z-index: 2; } /* keep the badge above the running border line */
 .waitlist-card { position: relative; }
 .waitlist .container { position: relative; z-index: 0; } /* the glow sits behind the card, inside this layer */
 .waitlist-card::before, .plan-card.featured::before {
