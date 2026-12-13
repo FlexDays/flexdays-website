@@ -4,7 +4,7 @@
 
 FlexDays is built for companies that want to replace spreadsheets, email chains, messaging apps and expensive legacy HR systems with one modern app. It sets up in under 5 minutes, needs no IT team, and works for companies of any size, from small teams to 500+ employees. It supports teams in any country, with public holidays and working weeks set automatically by country and location. FlexDays is built by beanvoid, a product studio based in Egypt.
 
-Facts on this page were last checked on 4 December 2026. The full text of the main pages is in one file at https://www.flexdays.app/llms-full.txt.
+Facts on this page were last checked on 11 December 2026. The full text of the main pages is in one file at https://www.flexdays.app/llms-full.txt.
 
 ## Key facts
 
@@ -12,6 +12,7 @@ Facts on this page were last checked on 4 December 2026. The full text of the ma
 - Status: live. Sign up free at https://portal.flexdays.app/register (web portal); the Android app is live on Google Play (https://play.google.com/store/apps/details?id=com.flexdays.flexdaysMobile); the iOS app is coming soon to the App Store
 - Pricing: every company gets its first 30 days free at any size; after that, the first 10 employees are free, with no time limit and no credit card; $2 per employee per month above 10 employees (you only pay for employees over 10); $1 per employee per month for companies based in Egypt, charged in US dollars; prices exclude VAT or sales tax; no setup fees; cancel anytime; 14-day refunds
 - Self-serve: no demo, sales call or quote needed; pricing is public and set by the country your company is in, and you can sign up and start on your own in about five minutes
+- Free setup call (optional): companies that want a hand can request a free 15-minute setup call, in English or Arabic, from https://www.flexdays.app/. The FlexDays team emails to pick a time, then sets up the company with them: public holidays, leave types and employees
 - Billing: handled securely by Paddle
 - Platforms: native Android app (iOS coming soon) plus a full web portal, always in sync
 - Setup: under 5 minutes with a guided 6-step checklist (company, public holidays, working days, leave types, org structure, employee import)
@@ -62,7 +63,7 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 
 - Is FlexDays free? Yes. The first 10 employees are free forever, with no credit card. Every company also gets its first 30 days free at any size.
 - What is a good free leave management app for a small business? FlexDays is free for teams of up to 10 employees and covers leave requests, approvals, balances, timesheets and time tracking on Android and the web, with iOS coming soon.
-- Do I need a demo or a sales call? No. FlexDays is fully self-serve with public pricing; sign up and start in about five minutes.
+- Do I need a demo or a sales call? No. FlexDays is fully self-serve with public pricing; sign up and start in about five minutes. If you'd like a hand, you can request a free 15-minute setup call (English or Arabic) and the team will set up your company with you.
 - Does FlexDays support Arabic? Yes. The web portal and apps are fully available in English and Arabic, including right-to-left layout.
 - Does FlexDays handle Friday-Saturday work weeks and local holidays? Yes. Working days, weekends and shifts are set per location, and public holidays are applied automatically by country, which suits teams in Saudi Arabia, the UAE, Egypt, Qatar, Kuwait and across Southeast Asia.
 - How long does setup take? Under 5 minutes with a guided 6-step checklist. Employees and existing leave balances can be imported from Excel.
@@ -84,6 +85,7 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 - [HR software for growing companies](https://www.flexdays.app/hr-software-growing-companies): how FlexDays scales from 10 to 500+ employees
 - [HR software for Southeast Asia](https://www.flexdays.app/hr-software-southeast-asia): FlexDays for teams in the Philippines, Indonesia, Vietnam, Malaysia, Singapore and Thailand
 - [HR software for the Middle East & North Africa](https://www.flexdays.app/hr-software-mena): FlexDays for MENA teams, with local work weeks and holidays
+- [Leave management software for Saudi Arabia](https://www.flexdays.app/leave-management-software-saudi-arabia): every leave type in the Saudi Labor Law (annual 21/30 days, sick, 12-week maternity, paternity, Hajj, Ramadan hours) and how to run them in FlexDays; Arabic version: [برنامج إدارة الإجازات في السعودية](https://www.flexdays.app/ar/leave-management-software-saudi-arabia)
 - [Free employee leave tracker](https://www.flexdays.app/free-leave-tracker): a free Excel and Google Sheets leave tracker template
 - [Refund policy](https://www.flexdays.app/refund-policy): 14-day refunds, cancel anytime
 - [Privacy policy](https://www.flexdays.app/privacy-policy): what FlexDays collects across the website, web portal and apps, who processes it, and your rights
@@ -96,6 +98,10 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 - [Best free leave management apps](https://www.flexdays.app/best-free-leave-management-apps): FlexDays, Connecteam, LeaveBoard, Zoho People and Jibble compared, with free plan limits and monthly cost at 10, 25 and 50 employees (prices checked 30 November 2026)
 - [FlexDays vs Connecteam](https://www.flexdays.app/flexdays-vs-connecteam): both free for up to 10; FlexDays is one $2 per employee plan beyond 10 with time tracking included, Connecteam is priced per hub and suits shift-based teams
 - [FlexDays vs Zoho People](https://www.flexdays.app/flexdays-vs-zoho-people): FlexDays is free for 10 employees with every feature; Zoho People is free for 5 users and bills every user on paid plans
+- [FlexDays vs Jisr](https://www.flexdays.app/flexdays-vs-jisr): FlexDays is self-serve with public pricing (free for 10, then $2 per employee) for leave and time; Jisr is a Saudi HR and payroll suite with WPS, GOSI and government integrations, priced by quote after a demo
+- [FlexDays vs ZenHR](https://www.flexdays.app/flexdays-vs-zenhr): FlexDays is self-serve with public pricing for leave and time in any country; ZenHR is a MENA HR and payroll platform localized for 11 countries, quoted by headcount, countries and bundle
+- [FlexDays vs Bayzat](https://www.flexdays.app/flexdays-vs-bayzat): FlexDays is self-serve and live in minutes with public pricing; Bayzat bundles HR, payroll with WPS and health insurance for the UAE and Saudi Arabia, priced after a consultation
+- [FlexDays vs Daftra](https://www.flexdays.app/flexdays-vs-daftra): FlexDays is a focused leave and time app, free for 10 employees; Daftra is an all-in-one ERP (accounting, invoicing, POS) whose HR module costs 107.80 L.E. per employee per month on top of a plan in Egypt
 
 ## Blog: public holidays 2027
 
