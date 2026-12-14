@@ -1,0 +1,9 @@
+#!/bin/sh
+# Runs before every commit: dates changed pages in sitemap.xml (and adds new pages to it),
+# then rebuilds llms-full.txt for AI search. Enabled once per clone with: git config core.hooksPath .githooks
+if git diff --cached --name-only --diff-filter=ACMR | grep -q '\.html$'; then
+  node scripts/sitemap-sync.mjs --staged || exit 1
+  git add sitemap.xml
+  node scripts/build-llms-full.mjs >/dev/null && git add llms-full.txt
+fi
+exit 0

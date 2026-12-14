@@ -1,0 +1,62 @@
+# After every push to master, waits for Cloudflare to deploy the site, then tells Bing, Yandex and other
+# IndexNow engines (Bing feeds ChatGPT search and Copilot) which pages are new or changed.
+# Google reads the sitemap on its own; the pre-commit hook keeps its dates right.
+# Run it by hand from the Actions tab ("Run workflow") to resubmit every page in the sitemap.
+name: Notify search engines
+
+on:
+  push:
+    branches: [master]
+    paths: ['**.html', 'sitemap.xml']
+  workflow_dispatch:
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Find changed pages
+        id: pages
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "paths=ALL" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          BEFORE="${{ github.event.before }}"
+          if [ -z "$BEFORE" ] || ! git cat-file -e "$BEFORE" 2>/dev/null; then BEFORE="HEAD~1"; fi
+          FILES=$(git diff --name-only --diff-filter=ACMR "$BEFORE" "${{ github.sha }}" -- '*.html')
+          PATHS=$(node scripts/sitemap-sync.mjs --urls $FILES)
+          echo "Changed pages: ${PATHS:-none}"
+          echo "paths=$PATHS" >> "$GITHUB_OUTPUT"
+
+      - name: Wait for the deploy to go live
+        if: steps.pages.outputs.paths != ''
+        run: |
+          # The live sitemap matches this commit's once Cloudflare has deployed it.
+          for i in $(seq 1 40); do
+            if curl -fsS -A 'Mozilla/5.0' "https://www.flexdays.app/sitemap.xml?nocache=$(date +%s)" | cmp -s - sitemap.xml; then
+              echo "Live sitemap matches this commit"; break
+            fi
+            echo "Waiting for deploy ($i/40)"; sleep 30
+          done
+          sleep 60   # let the edge cache catch up on the pages themselves
+
+      - name: Submit to IndexNow
+        if: steps.pages.outputs.paths != ''
+        run: |
+          if [ "${{ steps.pages.outputs.paths }}" = "ALL" ]; then
+            node scripts/indexnow.mjs
+          else
+            node scripts/indexnow.mjs ${{ steps.pages.outputs.paths }}
+          fi
