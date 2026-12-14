@@ -70,7 +70,7 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 - Does FlexDays have attendance tracking? Today, the time tracker's clock in and out mode gives HR a daily attendance report. A dedicated Attendance module with phone and biometric proof, office location matching and late or early reports is coming very soon, included in every plan.
 - Who makes FlexDays? beanvoid, a product studio based in Egypt.
 
-This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-12.
+This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-14.
 
 
 ---
@@ -3445,18 +3445,18 @@ Built by two founders who were tired of overpriced, bloated HR tools. FlexDays i
 
 ---
 
-# Best Free Leave Management Apps for Small Teams (2026) | FlexDays
+# Best Free Leave Management Apps (2027) | FlexDays
 
 Source: https://www.flexdays.app/best-free-leave-management-apps
-Last updated: 2026-12-09
+Last updated: 2026-12-14
 
 Comparison
 
-## The best free leave management apps for small teams
+## The best free leave management apps for 2027
 
-Five apps that let a small business track time off without paying, what each free plan really includes, and what you pay once you grow past it.
+Five apps that let you track time off without paying, what each free plan really includes, and what you pay once you grow past it.
 
-Updated 30 November 2026. Written by the FlexDays team; competitor prices checked on each vendor's own pricing page.
+Updated 14 December 2026. Written by the FlexDays team; competitor prices checked on each vendor's own pricing page on 30 November 2026.
 
 ### Short answer
 
@@ -3481,7 +3481,7 @@ The apps
 
 #### 1. FlexDays Our app
 
-Best for: small and growing teams that want leave, timesheets and time tracking in one simple app
+Best for: teams of any size that want leave, timesheets and time tracking in one simple app
 
 FlexDays is an HR app for leave management, timesheets, a one-tap time tracker, working schedules, multi-level approvals and company announcements. Public holidays are applied automatically by country and location, and the whole app works in English and Arabic with a right-to-left layout. It sets up in under 5 minutes with no demo or sales call.
 
@@ -5151,7 +5151,7 @@ Get started free → See how it works
 # Qatar Public Holidays 2027: Eid al-Fitr and Eid al-Adha Dates
 
 Source: https://www.flexdays.app/blog/qatar-public-holidays-2027
-Last updated: 2026-11-25
+Last updated: 2026-12-13
 
 Home › Blog › Qatar public holidays 2027
 
@@ -5162,7 +5162,7 @@ the complete list.
 
 All private-sector public holidays in Qatar for 2027, with the expected Eid dates, the extra days employers choose, and what HR teams need to know.
 
-By the FlexDays team · Last updated 25 November 2026
+By the FlexDays team · Last updated 13 December 2026
 
 Planning leave around these dates? FlexDays applies Qatar public holidays to your team's leave balances and timesheets automatically. See how it works or start free.
 
@@ -5240,6 +5240,14 @@ Qatar National Sports Day is on Tuesday 9 February 2027, the second Tuesday of F
 **When is Qatar National Day 2027?**
 
 Qatar National Day is on Saturday 18 December 2027.
+
+**When is Eid 2027 in Qatar?**
+
+Qatar has two Eid holidays in 2027. Eid al-Fitr is expected around Tuesday 9 to Thursday 11 March, and Eid al-Adha around Sunday 16 to Tuesday 18 May. Private-sector employees get 3 days for each Eid, and both dates depend on the moon sighting.
+
+**When is Eid al-Adha (Bakrid) 2027 in Qatar?**
+
+Eid al-Adha, also called Bakrid, is expected around Sunday 16 May 2027, depending on the moon sighting. The private-sector holiday is 3 days, around 16 to 18 May. Government offices usually close for about five days.
 
 **How can HR track Qatar public holidays automatically?**
 
