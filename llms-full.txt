@@ -3634,7 +3634,7 @@ Yes. FlexDays works fully in English and Arabic, including a right-to-left layou
 
 You can, and we offer a free leave tracker spreadsheet. Spreadsheets work for a handful of people, but balances, approvals and public holidays all have to be updated by hand, which is why most teams move to an app as they grow.
 
-Free PTO tracker FlexDays vs Connecteam FlexDays vs Zoho People Free leave tracker spreadsheet Leave management software FlexDays vs Jisr FlexDays vs ZenHR FlexDays vs Bayzat FlexDays vs Daftra
+Free PTO tracker FlexDays vs Timetastic FlexDays vs Vacation Tracker FlexDays vs BambooHR FlexDays vs Clockify FlexDays vs Connecteam FlexDays vs Zoho People Free leave tracker spreadsheet Leave management software FlexDays vs Jisr FlexDays vs ZenHR FlexDays vs Bayzat FlexDays vs Daftra
 
 Live now
 
@@ -3740,7 +3740,7 @@ FlexDays is built for office, hybrid and remote teams that need leave, timesheet
 
 Yes. Import your employees from Excel, then upload each person's remaining leave balances with the balance template. FlexDays previews every change before applying it.
 
-Free PTO tracker Best free leave management apps FlexDays vs Zoho People Time tracking software FlexDays vs ZenHR FlexDays vs Bayzat
+Free PTO tracker FlexDays vs Timetastic FlexDays vs Vacation Tracker FlexDays vs BambooHR FlexDays vs Clockify Best free leave management apps FlexDays vs Zoho People Time tracking software FlexDays vs ZenHR FlexDays vs Bayzat
 
 Live now
 
@@ -3844,7 +3844,501 @@ FlexDays is designed to be live in under 5 minutes with a guided checklist and E
 
 Yes. Export your employees, import them into FlexDays from Excel, then upload remaining leave balances with the balance template. FlexDays previews every change before applying it.
 
-Free PTO tracker Best free leave management apps FlexDays vs Connecteam HR software for MENA FlexDays vs Daftra FlexDays vs Jisr
+Free PTO tracker FlexDays vs Timetastic FlexDays vs Vacation Tracker FlexDays vs BambooHR FlexDays vs Clockify Best free leave management apps FlexDays vs Connecteam HR software for MENA FlexDays vs Daftra FlexDays vs Jisr
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+Built by two founders who were tired of overpriced, bloated HR tools. FlexDays is our answer: simple, affordable HR that just works.
+
+
+---
+
+# FlexDays vs Timetastic: Leave Tracker Pricing Compared (2026)
+
+Source: https://www.flexdays.app/flexdays-vs-timetastic
+Last updated: 2026-12-14
+
+Comparison
+
+## FlexDays vs Timetastic
+
+Timetastic tracks leave. FlexDays tracks leave and working time in one app, and it's free for your first 10 employees. Here's what that means for your bill.
+
+Updated 14 December 2026. Written by the FlexDays team; competitor details checked on each vendor's own pricing page.
+
+### Short answer
+
+For most small teams, **FlexDays** is the better value: it's free for your first 10 employees with no time limit, then $2 per employee per month, and time tracking and timesheets are included. Timetastic has no free plan, and its time clock (Rota & Time Clock) costs another $5.50 per user. At 25 employees, leave plus time tracking costs **$30 a month with FlexDays** and $175 with Timetastic Business and Rota & Time Clock.
+
+Start free, no credit card
+
+Why FlexDays
+
+### Why small teams choose FlexDays over Timetastic
+
+- **Free for your first 10 employees, forever.** No trial clock and no credit card.
+- **One simple price.** $2 per employee per month beyond 10. No minimums, no add-ons, no annual contract.
+- **Leave and time tracking in one app.** Timesheets already know who's on vacation, sick or on a public holiday.
+- **Live in about 5 minutes.** Import employees and their current balances from Excel, with no sales call.
+- **Public holidays done for you.** Applied automatically by country and location, so balances stay right.
+- **Try everything risk-free.** Every company gets its first 30 days free at any size, with 14-day refunds after that.
+
+Side by side
+
+### FlexDays vs Timetastic at a glance
+
+| | FlexDays | Timetastic |
+| --- | --- | --- |
+| Free plan | First 10 employees, no time limit | No free plan; 30-day free trial, no card required |
+| Price | One plan: $2 per employee/month, only for employees beyond 10 | Business $1.50 or Pro $2.50 per user/month, shown in US dollars; billed monthly, no contract |
+| Leave tracking | Custom leave types with their own balances, half days, carry-over, multi-level approvals | Leave types, allowances, approvals and annual booking limits; leave accruals listed on its pricing page |
+| Time tracking and timesheets | Included: one-tap timer, clock in and out, timesheets with leave built in | A separate product, Rota & Time Clock, at $5.50 per user/month |
+| Public holidays | Public holidays applied automatically by country and location | Not described on its pricing page |
+| Apps | Android app and web portal; iPhone app coming soon (use the web portal until then) | iPhone and Android apps; Google, Outlook and Apple calendar sync |
+| Integrations | None with chat tools; Excel and CSV export | Lists Slack, Microsoft Teams, Google Workspace, Sage 50 and QuickBooks |
+| Payroll | Not included; export time off and timesheets to Excel or CSV | Payroll data export |
+
+Cost
+
+### What you'd pay each month
+
+| Team size | FlexDays (leave + time tracking) | Timetastic Business + Rota & Time Clock |
+| --- | --- | --- |
+| 10 employees | $0 | $70 |
+| 25 employees | $30 | $175 |
+| 50 employees | $80 | $350 |
+| 100 employees | $180 | $700 |
+
+At 25 employees, FlexDays saves you **$145 a month** ($1,740 a year) against Timetastic with time tracking.
+
+FlexDays: (employees − 10) × $2 per month in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract. Timetastic: Business at $1.50 plus Rota & Time Clock at $5.50 per user per month, as shown in US dollars on its pricing page; UK customers see prices in pounds. For leave alone, Business costs $1.50 per user, which is less than FlexDays from about 40 people, and Pro costs $2.50 per user.
+
+Start free and see your savings
+
+Verdict
+
+### Which one fits your team?
+
+#### Choose FlexDays if…
+
+- you want leave and time tracking in one app and one price
+- you have 10 or fewer employees and want it free with no time limit
+- your team works across countries and needs public holidays applied automatically
+- you need the app in English and Arabic
+
+#### Consider Timetastic only if…
+
+- you only need leave tracking for 40 or more people, where Business at $1.50 per user costs less
+- your team needs a native iPhone app today
+- you want leave inside Slack, Microsoft Teams or Google Workspace
+
+Try FlexDays free
+
+- flexdays.app pricing
+- timetastic.co.uk pricing
+
+FAQ
+
+### Questions, answered.
+
+**Is FlexDays cheaper than Timetastic?**
+
+For small teams, yes. FlexDays is free for 10 employees and costs $30 a month for 25, while Timetastic costs $37.50 (Business) or $62.50 (Pro) for 25 users. From about 40 people, Timetastic Business costs less for leave alone ($150 vs $180 at 100 people), but FlexDays includes time tracking, which Timetastic sells separately at $5.50 per user. FlexDays is cheaper than Timetastic Pro at every size.
+
+**Does Timetastic have a free plan?**
+
+No. Timetastic offers a 30-day free trial with no card required, then charges per user. FlexDays is free for your first 10 employees with no time limit.
+
+**Does Timetastic track time and timesheets?**
+
+Not in its leave plans. Clocking in and out and timesheets come with Rota & Time Clock, a separate product at $5.50 per user per month. FlexDays includes a one-tap timer, clock in and out, and timesheets in its single plan.
+
+**Which has better mobile apps?**
+
+Timetastic has native iPhone and Android apps. FlexDays has an Android app and a full web portal that works in any phone browser; its iPhone app is coming soon.
+
+**Can I switch from Timetastic to FlexDays?**
+
+Yes. Import your employees into FlexDays from Excel, then upload each person's remaining balance per leave type with the balance template. FlexDays previews every change before applying it.
+
+Free PTO tracker FlexDays vs Vacation Tracker FlexDays vs BambooHR FlexDays vs Clockify Best free leave management apps FlexDays vs Connecteam FlexDays vs Zoho People
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+Built by two founders who were tired of overpriced, bloated HR tools. FlexDays is our answer: simple, affordable HR that just works.
+
+
+---
+
+# FlexDays vs Vacation Tracker: PTO Software Compared (2026)
+
+Source: https://www.flexdays.app/flexdays-vs-vacation-tracker
+Last updated: 2026-12-14
+
+Comparison
+
+## FlexDays vs Vacation Tracker
+
+Vacation Tracker tracks leave. FlexDays tracks leave and working time, with no yearly minimum and a free plan for up to 10 employees.
+
+Updated 14 December 2026. Written by the FlexDays team; competitor details checked on each vendor's own pricing page.
+
+### Short answer
+
+For most small teams, **FlexDays** is the better value: free for your first 10 employees with no time limit, then $2 per employee per month with no minimum, with time tracking and multi-level approvals included. Vacation Tracker has no free plan, its Core plan has a $550 yearly minimum, it doesn't track working hours, and multi-level approvals need its Complete plan. At 25 employees you pay **$30 a month with FlexDays** and about $46 with Vacation Tracker Core.
+
+Start free, no credit card
+
+Why FlexDays
+
+### Why small teams choose FlexDays over Vacation Tracker
+
+- **Free for your first 10 employees, forever.** No trial clock and no credit card.
+- **One simple price.** $2 per employee per month beyond 10. No minimums, no add-ons, no annual contract.
+- **Leave and time tracking in one app.** Timesheets already know who's on vacation, sick or on a public holiday.
+- **Live in about 5 minutes.** Import employees and their current balances from Excel, with no sales call.
+- **Public holidays done for you.** Applied automatically by country and location, so balances stay right.
+- **Try everything risk-free.** Every company gets its first 30 days free at any size, with 14-day refunds after that.
+
+Side by side
+
+### FlexDays vs Vacation Tracker at a glance
+
+| | FlexDays | Vacation Tracker |
+| --- | --- | --- |
+| Free plan | First 10 employees, no time limit | No free plan; 14-day free trial, no card required |
+| Price | One plan: $2 per employee/month, only for employees beyond 10 | Core $1.83 or Complete $3.67 per user/month billed yearly ($2 or $4 billed monthly) |
+| Minimum | None | $550 a year on Core and $1,100 a year on Complete, each covering up to 25 users |
+| Leave tracking | Custom leave types with their own balances, half days, carry-over, multi-level approvals | Custom leave types, carry-over and negative balances; accruals, TOIL, hourly leave and multi-level approvals on Complete |
+| Time tracking and timesheets | Included: one-tap timer, clock in and out, timesheets with leave built in | Not offered; it tracks leave, not working hours |
+| Public holidays | Public holidays applied automatically by country and location | Loaded for each location, down to state or province |
+| Apps | Android app and web portal; iPhone app coming soon (use the web portal until then) | iOS and Android apps |
+| Integrations | None with chat tools; Excel and CSV export | Slack, Microsoft Teams, Google Workspace, ADP Workforce Now, Zapier and an API |
+
+Cost
+
+### What you'd pay each month
+
+| Team size | FlexDays (PTO + time tracking) | Vacation Tracker Core, billed yearly |
+| --- | --- | --- |
+| 10 employees | $0 | about $46 |
+| 25 employees | $30 | about $46 |
+| 50 employees | $80 | about $92 |
+| 100 employees | $180 | about $183 |
+
+At 25 employees, FlexDays costs about **$16 a month less** than Vacation Tracker Core, and adds time tracking, which Vacation Tracker doesn't offer.
+
+FlexDays: (employees − 10) × $2 per month in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract. Vacation Tracker Core: $1.83 per user per month billed yearly, with a $550 yearly minimum that covers up to 25 users, shown here as a monthly average. Complete, which adds accruals, hourly leave and multi-level approvals, costs $3.67 per user per month billed yearly with a $1,100 minimum.
+
+Start free and see your savings
+
+Verdict
+
+### Which one fits your team?
+
+#### Choose FlexDays if…
+
+- you want PTO and time tracking together, at one price
+- you have 10 or fewer employees, or want no yearly minimum
+- you want multi-level approvals without paying for a higher plan
+- you need the app in English and Arabic
+
+#### Consider Vacation Tracker only if…
+
+- your team requests and approves leave inside Slack, Microsoft Teams or Google Workspace
+- you need hourly leave, accruals or TOIL
+- your team needs a native iPhone app today
+
+Try FlexDays free
+
+- flexdays.app pricing
+- vacationtracker.io pricing
+
+FAQ
+
+### Questions, answered.
+
+**Is FlexDays cheaper than Vacation Tracker?**
+
+For teams up to about 100, yes. FlexDays is free for 10 employees and costs $30 a month for 25, while Vacation Tracker Core has a $550 yearly minimum, about $46 a month, for up to 25 users. At 100 people the two cost about the same, and FlexDays also includes time tracking.
+
+**Does Vacation Tracker have a free plan?**
+
+No. It offers a 14-day free trial of every feature with no credit card, then Core or Complete. FlexDays is free for your first 10 employees with no time limit.
+
+**Does Vacation Tracker work with Slack and Microsoft Teams?**
+
+Yes. Vacation Tracker lets your team request and approve leave inside Slack, Microsoft Teams and Google Workspace, on both plans. FlexDays works through its Android app and web portal instead.
+
+**Can Vacation Tracker track working hours?**
+
+No. Vacation Tracker tracks leave, including hourly leave on its Complete plan, but not working time or timesheets. FlexDays includes a one-tap timer, clock in and out, and timesheets.
+
+**Can I switch from Vacation Tracker to FlexDays?**
+
+Yes. Import your employees into FlexDays from Excel, then upload each person's remaining balance per leave type with the balance template. FlexDays previews every change before applying it.
+
+Free PTO tracker FlexDays vs Timetastic FlexDays vs BambooHR FlexDays vs Clockify Best free leave management apps FlexDays vs Connecteam FlexDays vs Zoho People
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+Built by two founders who were tired of overpriced, bloated HR tools. FlexDays is our answer: simple, affordable HR that just works.
+
+
+---
+
+# FlexDays vs BambooHR: A Cheaper PTO Tracker for Small Teams
+
+Source: https://www.flexdays.app/flexdays-vs-bamboohr
+Last updated: 2026-12-14
+
+Comparison
+
+## FlexDays vs BambooHR
+
+If what you need is PTO tracking, you don't have to pay for a full HR system. Here's how FlexDays and BambooHR compare on cost.
+
+Updated 14 December 2026. Written by the FlexDays team; competitor details checked on each vendor's own pricing page.
+
+### Short answer
+
+If you need PTO tracking, approvals and time tracking, **FlexDays** does the job for a fraction of the price: free for your first 10 employees, then $2 per employee per month, and you can start yourself today. BambooHR Core is a flat $250 a month for 25 employees or fewer, you request a quote to start, and time tracking is an add-on. At 25 employees you pay **$30 a month with FlexDays** and $250 with BambooHR Core.
+
+Start free, no credit card
+
+Why FlexDays
+
+### Why small teams choose FlexDays over BambooHR
+
+- **Free for your first 10 employees, forever.** No trial clock and no credit card.
+- **One simple price.** $2 per employee per month beyond 10. No minimums, no add-ons, no annual contract.
+- **Leave and time tracking in one app.** Timesheets already know who's on vacation, sick or on a public holiday.
+- **Live in about 5 minutes.** Import employees and their current balances from Excel, with no sales call.
+- **Public holidays done for you.** Applied automatically by country and location, so balances stay right.
+- **Try everything risk-free.** Every company gets its first 30 days free at any size, with 14-day refunds after that.
+
+Side by side
+
+### FlexDays vs BambooHR at a glance
+
+| | FlexDays | BambooHR |
+| --- | --- | --- |
+| Free plan | First 10 employees, no time limit | No free plan |
+| Price | One plan: $2 per employee/month, only for employees beyond 10 | Core $10, Pro $17, Elite $25 per employee/month; flat $250, $425 or $650 a month for 25 employees or fewer |
+| How you start | Sign up yourself in about 5 minutes | Request a quote from its sales team |
+| PTO tracking | Custom leave types with their own balances, half days, carry-over, multi-level approvals | Included in Core: time-off requests, accruals, approvals and custom policies |
+| Time tracking and timesheets | Included: one-tap timer, clock in and out, timesheets with leave built in | Time & Attendance add-on; price not shown |
+| Payroll and benefits | Not included; export time off and timesheets to Excel or CSV | Payroll and Benefits Administration add-ons, for US employees only |
+| HR beyond time off | Employee directory, announcements and company events | Employee records, hiring and onboarding, reports; reviews and compensation on higher plans |
+
+Cost
+
+### What you'd pay each month for time off
+
+| Team size | FlexDays (PTO + time tracking) | BambooHR Core |
+| --- | --- | --- |
+| 10 employees | $0 | $250 |
+| 25 employees | $30 | $250 |
+| 50 employees | $80 | about $500 |
+| 100 employees | $180 | about $1,000 |
+
+At 25 employees, FlexDays saves you **$220 a month** ($2,640 a year) against BambooHR Core, before its time tracking add-on.
+
+FlexDays: (employees − 10) × $2 per month in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract. BambooHR Core: a flat $250 a month for 25 employees or fewer, then from $10 per employee per month as shown on its plan cards (its FAQ says $10.25). Volume and non-profit discounts are available, and time tracking and payroll are add-ons on top.
+
+Start free and see your savings
+
+Verdict
+
+### Which one fits your team?
+
+#### Choose FlexDays if…
+
+- time off and hours are what you need, not a full HR system
+- you have fewer than 25 employees and $250 a month is more than you want to spend
+- you want to sign up and start today without a sales call
+- your team works outside the US or needs the app in Arabic
+
+#### Consider BambooHR only if…
+
+- you want one HR system for records, hiring, onboarding and performance reviews
+- you need US payroll and benefits administration from the same vendor
+- you have an HR team that will use its reporting and workflows
+
+Try FlexDays free
+
+- flexdays.app pricing
+- bamboohr.com pricing
+
+FAQ
+
+### Questions, answered.
+
+**Is FlexDays cheaper than BambooHR?**
+
+Yes, for time off. FlexDays is free for 10 employees and costs $30 a month for 25, while BambooHR Core is a flat $250 a month for 25 employees or fewer. At 100 employees, FlexDays costs $180 a month and BambooHR Core about $1,000 before discounts.
+
+**Does BambooHR have a free plan?**
+
+No. BambooHR's pricing page shows paid plans only, starting with a flat monthly rate for small companies. FlexDays is free for your first 10 employees with no time limit.
+
+**Is PTO tracking included in BambooHR Core?**
+
+Yes. Time-off requests, accruals, approvals and custom policies are part of Core. Time tracking is a separate Time & Attendance add-on.
+
+**Does FlexDays do payroll like BambooHR?**
+
+No. FlexDays tracks PTO and time, and you export time off and timesheets to Excel or CSV for payroll. BambooHR sells payroll and benefits as add-ons for US employees.
+
+**Can I switch from BambooHR to FlexDays?**
+
+Yes. Import your employees into FlexDays from Excel, then upload each person's remaining balance per leave type with the balance template. FlexDays previews every change before applying it.
+
+Free PTO tracker FlexDays vs Timetastic FlexDays vs Vacation Tracker FlexDays vs Clockify Best free leave management apps FlexDays vs Connecteam FlexDays vs Zoho People
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+Built by two founders who were tired of overpriced, bloated HR tools. FlexDays is our answer: simple, affordable HR that just works.
+
+
+---
+
+# FlexDays vs Clockify: Time Tracking and Time Off Compared (2026)
+
+Source: https://www.flexdays.app/flexdays-vs-clockify
+Last updated: 2026-12-14
+
+Comparison
+
+## FlexDays vs Clockify
+
+Clockify is a time tracker that charges more for time off. FlexDays includes leave and time tracking in one price, free for your first 10 employees.
+
+Updated 14 December 2026. Written by the FlexDays team; competitor details checked on each vendor's own pricing page.
+
+### Short answer
+
+If your team needs time off as well as time tracking, **FlexDays** is the simpler and cheaper choice: both are included, free for your first 10 employees and $2 per employee per month beyond that. Clockify's free plan has no time off; you need its Standard plan at $5.49 per seat per month billed yearly, and the owner and admins count as seats. At 25 people you pay **$30 a month with FlexDays** and $137.25 with Clockify Standard.
+
+Start free, no credit card
+
+Why FlexDays
+
+### Why small teams choose FlexDays over Clockify
+
+- **Free for your first 10 employees, forever.** No trial clock and no credit card.
+- **One simple price.** $2 per employee per month beyond 10. No minimums, no add-ons, no annual contract.
+- **Leave and time tracking in one app.** Timesheets already know who's on vacation, sick or on a public holiday.
+- **Live in about 5 minutes.** Import employees and their current balances from Excel, with no sales call.
+- **Public holidays done for you.** Applied automatically by country and location, so balances stay right.
+- **Try everything risk-free.** Every company gets its first 30 days free at any size, with 14-day refunds after that.
+
+Side by side
+
+### FlexDays vs Clockify at a glance
+
+| | FlexDays | Clockify |
+| --- | --- | --- |
+| Free plan | First 10 employees, no time limit | Free plan for time tracking for a small team; no time off |
+| Price with time off | One plan: $2 per employee/month, only for employees beyond 10 | Standard: $5.49 per seat/month billed yearly, $6.99 billed monthly; owners and admins count as seats |
+| Leave tracking | Custom leave types with their own balances, half days, carry-over, multi-level approvals | Standard and up: time-off policies and holidays, requests and approvals, remaining balances |
+| Time tracking | Included: one-tap timer, clock in and out, timesheets with leave built in | Its core strength: timer, timesheets, kiosk, billable rates, reports |
+| Invoicing and projects | Projects and time reports; no invoicing | Invoicing on Standard; budgets, expenses and profit on Pro |
+| Apps | Android app and web portal; iPhone app coming soon (use the web portal until then) | Mobile and desktop apps on every plan, including the free plan |
+| Language | English and Arabic with right-to-left layout | Not compared here |
+
+Cost
+
+### What you'd pay each month for time tracking plus time off
+
+| Team size | FlexDays | Clockify Standard, billed yearly |
+| --- | --- | --- |
+| 10 employees | $0 | $54.90 |
+| 25 employees | $30 | $137.25 |
+| 50 employees | $80 | $274.50 |
+| 100 employees | $180 | $549 |
+
+At 25 employees, FlexDays saves you **$107.25 a month** (about $1,287 a year) against Clockify Standard.
+
+FlexDays: (employees − 10) × $2 per month in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract. Clockify Standard: $5.49 per seat per month billed yearly ($6.99 monthly), in US dollars as shown to US visitors; every active or invited user is a seat, including the owner and admins. Its free plan has no time off.
+
+Start free and see your savings
+
+Verdict
+
+### Which one fits your team?
+
+#### Choose FlexDays if…
+
+- you need leave balances and approvals as much as hours
+- you want both on one price that is free for up to 10 employees
+- your team works across countries and needs public holidays applied automatically
+- you need the app in English and Arabic
+
+#### Consider Clockify only if…
+
+- you bill clients by the hour and need invoicing
+- you need project budgets, expenses, GPS tracking or activity monitoring
+- you only need time tracking for a very small team, which its free plan covers
+
+Try FlexDays free
+
+- flexdays.app pricing
+- clockify.me pricing
+
+FAQ
+
+### Questions, answered.
+
+**Is FlexDays cheaper than Clockify?**
+
+If you need time off as well as time tracking, yes. Clockify adds time off on its Standard plan at $5.49 per seat per month billed yearly, so 25 people cost $137.25 a month. FlexDays includes both and costs $30 a month for 25 employees, and nothing for 10.
+
+**Does Clockify's free plan include time off?**
+
+No. Clockify's free plan covers time tracking. Time-off policies, requests, approvals and balances start on the Standard plan.
+
+**Can FlexDays replace Clockify for time tracking?**
+
+For tracking hours, yes: FlexDays has a one-tap timer, clock in and out, projects and timesheets with Excel or CSV export. If you invoice clients or need billable rates and project budgets, Clockify does more there.
+
+**Does FlexDays have an iPhone app like Clockify?**
+
+Not yet. FlexDays has an Android app and a full web portal that works in any phone browser, and its iPhone app is coming soon. Clockify has mobile and desktop apps.
+
+**Can I switch from Clockify to FlexDays?**
+
+Yes. Import your employees into FlexDays from Excel, then upload each person's remaining balance per leave type with the balance template. FlexDays previews every change before applying it.
+
+Free PTO tracker FlexDays vs Timetastic FlexDays vs Vacation Tracker FlexDays vs BambooHR Best free leave management apps FlexDays vs Connecteam FlexDays vs Zoho People
 
 Live now
 
@@ -4515,7 +5009,7 @@ Yes. Import your employees from Excel, then upload each person's remaining balan
 
 Not under federal law. The US Department of Labor says the Fair Labor Standards Act doesn't require pay for time not worked, such as vacations, sick leave or holidays, and that these benefits are a matter of agreement between employer and employee. State laws can add rules, so check your state before writing your policy.
 
-Free PTO tracker spreadsheet Best free leave management apps Leave management software US federal holidays 2027 Time tracking software FlexDays vs Connecteam FlexDays vs Zoho People
+FlexDays vs Timetastic FlexDays vs Vacation Tracker FlexDays vs BambooHR FlexDays vs Clockify Free PTO tracker spreadsheet Best free leave management apps Leave management software US federal holidays 2027 Time tracking software FlexDays vs Connecteam FlexDays vs Zoho People
 
 Live now
 
