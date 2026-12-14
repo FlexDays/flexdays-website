@@ -33,7 +33,7 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 
 ## Features
 
-- Leave management: employees request leave in seconds; balances for annual, sick, WFH and custom leave types update automatically; carry-over rules; part-time schedules
+- Leave management (also called PTO or time-off tracking): employees request leave in seconds; balances for annual, sick, WFH and custom leave types update automatically; carry-over rules; part-time schedules
 - Timesheets: connected directly to leave and working schedules, so there is no double entry
 - Time tracker: a one-tap timer on projects and tasks, or clock in and out with breaks; every minute flows straight into the timesheet
 - Projects and time reports: log time against projects and tasks, mark billable time, and see dashboard, summary, detailed, weekly and attendance reports with Excel or CSV export
@@ -86,7 +86,8 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 - [HR software for Southeast Asia](https://www.flexdays.app/hr-software-southeast-asia): FlexDays for teams in the Philippines, Indonesia, Vietnam, Malaysia, Singapore and Thailand
 - [HR software for the Middle East & North Africa](https://www.flexdays.app/hr-software-mena): FlexDays for MENA teams, with local work weeks and holidays
 - [Leave management software for Saudi Arabia](https://www.flexdays.app/leave-management-software-saudi-arabia): every leave type in the Saudi Labor Law (annual 21/30 days, sick, 12-week maternity, paternity, Hajj, Ramadan hours) and how to run them in FlexDays; Arabic version: [برنامج إدارة الإجازات في السعودية](https://www.flexdays.app/ar/leave-management-software-saudi-arabia)
-- [Free employee leave tracker](https://www.flexdays.app/free-leave-tracker): a free Excel and Google Sheets leave tracker template
+- [Free PTO tracker for small teams](https://www.flexdays.app/pto-tracker): FlexDays as a free PTO tracker app for US teams (free for 10 employees, then $2 per employee per month), a PTO spreadsheet vs app comparison, and US PTO basics from the US Department of Labor
+- [Free employee leave and PTO tracker spreadsheet](https://www.flexdays.app/free-leave-tracker): a free Excel and Google Sheets leave tracker template
 - [Refund policy](https://www.flexdays.app/refund-policy): 14-day refunds, cancel anytime
 - [Privacy policy](https://www.flexdays.app/privacy-policy): what FlexDays collects across the website, web portal and apps, who processes it, and your rights
 - [Delete your account](https://www.flexdays.app/delete-account): how to delete a FlexDays account or company, what is deleted and what the employer keeps

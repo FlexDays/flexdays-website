@@ -13,7 +13,7 @@ const pages = [
   'free-hr-software-for-small-teams', 'hr-software-growing-companies', 'hr-software-mena', 'hr-software-southeast-asia', 'leave-management-software-saudi-arabia',
   'best-free-leave-management-apps', 'flexdays-vs-connecteam', 'flexdays-vs-zoho-people',
   'flexdays-vs-jisr', 'flexdays-vs-zenhr', 'flexdays-vs-bayzat', 'flexdays-vs-daftra',
-  'free-leave-tracker', 'security', 'refund-policy',
+  'free-leave-tracker', 'pto-tracker', 'security', 'refund-policy',
   'blog/us-federal-holidays-2027', 'blog/uae-public-holidays-2027', 'blog/saudi-arabia-public-holidays-2027',
   'blog/egypt-public-holidays-2027', 'blog/qatar-public-holidays-2027', 'blog/kuwait-public-holidays-2027',
   'blog/malaysia-public-holidays-2027', 'blog/singapore-public-holidays-2027', 'blog/philippines-holidays-2027',

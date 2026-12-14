@@ -32,7 +32,7 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 
 ## Features
 
-- Leave management: employees request leave in seconds; balances for annual, sick, WFH and custom leave types update automatically; carry-over rules; part-time schedules
+- Leave management (also called PTO or time-off tracking): employees request leave in seconds; balances for annual, sick, WFH and custom leave types update automatically; carry-over rules; part-time schedules
 - Timesheets: connected directly to leave and working schedules, so there is no double entry
 - Time tracker: a one-tap timer on projects and tasks, or clock in and out with breaks; every minute flows straight into the timesheet
 - Projects and time reports: log time against projects and tasks, mark billable time, and see dashboard, summary, detailed, weekly and attendance reports with Excel or CSV export
@@ -75,7 +75,7 @@ This file holds the full text of the main FlexDays pages (English). The short in
 
 ---
 
-# FlexDays (Flex Days) | HR Super App for Leave & Timesheets
+# FlexDays (Flex Days) | HR App for Leave, PTO & Timesheets
 
 Source: https://www.flexdays.app/
 Last updated: 2026-12-09
@@ -84,7 +84,7 @@ New FlexDays is now on Google Play
 
 ## Leave, timesheets and time tracking. Finally in one HR app.
 
-Requests, approvals, balances and hours that always agree with each other, because they run on one schedule. Set up in five minutes, free for your first 10 employees.
+Time-off requests, approvals, leave and PTO balances, and hours that always agree with each other, because they run on one schedule. Set up in five minutes, free for your first 10 employees.
 
 Get started free
 Watch the 1-min tour
@@ -485,6 +485,10 @@ Most companies are ready in under 5 minutes. A guided checklist walks you throug
 **Can we bring over our existing employees and leave balances?**
 
 Yes. Import all your employees at once from Excel, then upload each person's remaining leave balances with the balance template. FlexDays previews every change before applying it, and if any row has a mistake nothing is changed.
+
+**Can FlexDays track PTO and vacation time?**
+
+Yes. Leave, PTO and vacation all work the same way in FlexDays. Set up each time-off type, such as vacation, sick days or personal days, with its own balance, and balances update automatically after every approval. Employees request time off from the app or the web, and managers approve in one tap. See our free PTO tracker for small teams.
 
 **Does it handle public holidays in different countries?**
 
@@ -3630,7 +3634,7 @@ Yes. FlexDays works fully in English and Arabic, including a right-to-left layou
 
 You can, and we offer a free leave tracker spreadsheet. Spreadsheets work for a handful of people, but balances, approvals and public holidays all have to be updated by hand, which is why most teams move to an app as they grow.
 
-FlexDays vs Connecteam FlexDays vs Zoho People Free leave tracker spreadsheet Leave management software FlexDays vs Jisr FlexDays vs ZenHR FlexDays vs Bayzat FlexDays vs Daftra
+Free PTO tracker FlexDays vs Connecteam FlexDays vs Zoho People Free leave tracker spreadsheet Leave management software FlexDays vs Jisr FlexDays vs ZenHR FlexDays vs Bayzat FlexDays vs Daftra
 
 Live now
 
@@ -3736,7 +3740,7 @@ FlexDays is built for office, hybrid and remote teams that need leave, timesheet
 
 Yes. Import your employees from Excel, then upload each person's remaining leave balances with the balance template. FlexDays previews every change before applying it.
 
-Best free leave management apps FlexDays vs Zoho People Time tracking software FlexDays vs ZenHR FlexDays vs Bayzat
+Free PTO tracker Best free leave management apps FlexDays vs Zoho People Time tracking software FlexDays vs ZenHR FlexDays vs Bayzat
 
 Live now
 
@@ -3840,7 +3844,7 @@ FlexDays is designed to be live in under 5 minutes with a guided checklist and E
 
 Yes. Export your employees, import them into FlexDays from Excel, then upload remaining leave balances with the balance template. FlexDays previews every change before applying it.
 
-Best free leave management apps FlexDays vs Connecteam HR software for MENA FlexDays vs Daftra FlexDays vs Jisr
+Free PTO tracker Best free leave management apps FlexDays vs Connecteam HR software for MENA FlexDays vs Daftra FlexDays vs Jisr
 
 Live now
 
@@ -4302,17 +4306,17 @@ Built by two founders who were tired of overpriced, bloated HR tools. FlexDays i
 
 ---
 
-# Free Employee Leave Tracker (Excel Template) | FlexDays
+# Free Employee Leave & PTO Tracker (Excel Template) | FlexDays
 
 Source: https://www.flexdays.app/free-leave-tracker
-Last updated: 2026-12-03
+Last updated: 2026-12-14
 
 Free Excel / Google Sheets template
 
 ## Free employee
 leave tracker.
 
-A clean spreadsheet to track staff leave for small teams, with balances that calculate themselves, dropdowns to avoid typos, and a live team summary. Free to download, no strings.
+A clean spreadsheet to track staff leave, vacation and PTO for small teams, with balances that calculate themselves, dropdowns to avoid typos, and a live team summary. Free to download, no strings.
 
 #### Get your free copy
 
@@ -4372,6 +4376,7 @@ Yours to keep and share. No watermark, no locked cells, no catch.
 A tracker is a great start, but spreadsheets break as you grow. FlexDays does all of this automatically: leave requests, approvals, balances, timesheets, and onboarding in one simple app. Moving over is one upload: your team's current balances come with you. Your first 10 employees are free, and it scales with you.
 
 Try FlexDays free →
+Tracking PTO for a US team? See the free PTO tracker app for small teams.
 
 ### Questions
 
@@ -4390,6 +4395,138 @@ An Employees tab with automatic Days Taken and Remaining balances, a Leave Log w
 **What if I outgrow the spreadsheet?**
 
 That's exactly what FlexDays is for. It automates leave, timesheets, approvals, and onboarding in one app. Your first 10 employees are free, and it scales to any size. You can upload the balances from your spreadsheet straight into it, so nobody starts from zero.
+
+
+---
+
+# Free PTO Tracker for Small Teams | FlexDays
+
+Source: https://www.flexdays.app/pto-tracker
+Last updated: 2026-12-14
+
+PTO tracker
+
+## Free PTO tracker for small teams
+
+Track vacation, sick days and other paid time off without a spreadsheet. Employees request time off from their phone, managers approve in one tap, and every balance stays right.
+
+Updated 14 December 2026. US law notes are taken from the US Department of Labor. This page is a guide, not legal advice.
+
+### Short answer
+
+FlexDays is a **free PTO tracker for teams of up to 10 employees**, with no time limit and no credit card. Above 10, it costs **$2 per employee per month**, and only for employees beyond the first 10. Employees request time off from the Android app or the web, managers approve in one tap, and PTO balances update automatically after every approval.
+
+Side by side
+
+### PTO spreadsheet vs. a PTO tracker app
+
+| What you need | In a spreadsheet | In FlexDays |
+| --- | --- | --- |
+| Requesting time off | An email, a chat message or a word in the hallway | A request from the Android app or the web in a few taps |
+| Approvals | Chasing managers for a reply | One or more approvers, one-tap approval and push notifications |
+| PTO balances | Formulas that drift and break | Update automatically after every approval |
+| Vacation, sick and personal days | A tab or column per type | Custom time-off types, each with its own balance |
+| Rollover | Recalculated by hand every January | Carry-over rules move unused days into the next year |
+| Holidays | Typed in by hand every year | Public holidays applied automatically by country and location |
+| Who's out this week | Hidden across tabs and files | A shared team calendar |
+| Part-time staff | Pro-rated by hand | Part-time working schedules |
+| Timesheets | A separate file to reconcile | Hours and time off in one timesheet |
+| Cost | Free, but it costs hours every month | Free for up to 10 employees, then $2 per extra employee a month |
+
+Not ready for an app? Start with our free leave and PTO tracker spreadsheet, then move your balances into FlexDays with one upload when you outgrow it.
+
+PTO basics
+
+### PTO rules to settle before you track anything
+
+- **US federal law doesn't require paid vacation.** The Fair Labor Standards Act doesn't require pay for time not worked, such as vacations, sick leave or holidays. These benefits are a matter of agreement between employer and employee, according to the US Department of Labor.
+- **State rules can still apply.** States can add their own employment rules on top of federal law. Check your state's labor laws before you write your policy.
+- **Decide how PTO is granted.** A yearly allowance given up front is the simplest to track. If you grant it each pay period instead, write down the rate and when new hires start earning.
+- **Set a rollover rule.** Decide whether unused days carry over to next year, and whether there's a cap, so balances don't grow forever.
+- **Separate the types you report on.** If you need to see vacation and sick days apart, track them as separate types with their own balances, not one shared PTO bucket.
+- **Write down who approves.** Name the approver for each team and a backup, so requests never sit waiting when a manager is out.
+
+In FlexDays
+
+### How PTO tracking works in FlexDays
+
+#### What you get
+
+- **Any time-off type you need.** Create Vacation, Sick, Personal, Bereavement or Unpaid as custom types, each with its own yearly balance.
+- **Balances that stay right.** Balances update the moment a request is approved, cancelled or changed, and carry-over rules move unused days into the next year.
+- **Approvals without chasing.** Approval chains with one or more levels, set up by HR without IT. Managers approve from a push notification or the web.
+- **See who's out.** A shared team calendar shows time off, public holidays and company events in one place.
+- **Time tracking included.** A one-tap timer or clock in and out, with hours and time off together in the same timesheet.
+- **Set up in about 5 minutes.** A guided checklist sets up your company, and you can import employees and their current PTO balances from Excel.
+
+#### What FlexDays doesn't do
+
+- It doesn't run payroll or connect to US payroll providers. Export time off and timesheets to Excel or CSV for whoever runs payroll.
+- There's no iPhone app yet; it's coming soon. Until then, iPhone users can use the full web portal in their phone's browser.
+- It doesn't check your policy against state law. Set your allowances, types and rollover rules to match the policy you've written.
+
+Pricing
+
+### What a PTO tracker costs with FlexDays
+
+| Team size | FlexDays per month |
+| --- | --- |
+| Up to 10 employees | Free, no time limit |
+| 25 employees | $30 |
+| 50 employees | $80 |
+| 100 employees | $180 |
+
+Only employees beyond 10 are charged, at $2 each per month in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract, cancel anytime, 14-day refunds.
+
+Start tracking PTO free
+
+- US Department of Labor: Vacation leave
+- US Department of Labor: State labor laws
+
+FAQ
+
+### Questions, answered.
+
+**What is a PTO tracker?**
+
+A PTO tracker records each employee's paid time off: how many days they're given, how many they've taken and how many are left. A PTO tracker app also handles time-off requests and manager approvals, so balances update without anyone editing a spreadsheet.
+
+**Is FlexDays really a free PTO tracker?**
+
+Yes. Your first 10 employees are free forever, with no time limit and no credit card. Above 10, you pay $2 per employee per month, only for employees beyond the first 10, and every company gets its first 30 days free at any size.
+
+**Can I track vacation, sick days and personal days separately?**
+
+Yes. Each time-off type is its own leave type with its own balance, so you can report on vacation and sick days separately, or use a single PTO type if that's your policy.
+
+**Does FlexDays handle PTO rollover?**
+
+Yes. Carry-over rules move unused days into the next year, so balances are right at the start of the new year without manual work.
+
+**Can employees request time off from their phone?**
+
+Yes, from the FlexDays Android app on Google Play or from the web portal in any browser, including on an iPhone. The iOS app is coming soon to the App Store.
+
+**Can we import our current PTO balances?**
+
+Yes. Import your employees from Excel, then upload each person's remaining balance per time-off type with the balance template. FlexDays previews every change before applying it.
+
+**Do US employers have to offer paid time off?**
+
+Not under federal law. The US Department of Labor says the Fair Labor Standards Act doesn't require pay for time not worked, such as vacations, sick leave or holidays, and that these benefits are a matter of agreement between employer and employee. State laws can add rules, so check your state before writing your policy.
+
+Free PTO tracker spreadsheet Best free leave management apps Leave management software US federal holidays 2027 Time tracking software FlexDays vs Connecteam FlexDays vs Zoho People
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+Built by two founders who were tired of overpriced, bloated HR tools. FlexDays is our answer: simple, affordable HR that just works.
 
 
 ---
@@ -4567,7 +4704,7 @@ Every US federal holiday in 2027 with the exact day off, including the four holi
 
 By the FlexDays team · Last updated 9 October 2026
 
-Planning leave around these dates? FlexDays applies US public holidays to your team's leave balances and timesheets automatically. See how it works or start free.
+Planning PTO around these dates? FlexDays applies US public holidays to your team's PTO balances and timesheets automatically. See the free PTO tracker or start free.
 
 **12**public holiday days off in 2027
 
@@ -4596,7 +4733,7 @@ Here's every public holiday day off in United States in 2027, with the day of th
 
 These are the federal holidays set by US law (5 U.S.C. 6103) and published by the Office of Personnel Management.
 
-🗓️ **Let FlexDays apply these US holidays for your team.** Leave balances and timesheets skip public holidays automatically. Free for your first 10 employees.
+🗓️ **Let FlexDays apply these US holidays for your team.** PTO balances and timesheets skip public holidays automatically. Free for your first 10 employees.
 
 Start free
 
