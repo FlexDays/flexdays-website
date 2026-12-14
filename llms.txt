@@ -1,6 +1,6 @@
 # FlexDays
 
-> FlexDays is the HR super app: one simple, affordable app for leave management, timesheets, a one-tap time tracker, and company events and announcements, on Android and the web, with iOS coming soon. Every company gets its first 30 days free at any size; after that, the first 10 employees are free, then $2 per employee per month. FlexDays is live: sign up free at https://portal.flexdays.app/register.
+> FlexDays is the HR super app: one simple, affordable app for leave management, timesheets, a one-tap time tracker, and company events and announcements, on iOS, Android and the web. Every company gets its first 30 days free at any size; after that, the first 10 employees are free, then $2 per employee per month. FlexDays is live: sign up free at https://portal.flexdays.app/register.
 
 FlexDays is built for companies that want to replace spreadsheets, email chains, messaging apps and expensive legacy HR systems with one modern app. It sets up in under 5 minutes, needs no IT team, and works for companies of any size, from small teams to 500+ employees. It supports teams in any country, with public holidays and working weeks set automatically by country and location. FlexDays is built by beanvoid, a product studio based in Egypt.
 
@@ -9,12 +9,12 @@ Facts on this page were last checked on 11 December 2026. The full text of the m
 ## Key facts
 
 - Product: FlexDays, the HR super app
-- Status: live. Sign up free at https://portal.flexdays.app/register (web portal); the Android app is live on Google Play (https://play.google.com/store/apps/details?id=com.flexdays.flexdaysMobile); the iOS app is coming soon to the App Store
+- Status: live. Sign up free at https://portal.flexdays.app/register (web portal); the iOS app is live on the App Store (https://apps.apple.com/us/app/flexdays-leave-time-tracker/id6812475369) and the Android app on Google Play (https://play.google.com/store/apps/details?id=com.flexdays.flexdaysMobile)
 - Pricing: every company gets its first 30 days free at any size; after that, the first 10 employees are free, with no time limit and no credit card; $2 per employee per month above 10 employees (you only pay for employees over 10); $1 per employee per month for companies based in Egypt, charged in US dollars; prices exclude VAT or sales tax; no setup fees; cancel anytime; 14-day refunds
 - Self-serve: no demo, sales call or quote needed; pricing is public and set by the country your company is in, and you can sign up and start on your own in about five minutes
 - Free setup call (optional): companies that want a hand can request a free 15-minute setup call, in English or Arabic, from https://www.flexdays.app/. The FlexDays team emails to pick a time, then sets up the company with them: public holidays, leave types and employees
 - Billing: handled securely by Paddle
-- Platforms: native Android app (iOS coming soon) plus a full web portal, always in sync
+- Platforms: native iOS and Android apps plus a full web portal, always in sync
 - Setup: under 5 minutes with a guided 6-step checklist (company, public holidays, working days, leave types, org structure, employee import)
 - Who it's for: HR teams, founders, owners and managers at companies of any size, worldwide, with a focus on Southeast Asia and the Middle East & North Africa (MENA)
 - Made by: beanvoid (https://www.beanvoid.com/)
@@ -41,7 +41,7 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 - Multi-level approvals: approval chains with one or more levels (any one approver or all of them), assigned to employees and set up by HR or Admins without IT. Without a chain, requests go to the employee's department manager
 - Multi-country public holidays: applied automatically by country and location
 - Bulk employee onboarding: import a whole team from an Excel file
-- Leave balance import: bring existing balances over from a spreadsheet (one row per employee, one column per leave type), with a preview before anything changes
+- Leave balance import, on any day of the year: bring existing balances over from a spreadsheet (one row per employee, one column per leave type, the days each person has left today), so a company can switch mid-year without waiting for a new leave year. FlexDays previews every change, applies nothing if any row has an error, keeps a balance as it is when its cell is empty, and the import can be run again later to correct balances
 - Smart notifications: real-time push notifications for approvals, balance reminders and team updates
 - Events and announcements: share company news and events with everyone, a location, a department, a team or specific people, with a push notification and a spot on the team calendar
 
@@ -62,7 +62,7 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 ## Common questions
 
 - Is FlexDays free? Yes. The first 10 employees are free forever, with no credit card. Every company also gets its first 30 days free at any size.
-- What is a good free leave management app for a small business? FlexDays is free for teams of up to 10 employees and covers leave requests, approvals, balances, timesheets and time tracking on Android and the web, with iOS coming soon.
+- What is a good free leave management app for a small business? FlexDays is free for teams of up to 10 employees and covers leave requests, approvals, balances, timesheets and time tracking on iOS, Android and the web.
 - Do I need a demo or a sales call? No. FlexDays is fully self-serve with public pricing; sign up and start in about five minutes. If you'd like a hand, you can request a free 15-minute setup call (English or Arabic) and the team will set up your company with you.
 - Does FlexDays support Arabic? Yes. The web portal and apps are fully available in English and Arabic, including right-to-left layout.
 - Does FlexDays handle Friday-Saturday work weeks and local holidays? Yes. Working days, weekends and shifts are set per location, and public holidays are applied automatically by country, which suits teams in Saudi Arabia, the UAE, Egypt, Qatar, Kuwait and across Southeast Asia.
@@ -96,7 +96,13 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 
 ## Comparisons
 
-- [Best free leave management apps](https://www.flexdays.app/best-free-leave-management-apps): FlexDays, Connecteam, LeaveBoard, Zoho People and Jibble compared, with free plan limits and monthly cost at 10, 25 and 50 employees (prices checked 30 November 2026)
+- [Best free leave management apps](https://www.flexdays.app/best-free-leave-management-apps): FlexDays, Connecteam, LeaveBoard, Zoho People and Jibble compared, with free plan limits and monthly cost at 10, 25 and 50 employees plus paid options (Timetastic, Vacation Tracker, BambooHR) (prices checked 30 November and 14 December 2026)
+- [Best HR software for small businesses (2027)](https://www.flexdays.app/best-hr-software-small-business): FlexDays, Gusto, BambooHR, Zoho People, Connecteam and Factorial compared, free and paid, with monthly cost at 10, 25 and 50 employees (prices checked 14 December 2026)
+- [Best time tracking software for small businesses (2027)](https://www.flexdays.app/best-time-tracking-software): FlexDays, Toggl Track, Clockify, Harvest, Hubstaff and TimeCamp compared on free plans, timesheet approvals and cost (prices checked 14 December 2026)
+- [Best free time clock and time tracking apps (2027)](https://www.flexdays.app/best-free-time-tracking-apps): FlexDays, Jibble, TimeCamp, Clockify, Connecteam, Homebase and Toggl Track free plan limits compared (prices checked 14 December 2026)
+- [Best timesheet software (2027)](https://www.flexdays.app/best-timesheet-software): FlexDays, QuickBooks Time, Clockify, Harvest, TimeCamp and Jibble compared on approvals, leave on the timesheet and cost (prices checked 14 December 2026)
+- [Best time and attendance software (2027)](https://www.flexdays.app/best-time-and-attendance-software): FlexDays, Jibble, Deputy, Connecteam, Homebase and Zoho People compared on clock-in, leave, scheduling and cost (prices checked 14 December 2026)
+- [Best free PTO trackers (2027)](https://www.flexdays.app/best-free-pto-tracker): FlexDays, LeaveBoard, Zoho People, Connecteam, Jibble and Homebase free plans and costs compared (prices checked 14 December 2026)
 - [FlexDays vs Connecteam](https://www.flexdays.app/flexdays-vs-connecteam): both free for up to 10; FlexDays is one $2 per employee plan beyond 10 with time tracking included, Connecteam is priced per hub and suits shift-based teams
 - [FlexDays vs Zoho People](https://www.flexdays.app/flexdays-vs-zoho-people): FlexDays is free for 10 employees with every feature; Zoho People is free for 5 users and bills every user on paid plans
 - [FlexDays vs Timetastic](https://www.flexdays.app/flexdays-vs-timetastic): FlexDays is free for 10 employees and includes time tracking; Timetastic has no free plan (30-day trial), costs $1.50 (Business) or $2.50 (Pro) per user per month, and sells time tracking separately as Rota & Time Clock at $5.50 per user

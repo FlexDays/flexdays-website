@@ -1,6 +1,6 @@
 # FlexDays
 
-> FlexDays is the HR super app: one simple, affordable app for leave management, timesheets, a one-tap time tracker, and company events and announcements, on Android and the web, with iOS coming soon. Every company gets its first 30 days free at any size; after that, the first 10 employees are free, then $2 per employee per month. FlexDays is live: sign up free at https://portal.flexdays.app/register.
+> FlexDays is the HR super app: one simple, affordable app for leave management, timesheets, a one-tap time tracker, and company events and announcements, on iOS, Android and the web. Every company gets its first 30 days free at any size; after that, the first 10 employees are free, then $2 per employee per month. FlexDays is live: sign up free at https://portal.flexdays.app/register.
 
 FlexDays is built for companies that want to replace spreadsheets, email chains, messaging apps and expensive legacy HR systems with one modern app. It sets up in under 5 minutes, needs no IT team, and works for companies of any size, from small teams to 500+ employees. It supports teams in any country, with public holidays and working weeks set automatically by country and location. FlexDays is built by beanvoid, a product studio based in Egypt.
 
@@ -8,12 +8,12 @@ FlexDays is built for companies that want to replace spreadsheets, email chains,
 ## Key facts
 
 - Product: FlexDays, the HR super app
-- Status: live. Sign up free at https://portal.flexdays.app/register (web portal); the Android app is live on Google Play (https://play.google.com/store/apps/details?id=com.flexdays.flexdaysMobile); the iOS app is coming soon to the App Store
+- Status: live. Sign up free at https://portal.flexdays.app/register (web portal); the iOS app is live on the App Store (https://apps.apple.com/us/app/flexdays-leave-time-tracker/id6812475369) and the Android app on Google Play (https://play.google.com/store/apps/details?id=com.flexdays.flexdaysMobile)
 - Pricing: every company gets its first 30 days free at any size; after that, the first 10 employees are free, with no time limit and no credit card; $2 per employee per month above 10 employees (you only pay for employees over 10); $1 per employee per month for companies based in Egypt, charged in US dollars; prices exclude VAT or sales tax; no setup fees; cancel anytime; 14-day refunds
 - Self-serve: no demo, sales call or quote needed; pricing is public and set by the country your company is in, and you can sign up and start on your own in about five minutes
 - Free setup call (optional): companies that want a hand can request a free 15-minute setup call, in English or Arabic, from https://www.flexdays.app/. The FlexDays team emails to pick a time, then sets up the company with them: public holidays, leave types and employees
 - Billing: handled securely by Paddle
-- Platforms: native Android app (iOS coming soon) plus a full web portal, always in sync
+- Platforms: native iOS and Android apps plus a full web portal, always in sync
 - Setup: under 5 minutes with a guided 6-step checklist (company, public holidays, working days, leave types, org structure, employee import)
 - Who it's for: HR teams, founders, owners and managers at companies of any size, worldwide, with a focus on Southeast Asia and the Middle East & North Africa (MENA)
 - Made by: beanvoid (https://www.beanvoid.com/)
@@ -40,7 +40,7 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 - Multi-level approvals: approval chains with one or more levels (any one approver or all of them), assigned to employees and set up by HR or Admins without IT. Without a chain, requests go to the employee's department manager
 - Multi-country public holidays: applied automatically by country and location
 - Bulk employee onboarding: import a whole team from an Excel file
-- Leave balance import: bring existing balances over from a spreadsheet (one row per employee, one column per leave type), with a preview before anything changes
+- Leave balance import, on any day of the year: bring existing balances over from a spreadsheet (one row per employee, one column per leave type, the days each person has left today), so a company can switch mid-year without waiting for a new leave year. FlexDays previews every change, applies nothing if any row has an error, keeps a balance as it is when its cell is empty, and the import can be run again later to correct balances
 - Smart notifications: real-time push notifications for approvals, balance reminders and team updates
 - Events and announcements: share company news and events with everyone, a location, a department, a team or specific people, with a push notification and a spot on the team calendar
 
@@ -61,7 +61,7 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 ## Common questions
 
 - Is FlexDays free? Yes. The first 10 employees are free forever, with no credit card. Every company also gets its first 30 days free at any size.
-- What is a good free leave management app for a small business? FlexDays is free for teams of up to 10 employees and covers leave requests, approvals, balances, timesheets and time tracking on Android and the web, with iOS coming soon.
+- What is a good free leave management app for a small business? FlexDays is free for teams of up to 10 employees and covers leave requests, approvals, balances, timesheets and time tracking on iOS, Android and the web.
 - Do I need a demo or a sales call? No. FlexDays is fully self-serve with public pricing; sign up and start in about five minutes. If you'd like a hand, you can request a free 15-minute setup call (English or Arabic) and the team will set up your company with you.
 - Does FlexDays support Arabic? Yes. The web portal and apps are fully available in English and Arabic, including right-to-left layout.
 - Does FlexDays handle Friday-Saturday work weeks and local holidays? Yes. Working days, weekends and shifts are set per location, and public holidays are applied automatically by country, which suits teams in Saudi Arabia, the UAE, Egypt, Qatar, Kuwait and across Southeast Asia.
@@ -80,7 +80,7 @@ This file holds the full text of the main FlexDays pages (English). The short in
 Source: https://www.flexdays.app/
 Last updated: 2026-12-09
 
-New FlexDays is now on Google Play
+New FlexDays is now on the App Store
 
 ## Leave, timesheets and time tracking. Finally in one HR app.
 
@@ -91,7 +91,7 @@ Watch the 1-min tour
 
 Trusted by **10+ companies**
 
-Get the app NEW GET IT ON Google Play Coming soon to the App Store
+Get the app GET IT ON Google Play NEW Download on the App Store
 
 No credit card
 
@@ -231,7 +231,7 @@ Public holidays applied automatically by country and location.
 
 ##### Bulk onboarding
 
-Import your workforce and current balances from one Excel sheet.
+Import your workforce and current balances from one Excel sheet, on any day of the year.
 
 ##### Projects & time reports
 
@@ -369,7 +369,7 @@ Add your departments and teams so approvals route correctly and everyone lands i
 
 ##### 👥 Import employees
 
-Add your team members via Excel bulk import or invite them individually. Leave balances are set instantly.
+Add your team members via Excel bulk import or invite them individually. Starting mid-year? Import each person's remaining leave balances and carry on from today.
 
 ✓ That's it, onboarding complete. Employees submit requests, managers approve, and HR has full visibility.
 
@@ -399,10 +399,10 @@ Core features
 - Multi-level approval chains
 - Multi-country holiday support
 - Bulk Excel employee import
-- Excel leave balance import
+- Excel leave balance import, any day of the year
 - Smart push notifications
 - Events & announcements
-- Mobile app (Android now, iOS coming soon)
+- Mobile apps for iOS and Android
 
 For larger teams
 
@@ -486,6 +486,10 @@ Most companies are ready in under 5 minutes. A guided checklist walks you throug
 
 Yes. Import all your employees at once from Excel, then upload each person's remaining leave balances with the balance template. FlexDays previews every change before applying it, and if any row has a mistake nothing is changed.
 
+**Can we switch to FlexDays in the middle of the year?**
+
+Yes, on any day of the year. You don't need to wait for a new leave year: download the balance template, enter the days each person has left today for each leave type, and upload it. FlexDays previews every change before applying it, nothing changes if any row has a mistake, and an empty cell keeps that balance as it is. From then on, balances update with every approval, and you can run the import again later to correct any balance.
+
 **Can FlexDays track PTO and vacation time?**
 
 Yes. Leave, PTO and vacation all work the same way in FlexDays. Set up each time-off type, such as vacation, sick days or personal days, with its own balance, and balances update automatically after every approval. Employees request time off from the app or the web, and managers approve in one tap. See our free PTO tracker for small teams.
@@ -496,7 +500,7 @@ Yes. Public holidays are applied automatically by country and location, so teams
 
 **Does it work on mobile and in Arabic?**
 
-Managers and HR use the web portal in any browser, with nothing to install. Employees get the Android app on Google Play now, and the iOS app is coming soon to the App Store. FlexDays is fully available in English and Arabic, including right-to-left layout.
+Managers and HR use the web portal in any browser, with nothing to install. Employees get the app on the App Store or Google Play. FlexDays is fully available in English and Arabic, including right-to-left layout.
 
 **Is our company data secure?**
 
@@ -533,7 +537,7 @@ Balances always accurate, no spreadsheets.
 Get started free
 Watch the 1-min tour
 
-Get the app NEW GET IT ON Google Play Coming soon to the App Store
+Get the app GET IT ON Google Play NEW Download on the App Store
 
 Set up in under 5 minutes
 
@@ -731,7 +735,7 @@ Add your departments and teams so approvals route correctly and everyone lands i
 
 ##### 👥 Import employees
 
-Add your team members via Excel bulk import or invite them individually. Leave balances are set instantly.
+Add your team members via Excel bulk import or invite them individually. Starting mid-year? Import each person's remaining leave balances and carry on from today.
 
 ✓ That's it, onboarding complete. Employees submit requests, managers approve, and HR has full visibility.
 
@@ -757,8 +761,8 @@ For small teams. Always free, no time limit.
 - Multi-country holiday support
 - Multi-level approval chains
 - Bulk Excel employee import
-- Excel leave balance import
-- Mobile app (Android now, iOS coming soon)
+- Excel leave balance import, any day of the year
+- Mobile apps for iOS and Android
 
 For larger teams
 
@@ -825,7 +829,7 @@ Most teams start tracking employee leave in a spreadsheet. It works for a while,
 | Public holidays | Typed in by hand every year | Applied automatically by country and location |
 | Who's off this week | Hidden across tabs and files | Shared team calendar |
 | Timesheets | A separate file to reconcile | Synced with leave and working schedules |
-| On mobile | Hard to read or edit on a phone | Native Android app now, iOS coming soon |
+| On mobile | Hard to read or edit on a phone | Native iOS and Android apps |
 | Cost | Free, but costs hours every month | Free for up to 10 employees, then $2 per extra employee a month |
 
 Not ready to switch? Start with our free leave tracker spreadsheet, then move to FlexDays when you outgrow it.
@@ -858,13 +862,17 @@ Yes. FlexDays scales to hundreds of employees with multi-level approvals, time r
 
 Yes. Download the balance template, add each employee's email and the days they have left for each leave type, and upload it. FlexDays previews every change before applying it, and if any row has a mistake nothing is changed.
 
+**Can we switch to FlexDays in the middle of the year?**
+
+Yes, on any day of the year. You don't need to wait for a new leave year: download the balance template, enter the days each person has left today for each leave type, and upload it. FlexDays previews every change before applying it, nothing changes if any row has a mistake, and an empty cell keeps that balance as it is. From then on, balances update with every approval, and you can run the import again later to correct any balance.
+
 **What is the best leave tracker app for employees?**
 
-A good leave tracker app lets employees request time off from their phone in seconds, see their own balance, and get an answer quickly. FlexDays has a native Android app (iOS coming soon) plus a web portal, with automatic balances, team approvals and public holidays built in.
+A good leave tracker app lets employees request time off from their phone in seconds, see their own balance, and get an answer quickly. FlexDays has native iOS and Android apps plus a web portal, with automatic balances, team approvals and public holidays built in.
 
 **Is FlexDays web-based, or do I need to download it?**
 
-Both work. Managers and HR can use the web-based portal in any browser with nothing to install, and employees can download the free FlexDays mobile app for Android from Google Play now, with iOS coming soon. Everything stays in sync.
+Both work. Managers and HR can use the web-based portal in any browser with nothing to install, and employees can download the free FlexDays mobile app from the App Store or Google Play. Everything stays in sync.
 
 **How do I track employee leave?**
 
@@ -934,7 +942,7 @@ Submitted in a tap, approved in another.
 Get started free
 See how it works
 
-Get the app NEW GET IT ON Google Play Coming soon to the App Store
+Get the app GET IT ON Google Play NEW Download on the App Store
 
 Pre-filled from work schedules
 
@@ -1120,7 +1128,7 @@ A shared timesheet template is where most teams start. Here's what changes when 
 | Approvals | Email threads and reminders | Multi-level approvals with notifications |
 | Late changes | Anyone can edit last month | Locked once submitted or approved |
 | Payroll hand-off | Merge files and fix formulas | One export to Excel or CSV |
-| On mobile | Hard to read or edit on a phone | Native Android app now, iOS coming soon |
+| On mobile | Hard to read or edit on a phone | Native iOS and Android apps |
 
 FAQ
 
@@ -1180,8 +1188,8 @@ For small teams. Always free, no time limit.
 - Multi-country holiday support
 - Multi-level approval chains
 - Bulk Excel employee import
-- Excel leave balance import
-- Mobile app (Android now, iOS coming soon)
+- Excel leave balance import, any day of the year
+- Mobile apps for iOS and Android
 
 For larger teams
 
@@ -1294,7 +1302,7 @@ Every minute lands in the timesheet.
 Get started free
 See both modes
 
-Get the app NEW GET IT ON Google Play Coming soon to the App Store
+Get the app GET IT ON Google Play NEW Download on the App Store
 
 One-tap timer
 
@@ -1317,7 +1325,7 @@ Most teams find out how time was spent at the end of the week, when people try t
 
 The FlexDays time tracker records time as it happens. Office and project teams start a timer on a project and task. Shift and site teams clock in, take breaks and clock out. Every minute goes straight into the person's timesheet and into reports, already checked against their work schedule and leave.
 
-It works for a team of 5 or 500, in any country, on the web and on Android, with iOS coming soon. Your first 10 employees are free, then a flat **$2 per employee / month** for each one after.
+It works for a team of 5 or 500, in any country, on the web, iOS and Android. Your first 10 employees are free, then a flat **$2 per employee / month** for each one after.
 
 Two ways to track
 
@@ -1515,8 +1523,8 @@ For small teams. Always free, no time limit.
 - Multi-country holiday support
 - Multi-level approval chains
 - Bulk Excel employee import
-- Excel leave balance import
-- Mobile app (Android now, iOS coming soon)
+- Excel leave balance import, any day of the year
+- Mobile apps for iOS and Android
 
 For larger teams
 
@@ -1629,7 +1637,7 @@ They get a push notification, right away.
 Get started free
 See features
 
-Get the app NEW GET IT ON Google Play Coming soon to the App Store
+Get the app GET IT ON Google Play NEW Download on the App Store
 
 Push notification on publish
 
@@ -1734,7 +1742,7 @@ Everything you need to keep people informed, without adding another tool for eve
 
 #### Push notifications on publish
 
-Every announcement and event reaches its audience as a push notification the moment it goes live, on Android now and iOS soon.
+Every announcement and event reaches its audience as a push notification the moment it goes live, on iOS and Android.
 
 #### Any audience
 
@@ -1762,7 +1770,7 @@ Fix a typo or move an event. Deleting removes it for everyone.
 
 #### Web and mobile
 
-Post and read from the web portal or the Android app, with iOS coming soon.
+Post and read from the web portal or the iOS and Android apps.
 
 #### English and Arabic
 
@@ -1868,8 +1876,8 @@ For small teams. Always free, no time limit.
 - Multi-country holiday support
 - Multi-level approval chains
 - Bulk Excel employee import
-- Excel leave balance import
-- Mobile app (Android now, iOS coming soon)
+- Excel leave balance import, any day of the year
+- Mobile apps for iOS and Android
 
 For larger teams
 
@@ -1981,7 +1989,7 @@ without the price tag of big HR suites.
 Get started free
 Watch the 1-min tour
 
-Get the app NEW GET IT ON Google Play Coming soon to the App Store
+Get the app GET IT ON Google Play NEW Download on the App Store
 
 Set up in under 5 minutes
 
@@ -2201,8 +2209,8 @@ For small teams. Always free, no time limit.
 - Multi-country holiday support
 - Multi-level approval chains
 - Bulk Excel employee import
-- Excel leave balance import
-- Mobile app (Android now, iOS coming soon)
+- Excel leave balance import, any day of the year
+- Mobile apps for iOS and Android
 
 For larger teams
 
@@ -2269,7 +2277,7 @@ Spreadsheets feel free, but small teams pay for them in hours: updating balances
 | Public holidays | Typed in by hand every year | Applied automatically by country and location |
 | Who's off this week | Hidden across tabs and files | Shared team calendar |
 | Timesheets | A separate file to reconcile | Synced with leave and working schedules |
-| On mobile | Hard to read or edit on a phone | Native Android app now, iOS coming soon |
+| On mobile | Hard to read or edit on a phone | Native iOS and Android apps |
 | Cost | Free, but costs hours every month | Free for up to 10 employees, then $2 per extra employee a month |
 
 Not ready to switch? Start with our free leave tracker spreadsheet, then move to FlexDays when you outgrow it.
@@ -2316,7 +2324,7 @@ Yes. You can add employees, organise them into departments, teams and locations,
 
 **Is FlexDays online HR software?**
 
-Yes. FlexDays is cloud-based: managers use the web portal in any browser and employees use the Android app, with iOS coming soon. There's nothing to install on your own servers.
+Yes. FlexDays is cloud-based: managers use the web portal in any browser and employees use the iOS or Android app. There's nothing to install on your own servers.
 
 Live now
 
@@ -2345,7 +2353,7 @@ No re-platforming, no surprise pricing.
 Get started free
 Watch the 1-min tour
 
-Get the app NEW GET IT ON Google Play Coming soon to the App Store
+Get the app GET IT ON Google Play NEW Download on the App Store
 
 Set up in under 5 minutes
 
@@ -2565,8 +2573,8 @@ For small teams. Always free, no time limit.
 - Multi-country holiday support
 - Multi-level approval chains
 - Bulk Excel employee import
-- Excel leave balance import
-- Mobile app (Android now, iOS coming soon)
+- Excel leave balance import, any day of the year
+- Mobile apps for iOS and Android
 
 For larger teams
 
@@ -2670,7 +2678,7 @@ with local work weeks & holidays built in.
 Get started free
 Watch the 1-min tour
 
-Get the app NEW GET IT ON Google Play Coming soon to the App Store
+Get the app GET IT ON Google Play NEW Download on the App Store
 
 Set up in under 5 minutes
 
@@ -2890,8 +2898,8 @@ For small teams. Always free, no time limit.
 - Multi-country holiday support
 - Multi-level approval chains
 - Bulk Excel employee import
-- Excel leave balance import
-- Mobile app (Android now, iOS coming soon)
+- Excel leave balance import, any day of the year
+- Mobile apps for iOS and Android
 
 For larger teams
 
@@ -3001,7 +3009,7 @@ with local public holidays built in.
 Get started free
 Watch the 1-min tour
 
-Get the app NEW GET IT ON Google Play Coming soon to the App Store
+Get the app GET IT ON Google Play NEW Download on the App Store
 
 Set up in under 5 minutes
 
@@ -3221,8 +3229,8 @@ For small teams. Always free, no time limit.
 - Multi-country holiday support
 - Multi-level approval chains
 - Bulk Excel employee import
-- Excel leave balance import
-- Mobile app (Android now, iOS coming soon)
+- Excel leave balance import, any day of the year
+- Mobile apps for iOS and Android
 
 For larger teams
 
@@ -3374,8 +3382,8 @@ In FlexDays
 - **Balances that stay right.** Balances update the moment a request is approved, cancelled or changed, and carry-over moves unused days into the next year.
 - **Approvals that match your structure.** Route requests to one or more approvers by department, with one-tap approval on the phone or the web.
 - **Saudi public holidays built in.** Eid al-Fitr, Eid al-Adha, Founding Day and National Day are applied automatically, so they are never deducted from annual leave.
-- **Arabic first if you want it.** The whole app works in Arabic with a right-to-left layout, or in English, on Android and the web (iOS coming soon).
-- **Ready for payroll.** Export timesheets and leave to Excel or CSV for whoever runs payroll, and import employees and starting balances from Excel.
+- **Arabic first if you want it.** The whole app works in Arabic with a right-to-left layout, or in English, on iOS, Android and the web.
+- **Ready for payroll.** Export timesheets and leave to Excel or CSV for whoever runs payroll, and import employees and starting balances from Excel on any day of the year.
 
 #### What FlexDays doesn't do
 
@@ -3487,7 +3495,7 @@ The apps
 
 Best for: teams of any size that want leave, timesheets and time tracking in one simple app
 
-FlexDays is an HR app for leave management, timesheets, a one-tap time tracker, working schedules, multi-level approvals and company announcements. Public holidays are applied automatically by country and location, and the whole app works in English and Arabic with a right-to-left layout. It sets up in under 5 minutes with no demo or sales call.
+FlexDays is an HR app for leave management, timesheets, a one-tap time tracker, working schedules, multi-level approvals and company announcements. Public holidays are applied automatically by country and location, and the whole app works in English and Arabic with a right-to-left layout. It sets up in under 5 minutes with no demo or sales call, and you can import employees and leave balances from Excel on any day of the year.
 
 ##### Free plan
 
@@ -3498,7 +3506,7 @@ FlexDays is an HR app for leave management, timesheets, a one-tap time tracker, 
 ##### Worth knowing
 
 - $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt)
-- Web portal live now; iOS and Android apps arriving this month
+- Web portal, iOS and Android apps all live
 - Payroll is not built in yet
 
 #### 2. Connecteam
@@ -3584,6 +3592,74 @@ Monthly cost for the cheapest plan that tracks leave balances, using each vendor
 
 FlexDays: (employees − 10) × $2, or × $1 for companies based in Egypt ($15 at 25 employees and $40 at 50, next to the Egyptian Zoho prices). Connecteam HR & Skills Advanced: $49 for the first 30 users plus $1.50 per additional user; Operations Basic: $29 for the first 30 users plus $0.80 per additional user. LeaveBoard PRO: $1.35 × employees (the free plan ends at 9). Zoho People's prices differ by country, so we show the Egyptian list price rather than convert currencies. Taxes are extra where they apply.
 
+Paid options
+
+### Paid leave management software worth a look
+
+If a free plan is not a must, these paid leave trackers are popular alternatives. Prices from each vendor's pricing page on 14 December 2026.
+
+#### Timetastic
+
+Best for: teams that want a simple, dedicated leave planner and are happy to pay from day one
+
+Timetastic has no free plan, but every plan comes with a 30-day free trial and no contract. Business costs $1.50 per user per month (shared calendar, allowances and approvals) and Pro $2.50 (booking limits, absence trends and company-wide reports), billed monthly. It connects with Slack, Microsoft Teams and Google Workspace.
+
+##### Strengths
+
+- Very simple to set up
+- Slack, Teams and Google Workspace
+
+##### Watch out for
+
+- No free plan
+- Rotas and time clock are a separate $5.50 product
+
+Read: FlexDays vs Timetastic
+
+#### Vacation Tracker
+
+Best for: teams that run on Slack, Microsoft Teams or Google Workspace
+
+Vacation Tracker has no free plan; every feature can be tried for 14 days. Core costs $1.83 per user per month billed yearly ($2 monthly) with a $550 yearly minimum that covers up to 25 users, and Complete costs $3.67 ($4 monthly) with a $1,100 yearly minimum and adds accruals, TOIL and direct Google and Outlook calendar sync.
+
+##### Strengths
+
+- Works inside Slack and Teams
+- Accruals and TOIL on Complete
+
+##### Watch out for
+
+- Yearly minimums for small teams
+- Accruals only on Complete
+
+Read: FlexDays vs Vacation Tracker
+
+#### BambooHR
+
+Best for: companies that want leave inside a full HR system
+
+BambooHR includes time-off management and a time-off calendar from its Core plan, listed from $10 per employee per month, with a flat $250 a month for 25 employees or fewer. Time tracking and payroll are add-ons.
+
+##### Strengths
+
+- Full HR database around leave
+- Established vendor
+
+##### Watch out for
+
+- $250 a month minimum
+- Time tracking is an add-on
+
+Read: FlexDays vs BambooHR
+
+| Team size | FlexDays | Timetastic Business | Vacation Tracker Core | BambooHR Core |
+| --- | --- | --- | --- | --- |
+| 25 employees | $30 | $37.50 | $45.83 (yearly minimum) | $250 |
+| 50 employees | $80 | $75 | $91.50 | From $500 |
+| Timesheets and time tracking? | Included | Separate Rota & Time Clock product | No | Add-on |
+
+Timetastic Business: $1.50 per user, billed monthly. Vacation Tracker Core, billed yearly: $1.83 per user with a $550 yearly minimum (about $45.83 a month), which covers up to 25 users. BambooHR Core: flat $250 a month for 25 employees or fewer, then from $10 per employee. Sources: timetastic.co.uk/pricing, vacationtracker.io/pricing, bamboohr.com/pricing.
+
 How to choose
 
 ### Which one should you pick?
@@ -3634,7 +3710,11 @@ Yes. FlexDays works fully in English and Arabic, including a right-to-left layou
 
 You can, and we offer a free leave tracker spreadsheet. Spreadsheets work for a handful of people, but balances, approvals and public holidays all have to be updated by hand, which is why most teams move to an app as they grow.
 
-Free PTO tracker FlexDays vs Timetastic FlexDays vs Vacation Tracker FlexDays vs BambooHR FlexDays vs Clockify FlexDays vs Connecteam FlexDays vs Zoho People Free leave tracker spreadsheet Leave management software FlexDays vs Jisr FlexDays vs ZenHR FlexDays vs Bayzat FlexDays vs Daftra
+**What is the best paid leave management software?**
+
+If you need more than a free plan: Timetastic from $1.50 per user per month, Vacation Tracker from $1.83 per user per month billed yearly ($550 a year minimum) with Slack and Teams built in, and BambooHR if you want a full HR system (a flat $250 a month for 25 employees or fewer on Core). FlexDays costs $2 per employee per month only beyond your first 10, with timesheets and time tracking included.
+
+Best HR software for small businesses Best time tracking software Best free time clock apps Best timesheet software Best time and attendance software Best free PTO trackers Free PTO tracker FlexDays vs Timetastic FlexDays vs Vacation Tracker FlexDays vs BambooHR FlexDays vs Clockify FlexDays vs Connecteam FlexDays vs Zoho People Free leave tracker spreadsheet Leave management software FlexDays vs Jisr FlexDays vs ZenHR FlexDays vs Bayzat FlexDays vs Daftra
 
 Live now
 
@@ -3645,7 +3725,1327 @@ Create your company, invite your team and run leave, timesheets and time trackin
 Get started free
 Already have an account? Sign in
 
-Built by two founders who were tired of overpriced, bloated HR tools. FlexDays is our answer: simple, affordable HR that just works.
+
+---
+
+# Best HR Software for Small Businesses (2027) | FlexDays
+
+Source: https://www.flexdays.app/best-hr-software-small-business
+Last updated: 2026-12-14
+
+Comparison
+
+## The best HR software for small businesses in 2027
+
+Six HR tools that small and growing companies actually use, what each one costs at 10, 25 and 50 employees, and which kind of business each one suits.
+
+Updated 14 December 2026. Written by the FlexDays team; prices checked on each vendor's own pricing page on 14 December 2026. Prices are in US dollars unless noted.
+
+### Short answer
+
+**FlexDays** is the best free choice if your day-to-day HR is leave, timesheets and time tracking: it is free for your first 10 employees with no time limit, then $2 per employee per month only for employees beyond 10, in English and Arabic. **Gusto** is the pick for US companies that want payroll and HR together. **BambooHR** is the established all-round HR system, priced for teams ready to pay for it. **Zoho People** (free up to 5 users) fits companies already on Zoho, **Connecteam** (free up to 10 users) suits deskless and shift teams, and **Factorial** is a broad HR suite sold by quote.
+
+At a glance
+
+### HR software for small businesses compared
+
+How each tool compares, based on each vendor's public pricing page on 14 December 2026.
+
+| | FlexDays | Gusto | BambooHR | Zoho People | Connecteam | Factorial |
+| --- | --- | --- | --- | --- | --- | --- |
+| Free plan | Up to 10 employees, no time limit | No free plan | Not stated on its pricing page | Up to 5 users, free forever | Up to 10 users, free for life | Not stated on its pricing page |
+| Entry price | $2 per employee/month, only beyond 10 | $49/month + $6 per person (Simple) | From $10 per employee/month (Core); flat $250/month for 25 employees or fewer | Per user per month, priced by region, 5-user minimum | From $29/month per hub for the first 30 users (billed yearly) | From $8 per user/month; final price by quote |
+| Leave / time off | Yes, with balances and multi-level approvals | Basic PTO policies on Simple | Time-off management on Core | Yes, in the free edition | HR & Skills hub; balances on Advanced | Yes |
+| Time tracking and timesheets | Yes, included | On Plus, or a $6 per person add-on | Time & Attendance add-on | Attendance and timesheets on Professional | Operations hub (time clock) | Yes, with geolocation |
+| Payroll | Not built in; Excel and CSV export | Yes, US payroll | Add-on, US employees only | Separate product (Zoho Payroll) | Payroll integration | Offered as a product |
+
+The apps
+
+### Each app, in detail
+
+#### 1. FlexDays Our app
+
+Best for: small and growing companies whose day-to-day HR is leave, timesheets and time tracking
+
+FlexDays is an HR app for leave management, timesheets, a time tracker (timer or clock in and out), work schedules, multi-level approvals and company announcements. Public holidays are applied automatically by country and location, and the whole app works in English and Arabic with a right-to-left layout. It sets up in about 5 minutes with no demo or sales call, and you can import employees and leave balances from Excel on any day of the year.
+
+##### Free plan
+
+- First 10 employees free, no time limit, no credit card
+- First 30 days free at any company size
+- All features included
+
+##### Worth knowing
+
+- $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt)
+- Web portal, iOS and Android apps all live
+- Payroll is not built in; timesheets export to Excel or CSV for your payroll provider
+
+#### 2. Gusto
+
+Best for: US small businesses that want payroll, benefits and HR in one place
+
+Gusto is a payroll-first HR platform. Simple costs $49 a month plus $6 per person and runs payroll in one state, with basic PTO policies and holiday pay. Plus ($80 a month plus $12 per person) adds time tracking, scheduling and multi-state payroll, and Premium ($180 a month plus $22 per person) adds HR guidance and premium support. There is no free plan and no contract.
+
+##### Strengths
+
+- Payroll, tax filings and benefits built in
+- No contracts and free account setup
+
+##### Watch out for
+
+- Built around US payroll
+- You pay for payroll even if you only need leave
+
+#### 3. BambooHR
+
+Best for: companies that want an established, all-round HR system and have the budget for it
+
+BambooHR's pricing page lists Core from $10 per employee per month, Pro from $17 and Elite from $25, with flat monthly rates for 25 employees or fewer ($250 a month for Core). Core includes time-off management and a time-off calendar. Time tracking, scheduling and time clocks come with the Time & Attendance add-on, and payroll is an add-on for US employees.
+
+##### Strengths
+
+- Mature employee database and reporting
+- Time off included from Core
+
+##### Watch out for
+
+- $250 a month minimum for small teams on Core
+- Time tracking and payroll cost extra
+
+Read: FlexDays vs BambooHR
+
+#### 4. Zoho People
+
+Best for: companies already using other Zoho apps
+
+Zoho People has a free-forever edition for up to 5 users with the employee database and time-off management. Paid plans (Essential HR, Professional, Premium and Enterprise) are charged per user with a 5-user minimum and priced by region; attendance, timesheets and schedules start on Professional. Paid plans come with a 30-day free trial.
+
+##### Strengths
+
+- Grows into a full HR suite
+- Part of the wider Zoho ecosystem
+
+##### Watch out for
+
+- Free edition stops at 5 users
+- Attendance and timesheets need a higher tier
+
+Read: FlexDays vs Zoho People
+
+#### 5. Connecteam
+
+Best for: deskless and shift-based teams
+
+Connecteam's Small Business plan is free for up to 10 users with all hubs. Above that you pay per hub: the HR & Skills hub (time off, documents, onboarding) starts at $29 a month for the first 30 users billed yearly, and leave balances need its Advanced tier ($49 a month). The time clock lives in the separate Operations hub, also from $29 a month.
+
+##### Strengths
+
+- Strong mobile app for frontline teams
+- Scheduling, chat, forms and training
+
+##### Watch out for
+
+- Costs add up across hubs
+- Leave balances need a higher tier
+
+Read: FlexDays vs Connecteam
+
+#### 6. Factorial
+
+Best for: growing companies that want a broad HR suite and are fine with a sales quote
+
+Factorial says it starts at $8 per user per month, but plans are put together per company, so you request a tailored quote. Its products cover time off, time tracking with geolocation and QR codes, shift management and payroll on top of a shared core.
+
+##### Strengths
+
+- Broad suite in one product
+- Time tracking with geolocation
+
+##### Watch out for
+
+- No public plan prices beyond the starting figure
+- Needs a sales conversation
+
+Real costs
+
+### What you pay as you grow
+
+Monthly cost of each vendor's entry plan that includes leave or time off, from public prices on 14 December 2026. Gusto's price includes payroll; the others do not.
+
+| Team size | FlexDays | Gusto Simple | BambooHR Core | Connecteam HR Advanced | Factorial |
+| --- | --- | --- | --- | --- | --- |
+| 10 employees | $0 | $109 | $250 | $0 (free plan) | From $80 |
+| 25 employees | $30 | $199 | $250 | $49 | From $200 |
+| 50 employees | $80 | $349 | From $500 | $79 | From $400 |
+| Payroll included? | No | Yes | Add-on | No | Separate product |
+
+FlexDays: (employees − 10) × $2. Gusto Simple: $49 + $6 per person. BambooHR Core: flat $250 a month for 25 employees or fewer, then the listed $10 per employee (its FAQ quotes $10.25). Connecteam HR & Skills Advanced, billed yearly: $49 for the first 30 users plus $1.50 per additional user, and free up to 10 users. Factorial: its stated starting price of $8 per user, before any quote. Zoho People is left out because its prices depend on your region. Taxes are extra where they apply.
+
+How to choose
+
+### Which one should you pick?
+
+#### Pick FlexDays if…
+
+- your HR work is mostly leave, timesheets and time tracking
+- you want multi-level approvals and local public holidays without paying for a full suite
+- you have up to 10 people and want it free for good
+- your team needs Arabic or local public holidays across countries
+
+#### Pick another app if…
+
+- **Gusto:** you are in the US and want payroll and benefits in the same tool
+- **BambooHR:** you want an established, all-round HR system and the budget fits
+- **Zoho People:** you already run your business on Zoho
+- **Connecteam:** most of your team works shifts away from a desk
+- **Factorial:** you want one broad suite and are happy to go through sales
+
+Prices and limits come from these pages, checked 14 December 2026:
+
+- flexdays.app pricing
+- gusto.com/product/pricing
+- bamboohr.com/pricing
+- zoho.com/people pricing
+- connecteam.com/pricing
+- factorial.com/pricing
+
+FAQ
+
+### Questions, answered.
+
+**What is the best HR software for a small business?**
+
+It depends on what HR means for you. If it is mostly leave, timesheets and time tracking, FlexDays is free for your first 10 employees and $2 per employee per month after that. If you are in the US and need payroll, Gusto combines payroll and HR from $49 a month plus $6 per person. If you want an established all-round HR system, BambooHR starts at a flat $250 a month for 25 employees or fewer.
+
+**Is there free HR software for small businesses?**
+
+Yes. FlexDays is free for the first 10 employees with no time limit, Connecteam is free for up to 10 users, and Zoho People has a free edition for up to 5 users.
+
+**Which HR software includes payroll?**
+
+Gusto includes US payroll in every plan. BambooHR offers payroll as an add-on for US employees, Zoho sells Zoho Payroll as a separate product, and Factorial offers payroll as part of its suite. FlexDays does not run payroll, but exports timesheets to Excel or CSV for your payroll provider.
+
+**What HR software suits SMEs with 50 to 250 employees?**
+
+At that size, the price per employee and approval chains matter most. FlexDays costs $2 per employee per month beyond the first 10, so 100 employees cost $180 a month, with multi-level approvals for leave and timesheets. BambooHR and Factorial suit SMEs that want a broader HR suite and are ready for a higher price.
+
+**Is there HR software in Arabic?**
+
+Yes. FlexDays works fully in English and Arabic, with a right-to-left layout, and applies public holidays automatically for countries such as Saudi Arabia, the UAE, Egypt, Qatar and Kuwait.
+
+Best time tracking software Best free time clock apps Best timesheet software Best time and attendance software Best free PTO trackers Best free leave management apps Free HR software HR software for growing companies
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+
+---
+
+# Best Time Tracking Software for Small Business (2027) | FlexDays
+
+Source: https://www.flexdays.app/best-time-tracking-software
+Last updated: 2026-12-14
+
+Comparison
+
+## The best time tracking software for small businesses in 2027
+
+Six time trackers compared on what matters to a business: free plan limits, timesheet approvals, and what a team of 10, 25 or 50 actually pays.
+
+Updated 14 December 2026. Written by the FlexDays team; prices checked on each vendor's own pricing page on 14 December 2026. Prices are in US dollars unless noted.
+
+### Short answer
+
+**FlexDays** is the best choice if you want time tracking connected to leave and timesheets: it is free for your first 10 employees, then $2 per employee per month only beyond 10, with approvals included. **Clockify** is the cheapest paid tracker with timesheet approvals ($5.49 per seat). **Toggl Track** has the simplest timer, **Harvest** is built for agencies that invoice clients, **Hubstaff** suits remote teams that want activity tracking, and **TimeCamp** has a free plan with unlimited users.
+
+At a glance
+
+### Time tracking software compared
+
+How each tracker compares, based on each vendor's public pricing page on 14 December 2026. Paid prices are per user per month, billed yearly.
+
+| | FlexDays | Toggl Track | Clockify | Harvest | Hubstaff | TimeCamp |
+| --- | --- | --- | --- | --- | --- | --- |
+| Free plan | Up to 10 employees, every feature | Up to 3 users | Up to 5 users | 1 seat, 2 projects | No free plan (14-day trial) | Unlimited users, core features |
+| Paid price | $2, only for employees beyond 10 | From $9 (Starter) | From $3.99 (Basic) | $9 (Teams) | From $4.99 (Starter) | From $3.99 (Starter) |
+| Timesheet approvals | Multi-level, included | Premium ($16) | Standard ($5.49) | Enterprise ($14) | Not stated on its pricing page | Ultimate ($9.99) |
+| Leave / time off | Built in, with balances | $2 per user add-on | From Standard | Not on its pricing page | From Grow ($7.50) | From Starter |
+| Invoicing | Not built in; billable hours in reports | Manual on Free; from rates on Starter | From Standard | Included, even on Free | From Grow | From Starter |
+
+The apps
+
+### Each app, in detail
+
+#### 1. FlexDays Our app
+
+Best for: teams that want time tracking, leave and timesheets in one system
+
+The FlexDays time tracker has two modes: a timer on projects and tasks for office and client work, and clock in and out with breaks for shift and site teams. Every minute lands in the person's timesheet, already checked against their work schedule, public holidays and approved leave. Five reports (dashboard, summary, detailed, weekly and attendance) export to Excel or CSV.
+
+##### Free plan
+
+- First 10 employees free, no time limit, no credit card
+- First 30 days free at any company size
+- All features included
+
+##### Worth knowing
+
+- $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt)
+- Web portal, iOS and Android apps all live
+- No invoicing, screenshots or activity monitoring
+
+#### 2. Toggl Track
+
+Best for: freelancers and small teams who want the simplest timer
+
+Toggl Track is free for up to 3 users. Starter costs $9 per user per month billed yearly ($12 monthly) and adds billable rates and project tracking; Premium costs $16 billed yearly ($24 monthly) and adds timesheet approvals. Time off needs a $2 per user add-on, and paid plans have a 30-day trial.
+
+##### Strengths
+
+- Very easy timer and browser extension
+- Clear reports
+
+##### Watch out for
+
+- Approvals only on Premium
+- Free plan stops at 3 users
+
+#### 3. Clockify
+
+Best for: budget-conscious teams that want many features per dollar
+
+Clockify's free plan covers up to 5 users with unlimited tracking. Paid plans are per seat, billed yearly: Basic $3.99 (kiosk, billable rates), Standard $5.49 (time off, timesheet approvals, invoicing), Pro $7.99 (GPS tracking, scheduling) and Enterprise $11.99. Monthly billing costs $1 to $3 more per seat, and Pro features can be tried free for 7 days.
+
+##### Strengths
+
+- Low per-seat prices
+- Kiosk and GPS available
+
+##### Watch out for
+
+- Free plan now stops at 5 users
+- Leave and approvals need Standard
+
+Read: FlexDays vs Clockify
+
+#### 4. Harvest
+
+Best for: agencies and consultancies that invoice clients for time
+
+Harvest's free plan is 1 seat and 2 projects. Teams costs $9 per seat per month billed yearly ($11 monthly) for unlimited seats and projects, and Enterprise costs $14 ($17.50 monthly) and adds timesheet approvals. Invoicing and expenses are included even on the free plan, and paid plans have a 30-day trial.
+
+##### Strengths
+
+- Time to invoice in a few clicks
+- Clean, focused product
+
+##### Watch out for
+
+- Approvals only on Enterprise
+- Leave tracking not on its pricing page
+
+#### 5. Hubstaff
+
+Best for: remote teams that want activity tracking and payments
+
+Hubstaff has no free plan but offers a 14-day trial. Its pricing page lists Starter at $4.99, Grow at $7.50 (adds time off, invoices and payments) and Team at $10 per seat per month (adds scheduling and expenses), billed yearly.
+
+##### Strengths
+
+- Activity and productivity tracking
+- Payments and invoices from Grow
+
+##### Watch out for
+
+- No free plan
+- Monitoring features do not suit every team
+
+#### 6. TimeCamp
+
+Best for: teams that need many users on a free plan
+
+TimeCamp's free plan includes unlimited users and projects, timesheets, a timer and GPS location tracking. Starter ($3.99 per user billed yearly, $5.49 monthly) adds attendance, time off and invoicing, Premium ($6.99) adds billable time and budgets, and Ultimate ($9.99) adds timesheet approvals and billing rates.
+
+##### Strengths
+
+- Free for unlimited users
+- Low entry price
+
+##### Watch out for
+
+- Approvals only on Ultimate
+- Kiosk and geofencing only on Enterprise
+
+Real costs
+
+### What you pay as you grow
+
+Monthly cost of the cheapest plan with timesheet approvals, billed yearly, from public prices on 14 December 2026.
+
+| Team size | FlexDays | Clockify Standard | TimeCamp Ultimate | Harvest Enterprise | Toggl Track Premium |
+| --- | --- | --- | --- | --- | --- |
+| 10 employees | $0 | $54.90 | $99.90 | $140 | $160 |
+| 25 employees | $30 | $137.25 | $249.75 | $350 | $400 |
+| 50 employees | $80 | $274.50 | $499.50 | $700 | $800 |
+| Leave tracking included? | Yes | Yes | Yes | Not on its pricing page | $2 per user add-on |
+
+FlexDays: (employees − 10) × $2, with approvals included. Others: per-seat price × team size, billed yearly; monthly billing costs more. Hubstaff is left out because its pricing page does not say which plan includes timesheet approvals. Taxes are extra where they apply.
+
+How to choose
+
+### Which one should you pick?
+
+#### Pick FlexDays if…
+
+- you want tracked hours, leave and timesheets to agree without copying numbers
+- some teams use a timer and others clock in and out
+- you have up to 10 people and want it free for good
+- your team needs Arabic or local public holidays across countries
+
+#### Pick another app if…
+
+- **Clockify:** you want the lowest price per seat for a full standalone tracker
+- **Toggl Track:** you want the simplest timer for a very small team
+- **Harvest:** you invoice clients for every hour
+- **Hubstaff:** you manage remote staff and want activity data
+- **TimeCamp:** you need many users on a free plan
+
+Prices and limits come from these pages, checked 14 December 2026:
+
+- flexdays.app pricing
+- toggl.com/track/pricing
+- clockify.me/pricing
+- getharvest.com/pricing
+- hubstaff.com/pricing
+- timecamp.com/pricing
+
+FAQ
+
+### Questions, answered.
+
+**What is the best time tracking software for a small business?**
+
+For a business that also manages leave and timesheets, FlexDays: free for your first 10 employees, then $2 per employee per month beyond 10, with approvals included. For a standalone tracker, Clockify is the cheapest paid option with approvals at $5.49 per seat per month billed yearly, and Toggl Track has the simplest timer.
+
+**Which time tracking software is free?**
+
+FlexDays is free for up to 10 employees with every feature, Clockify for up to 5 users, Toggl Track for up to 3 users, TimeCamp for unlimited users on core features, and Harvest for 1 seat and 2 projects.
+
+**Which time tracker includes timesheet approvals?**
+
+FlexDays includes multi-level approvals on every plan. Clockify includes them from Standard, TimeCamp from Ultimate, Harvest on Enterprise and Toggl Track on Premium.
+
+**Can I track billable hours for clients?**
+
+Yes. FlexDays marks projects, tasks and entries as billable and reports the billable share, with rounding in reports. If you also want to send invoices from the tracker, Harvest, Clockify (Standard) and TimeCamp (Starter) include invoicing.
+
+**Do I need a separate time clock app for shift workers?**
+
+Not with FlexDays. Each team can use a timer on projects or clock in and out with breaks, in the same company, and both feed the same timesheets.
+
+Best HR software for small businesses Best free time clock apps Best timesheet software Best time and attendance software Best free PTO trackers Best free leave management apps FlexDays time tracking
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+
+---
+
+# Best Free Time Clock & Time Tracking Apps (2027) | FlexDays
+
+Source: https://www.flexdays.app/best-free-time-tracking-apps
+Last updated: 2026-12-14
+
+Comparison
+
+## The best free time clock and time tracking apps for 2027
+
+Seven apps that let your team clock in and track time without paying, how far each free plan really goes, and what you pay when you outgrow it.
+
+Updated 14 December 2026. Written by the FlexDays team; prices checked on each vendor's own pricing page on 14 December 2026. Prices are in US dollars unless noted.
+
+### Short answer
+
+**Jibble** and **TimeCamp** are free for unlimited users. **FlexDays** is free for up to 10 employees with every feature, including leave and timesheet approvals, then $2 per employee per month only beyond 10. **Connecteam** and **Homebase** are free for teams of up to 10 and suit shift work. **Clockify** (5 users) and **Toggl Track** (3 users) have the smallest free plans.
+
+At a glance
+
+### Free time clock and time tracking apps compared
+
+What each free plan includes, based on each vendor's public pricing page on 14 December 2026. Paid prices are billed yearly.
+
+| | FlexDays | Jibble | TimeCamp | Clockify | Connecteam | Homebase | Toggl Track |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Free for | Up to 10 employees, no time limit | Unlimited users | Unlimited users | Up to 5 users | Up to 10 users | 1 location, up to 10 employees | Up to 3 users |
+| Clock in and out | Yes, with breaks | Yes, plus kiosk | Attendance from Starter | Kiosk from Basic (paid) | Yes, GPS time clock | Yes, on tablets, computers and POS | Timer only |
+| Timesheets | Yes, with multi-level approvals | Yes, with approvals | Yes (approvals on Ultimate) | Yes (approvals on Standard) | Yes | Kept for 90 days on Basic | Yes (approvals on Premium) |
+| Leave on the free plan | Yes, with balances | Time-off module listed | No (from Starter) | No (from Standard) | Yes, time-off requests | Unpaid time-off requests only | No ($2 per user add-on) |
+| Once you outgrow it | $2 per employee/month beyond 10 | Enterprise by quote | From $3.99 per user | From $3.99 per seat | Operations hub from $29/month (first 30 users) | From $30 per location/month | From $9 per user |
+
+The apps
+
+### Each app, in detail
+
+#### 1. FlexDays Our app
+
+Best for: teams of up to 10 that want a free time clock connected to leave and timesheets
+
+FlexDays gives each team the tracking style that fits: a timer on projects and tasks, or clock in and out with breaks. Every minute lands in the person's timesheet, already checked against their work schedule, public holidays and approved leave, and HR gets a daily attendance report. Everything is free for your first 10 employees, with no feature held back.
+
+##### Free plan
+
+- First 10 employees free, no time limit, no credit card
+- First 30 days free at any company size
+- All features included
+
+##### Worth knowing
+
+- $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt)
+- Web portal, iOS and Android apps all live
+- No kiosk or geofencing yet
+
+#### 2. Jibble
+
+Best for: teams of any size that need a free time clock with no user cap
+
+Jibble describes its time tracker as 100% free for unlimited users. Its product covers clock-ins from phones, the web and a shared kiosk, face recognition, GPS and geofencing, timesheets, approvals, time off and invoicing. Larger organisations can talk to sales about enterprise options such as SSO and self-hosting.
+
+##### Strengths
+
+- No user limit
+- Kiosk, face recognition and geofencing
+
+##### Watch out for
+
+- A time clock first, HR second
+- Enterprise options need a sales call
+
+#### 3. TimeCamp
+
+Best for: teams that track project time and want unlimited free users
+
+TimeCamp's free plan includes unlimited users and projects, timesheets, a timer and GPS location tracking. Attendance, time off and invoicing start on Starter at $3.99 per user per month billed yearly.
+
+##### Strengths
+
+- Unlimited free users
+- Timer, desktop and mobile apps
+
+##### Watch out for
+
+- No clock-in attendance on the free plan
+- Approvals only on Ultimate
+
+#### 4. Clockify
+
+Best for: teams of up to 5 who want a capable free timer
+
+Clockify is free for up to 5 users with unlimited tracking. Kiosk clock-in starts on Basic ($3.99 per seat billed yearly), time off and approvals on Standard ($5.49) and GPS on Pro ($7.99).
+
+##### Strengths
+
+- Unlimited tracking on the free plan
+- Cheap upgrades
+
+##### Watch out for
+
+- Free plan capped at 5 users
+- Kiosk and GPS are paid
+
+Read: FlexDays vs Clockify
+
+#### 5. Connecteam
+
+Best for: deskless teams of up to 10
+
+Connecteam's Small Business plan is free for up to 10 users and includes all hubs, so the GPS time clock, scheduling and time off are all there. From 11 users you move to paid hubs; the Operations hub with the time clock starts at $29 a month for the first 30 users billed yearly.
+
+##### Strengths
+
+- GPS time clock and scheduling
+- Strong mobile app
+
+##### Watch out for
+
+- The free plan ends at 10 users
+- Each extra hub costs more
+
+Read: FlexDays vs Connecteam
+
+#### 6. Homebase
+
+Best for: shops, restaurants and other single-location shift teams
+
+Homebase's Basic plan is free for 1 location and up to 10 employees, with basic scheduling, a time clock on tablets, computers and POS devices, timesheets kept for 90 days and unpaid time-off requests. Paid plans are priced per location: Essentials $30, Plus $70 (adds PTO controls) and All-in-One $120 a month.
+
+##### Strengths
+
+- Scheduling and time clock together
+- Priced per location, not per user
+
+##### Watch out for
+
+- Free plan covers 1 location only
+- PTO balances need Plus
+
+#### 7. Toggl Track
+
+Best for: solo workers and teams of up to 3
+
+Toggl Track is free for up to 3 users with manual and real-time timers and calendar integrations. Paid plans start at $9 per user per month billed yearly.
+
+##### Strengths
+
+- Simplest timer to use
+- Good browser extension
+
+##### Watch out for
+
+- Free for 3 users only
+- No clock-in attendance
+
+Real costs
+
+### What you pay as you grow
+
+What a team pays once it outgrows the free plan: monthly cost, billed yearly, from public prices on 14 December 2026.
+
+| Team size | FlexDays | Jibble | Clockify Basic | Connecteam Operations Basic | Homebase (1 location) |
+| --- | --- | --- | --- | --- | --- |
+| 10 employees | $0 | $0 | $39.90 | $0 | $0 (Basic) |
+| 25 employees | $30 | $0 | $99.75 | $29 | $30 (Essentials) |
+| 50 employees | $80 | $0 | $199.50 | $45 | $30 (Essentials) |
+| Leave tracking included? | Yes | Time-off module listed | From Standard | Only with the HR & Skills hub | PTO controls on Plus ($70) |
+
+FlexDays: (employees − 10) × $2. Clockify Basic: $3.99 per seat. Connecteam Operations Basic: $29 for the first 30 users plus $0.80 per additional user, and free up to 10 users. Homebase: per location with unlimited employees; Basic is free for up to 10 employees. Jibble lists its time tracker as free for unlimited users. Taxes are extra where they apply.
+
+How to choose
+
+### Which one should you pick?
+
+#### Pick FlexDays if…
+
+- you want the free time clock to fill in timesheets and respect leave and holidays
+- you want office and shift teams in one app
+- you have up to 10 people and want it free for good
+- your team needs Arabic or local public holidays across countries
+
+#### Pick another app if…
+
+- **Jibble:** you need a free time clock for more than 10 people
+- **TimeCamp:** you track project time for a large team for free
+- **Connecteam:** a deskless team of up to 10 that also wants chat and scheduling
+- **Homebase:** you run one shop or restaurant with hourly staff
+- **Clockify or Toggl Track:** up to 5 or up to 3 people who mostly need a timer
+
+Prices and limits come from these pages, checked 14 December 2026:
+
+- flexdays.app pricing
+- jibble.io
+- timecamp.com/pricing
+- clockify.me/pricing
+- connecteam.com/pricing
+- joinhomebase.com/pricing
+- toggl.com/track/pricing
+
+FAQ
+
+### Questions, answered.
+
+**What is the best free time clock app?**
+
+For teams of up to 10, FlexDays and Connecteam are free with every feature, and Homebase is free for one location with up to 10 employees. For larger teams, Jibble lists its time clock as free for unlimited users.
+
+**Which time tracking app is free for unlimited users?**
+
+Jibble and TimeCamp both have free plans with unlimited users. TimeCamp's free plan does not include clock-in attendance or time off; those start on its Starter plan.
+
+**Is there a free time clock app with leave tracking?**
+
+Yes. FlexDays includes leave balances, requests and approvals free for up to 10 employees, and they flow into the same timesheets as the time clock. Connecteam's free plan includes time-off requests for up to 10 users.
+
+**What happens when my team grows past the free plan?**
+
+With FlexDays you pay $2 per employee per month only for employees beyond the first 10, so 11 people cost $2 a month. Clockify and Toggl Track charge every seat once you upgrade, and Connecteam charges per hub.
+
+**Can employees clock in from their phone?**
+
+Yes. FlexDays employees clock in from the iOS or Android app or the web. Jibble, Connecteam and Homebase also offer mobile clock-in.
+
+Best HR software for small businesses Best time tracking software Best timesheet software Best time and attendance software Best free PTO trackers Best free leave management apps FlexDays time tracking
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+
+---
+
+# Best Timesheet Software & Free Timesheet Apps (2027) | FlexDays
+
+Source: https://www.flexdays.app/best-timesheet-software
+Last updated: 2026-12-14
+
+Comparison
+
+## The best timesheet software and free timesheet apps for 2027
+
+Six timesheet tools compared on what HR and payroll need: approvals, leave and holidays on the timesheet, exports, and the real monthly cost.
+
+Updated 14 December 2026. Written by the FlexDays team; prices checked on each vendor's own pricing page on 14 December 2026. Prices are in US dollars unless noted.
+
+### Short answer
+
+**FlexDays** is the best free timesheet app if you want timesheets that fill themselves in from work schedules, approved leave and tracked time: it is free for your first 10 employees, then $2 per employee per month only beyond 10, with multi-level approvals included. **QuickBooks Time** suits US businesses on QuickBooks Online. **Clockify** is the cheapest paid option with approvals, **Harvest** fits client billing, and **TimeCamp** and **Jibble** have free plans for unlimited users.
+
+At a glance
+
+### Timesheet software compared
+
+How each tool compares, based on each vendor's public pricing page on 14 December 2026. Paid prices are per user per month, billed yearly, unless noted.
+
+| | FlexDays | QuickBooks Time | Clockify | Harvest | TimeCamp | Jibble |
+| --- | --- | --- | --- | --- | --- | --- |
+| Free plan | Up to 10 employees, every feature | No free plan (30-day trial) | Up to 5 users | 1 seat, 2 projects | Unlimited users | Unlimited users |
+| Paid price | $2, only for employees beyond 10 | $20/month base + $10 per user (Time Premium) | From $3.99 per seat | $9 per seat (Teams) | From $3.99 per user | Enterprise by quote |
+| Timesheet approvals | Multi-level, included | Not named on its pricing page | From Standard ($5.49) | On Enterprise ($14) | On Ultimate ($9.99) | Listed as a feature |
+| Leave and holidays on the timesheet | Filled in automatically | Time off management included | Time off from Standard | Not on its pricing page | Time off from Starter | Time-off module listed |
+| Needs another subscription? | No | Yes, QuickBooks Online | No | No | No | No |
+
+The apps
+
+### Each app, in detail
+
+#### 1. FlexDays Our app
+
+Best for: HR and payroll teams that want timesheets ready to approve instead of chased
+
+FlexDays builds each timesheet from what the company already knows: the person's work schedule, the public holidays for their location, approved leave and any time tracked with the timer or clock. Employees check and submit, approvers decide in one tap through multi-level approval chains, and approved timesheets lock. Periods can be weekly or monthly, last period's rows copy in one click, and timesheets export to Excel or CSV for payroll.
+
+##### Free plan
+
+- First 10 employees free, no time limit, no credit card
+- First 30 days free at any company size
+- All features included
+
+##### Worth knowing
+
+- $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt)
+- Web portal, iOS and Android apps all live
+- No built-in payroll; export to your payroll provider
+
+#### 2. QuickBooks Time
+
+Best for: US businesses already using QuickBooks Online
+
+QuickBooks Time requires a QuickBooks Online account. Time Premium lists at $20 a month plus $10 per user (with an introductory discount on the base fee) and includes a time kiosk, time off management, alerts and scheduling. Time Elite is $40 a month plus $12 per user and adds mileage, project tracking and timesheet signatures. A 30-day trial applies to the base price.
+
+##### Strengths
+
+- Direct link to QuickBooks payroll and accounting
+- Kiosk and scheduling included
+
+##### Watch out for
+
+- Needs QuickBooks Online
+- Base fee plus per-user fee adds up
+
+#### 3. Clockify
+
+Best for: teams that want low-cost timesheet approvals
+
+Clockify's free plan covers 5 users. Formal timesheet approval comes with Standard at $5.49 per seat per month billed yearly ($6.99 monthly), which also adds time off and invoicing.
+
+##### Strengths
+
+- Cheapest paid approvals here
+- Kiosk and GPS on paid tiers
+
+##### Watch out for
+
+- Free plan capped at 5 users
+- Leave lives in a separate module
+
+Read: FlexDays vs Clockify
+
+#### 4. Harvest
+
+Best for: agencies that turn timesheets into invoices
+
+Harvest's Teams plan is $9 per seat per month billed yearly and covers unlimited seats, projects and invoicing. Timesheet approvals need Enterprise at $14 per seat billed yearly. The free plan is 1 seat and 2 projects.
+
+##### Strengths
+
+- Timesheets to invoices in a few clicks
+- Expenses included
+
+##### Watch out for
+
+- Approvals only on Enterprise
+- No leave tracking on its pricing page
+
+#### 5. TimeCamp
+
+Best for: larger teams on a tight budget
+
+TimeCamp's free plan includes timesheets for unlimited users. Timesheet approvals arrive on Ultimate at $9.99 per user per month billed yearly; time off and attendance start on Starter at $3.99.
+
+##### Strengths
+
+- Unlimited free users
+- Automatic desktop tracking
+
+##### Watch out for
+
+- Approvals only on Ultimate
+- Features split across many tiers
+
+#### 6. Jibble
+
+Best for: teams that want free timesheets from a time clock
+
+Jibble turns clock-ins into timesheets and lists approvals, time off and payroll exports among its features, which it describes as free for unlimited users. Enterprise options are by quote.
+
+##### Strengths
+
+- Free for unlimited users
+- Kiosk and face recognition
+
+##### Watch out for
+
+- Built around clock-in rather than project timesheets
+- Enterprise options need a sales call
+
+Real costs
+
+### What you pay as you grow
+
+Monthly cost of the cheapest plan with formal timesheet approvals, billed yearly, from public prices on 14 December 2026.
+
+| Team size | FlexDays | Clockify Standard | TimeCamp Ultimate | Harvest Enterprise | QuickBooks Time Premium |
+| --- | --- | --- | --- | --- | --- |
+| 10 employees | $0 | $54.90 | $99.90 | $140 | $120 |
+| 25 employees | $30 | $137.25 | $249.75 | $350 | $270 |
+| 50 employees | $80 | $274.50 | $499.50 | $700 | $520 |
+| Leave on the timesheet? | Yes, automatic | Time off on Standard | Time off from Starter | Not on its pricing page | Time off management included |
+
+FlexDays: (employees − 10) × $2, with approvals included. QuickBooks Time: $20 base fee plus $10 per user at list price, before its introductory discount, plus a QuickBooks Online subscription; its pricing page does not name timesheet approvals, so we show its entry plan. Jibble lists its timesheets as free. Others: per-seat price × team size, billed yearly. Taxes are extra where they apply.
+
+How to choose
+
+### Which one should you pick?
+
+#### Pick FlexDays if…
+
+- you want timesheets pre-filled from schedules, holidays and leave
+- you need multi-level approvals without paying for a higher tier
+- you run payroll elsewhere and need a clean Excel or CSV export
+- you have up to 10 people and want it free for good
+
+#### Pick another app if…
+
+- **QuickBooks Time:** you run payroll in QuickBooks
+- **Clockify:** you want the cheapest paid approvals on a standalone tracker
+- **Harvest:** you invoice clients from timesheets
+- **TimeCamp:** you need many users on a free plan
+- **Jibble:** you want free timesheets from clock-ins for a large team
+
+Prices and limits come from these pages, checked 14 December 2026:
+
+- flexdays.app pricing
+- quickbooks.intuit.com time tracking pricing
+- clockify.me/pricing
+- getharvest.com/pricing
+- timecamp.com/pricing
+- jibble.io
+
+FAQ
+
+### Questions, answered.
+
+**What is the best free timesheet app?**
+
+FlexDays is free for up to 10 employees with every feature, including multi-level approvals and leave on the timesheet. For larger teams that need a free plan, TimeCamp and Jibble have free plans with unlimited users.
+
+**Which timesheet software has approvals?**
+
+FlexDays includes multi-level approvals on every plan. Clockify includes approvals from Standard ($5.49 per seat billed yearly), TimeCamp from Ultimate ($9.99) and Harvest on Enterprise ($14).
+
+**What is the best timesheet software for a small business?**
+
+If leave and public holidays need to show on timesheets, FlexDays: timesheets fill themselves in from schedules, holidays and approved leave. If you run payroll in QuickBooks, QuickBooks Time connects directly. If you invoice clients for time, Harvest.
+
+**Can timesheets be exported for payroll?**
+
+Yes. FlexDays exports timesheets for any date range to Excel or CSV, filtered by status, ready for your payroll provider or accountant.
+
+**How do I move from Excel timesheets?**
+
+In FlexDays, each period starts pre-filled from the work schedule, last period's rows copy in one click, and people can type hours as 7:30, 7.5 or 90m, so moving from a spreadsheet is quick.
+
+Best HR software for small businesses Best time tracking software Best free time clock apps Best time and attendance software Best free PTO trackers Best free leave management apps FlexDays timesheets
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+
+---
+
+# Best Time & Attendance Software (2027) | FlexDays
+
+Source: https://www.flexdays.app/best-time-and-attendance-software
+Last updated: 2026-12-14
+
+Comparison
+
+## The best time and attendance software for 2027
+
+Six attendance systems compared on how people clock in, how leave and shifts fit in, and what each one costs at 10, 25 and 50 employees.
+
+Updated 14 December 2026. Written by the FlexDays team; prices checked on each vendor's own pricing page on 14 December 2026. Prices are in US dollars unless noted.
+
+### Short answer
+
+**Jibble** is the strongest free attendance app, with kiosk, face recognition and geofencing for unlimited users. **Deputy** is the pick for shift-heavy businesses that need rostering, from $5 per user. **Connecteam** and **Homebase** are free for small shift teams. **FlexDays** fits office and mixed teams that want attendance, leave and timesheets in one app: free for 10 employees, then $2 per employee per month only beyond 10. **Zoho People** adds attendance to a full HR suite on its Professional plan.
+
+At a glance
+
+### Time and attendance software compared
+
+How each system compares, based on each vendor's public pricing page on 14 December 2026.
+
+| | FlexDays | Jibble | Deputy | Connecteam | Homebase | Zoho People |
+| --- | --- | --- | --- | --- | --- | --- |
+| Free plan | Up to 10 employees | Unlimited users | No free plan | Up to 10 users | 1 location, up to 10 employees | Up to 5 users (attendance not included) |
+| Paid price | $2 per employee/month beyond 10 | Enterprise by quote | From $5 per user/month ($30 monthly minimum) | Operations hub from $29/month (first 30 users, billed yearly) | From $30 per location/month | Per user, priced by region (attendance on Professional) |
+| How people clock in | App or web, with breaks | Phone, web, kiosk, face recognition | App and time clock; biometrics on Core | Phone, with GPS | Tablet, computer, POS or phone | Attendance module on Professional |
+| Leave | Built in, with balances and approvals | Time-off module | Leave management on Lite | HR & Skills hub | PTO controls on Plus | Yes, from the free edition |
+| Shift scheduling | Work schedules, not shift rotas | Work schedules | Yes; auto-scheduling on Core | Yes | Yes | Schedules on Professional |
+
+The apps
+
+### Each app, in detail
+
+#### 1. FlexDays Our app
+
+Best for: office, hybrid and mixed teams that want attendance tied to leave and timesheets
+
+In FlexDays, people clock in and out with breaks from the app or the web, and HR gets a daily attendance report next to leave and timesheets, already checked against work schedules and public holidays. A dedicated Attendance module is coming soon: arrivals and departures matched to your office locations and signed with the employee's registered phone and Face ID or fingerprint, with late arrivals and early leavers flagged for HR.
+
+##### Free plan
+
+- First 10 employees free, no time limit, no credit card
+- First 30 days free at any company size
+- All features included
+
+##### Worth knowing
+
+- $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt)
+- Web portal, iOS and Android apps all live
+- No kiosk or shift rostering; location-verified attendance is coming soon, not live yet
+
+#### 2. Jibble
+
+Best for: teams of any size that want a free, fraud-resistant time clock
+
+Jibble lists its time tracker as 100% free for unlimited users, with clock-in from phones, the web and shared kiosks, face recognition and selfie capture, GPS tracking, geofencing, NFC and PIN, plus timesheets, approvals, time off and work schedules. Enterprise options such as SSO and self-hosting are by quote.
+
+##### Strengths
+
+- Free for unlimited users
+- Strong anti-buddy-punching tools
+
+##### Watch out for
+
+- A time clock first, HR second
+- Enterprise options need a sales call
+
+#### 3. Deputy
+
+Best for: shift-based businesses that need rostering and labour budgets
+
+Deputy has no free plan. Lite costs $5 per user per month (scheduling, timesheets, time clock and leave), Core $6.50 (adds advanced and auto-scheduling, biometric clock-in and timesheet auto-approval) and Pro $9. Monthly plans have a $30 minimum per invoice, and payroll and HR are add-ons.
+
+##### Strengths
+
+- Leading shift scheduling
+- Auto-scheduling and labour budgets
+
+##### Watch out for
+
+- No free plan
+- $30 monthly minimum
+
+#### 4. Connecteam
+
+Best for: deskless teams that want a GPS time clock, free up to 10
+
+Connecteam is free for up to 10 users with all hubs. The Operations hub (GPS time clock, scheduling, timesheets) then starts at $29 a month for the first 30 users billed yearly, plus $0.80 per extra user; time off sits in the separate HR & Skills hub.
+
+##### Strengths
+
+- GPS time clock and scheduling
+- Chat, forms and tasks in the same app
+
+##### Watch out for
+
+- Leave needs a second hub
+- Costs add up as you add hubs
+
+Read: FlexDays vs Connecteam
+
+#### 5. Homebase
+
+Best for: single-location shops and restaurants
+
+Homebase's Basic plan is free for 1 location and up to 10 employees, with a time clock on tablets, computers and POS devices and basic scheduling. Essentials ($30 per location per month) adds advanced time tracking and team messaging, and Plus ($70) adds PTO controls. Payroll is an add-on.
+
+##### Strengths
+
+- Priced per location with unlimited employees
+- Scheduling and time clock together
+
+##### Watch out for
+
+- Free plan covers 1 location
+- PTO balances need Plus
+
+#### 6. Zoho People
+
+Best for: companies that want attendance inside a full HR suite
+
+Zoho People's free edition (up to 5 users) covers the employee database and time off. Attendance management, timesheets and schedules start on the Professional plan, priced per user by region with a 5-user minimum and a 30-day trial.
+
+##### Strengths
+
+- Attendance inside a full HR suite
+- Part of the Zoho ecosystem
+
+##### Watch out for
+
+- Attendance not in the free edition
+- Prices vary by region
+
+Read: FlexDays vs Zoho People
+
+Real costs
+
+### What you pay as you grow
+
+Monthly cost for one office or location, from public prices on 14 December 2026.
+
+| Team size | FlexDays | Jibble | Deputy Lite | Connecteam Operations Basic | Homebase |
+| --- | --- | --- | --- | --- | --- |
+| 10 employees | $0 | $0 | $50 | $0 | $0 (Basic) |
+| 25 employees | $30 | $0 | $125 | $29 | $30 (Essentials) |
+| 50 employees | $80 | $0 | $250 | $45 | $30 (Essentials) |
+| Leave included? | Yes, with balances | Time-off module listed | Yes, on Lite | Only with the HR & Skills hub | PTO controls on Plus ($70) |
+
+FlexDays: (employees − 10) × $2. Deputy Lite: $5 per user. Connecteam Operations Basic, billed yearly: $29 for the first 30 users plus $0.80 per extra user, and free up to 10 users. Homebase: per location with unlimited employees; Essentials does not include PTO controls. Jibble lists its time tracker as free for unlimited users. Zoho People is left out because its prices depend on your region. Taxes are extra where they apply.
+
+How to choose
+
+### Which one should you pick?
+
+#### Pick FlexDays if…
+
+- your team is mostly office or hybrid and you want attendance, leave and timesheets to agree
+- you need local public holidays and work weeks across countries
+- you have up to 10 people and want it free for good
+- your team needs Arabic
+
+#### Pick another app if…
+
+- **Jibble:** you need kiosk, face recognition and geofencing today, free, for a large team
+- **Deputy:** shift rostering is your biggest job
+- **Connecteam:** a deskless team that also wants chat and forms
+- **Homebase:** you run one shop or restaurant
+- **Zoho People:** you want attendance inside a full HR suite
+
+Prices and limits come from these pages, checked 14 December 2026:
+
+- flexdays.app pricing
+- jibble.io
+- deputy.com/pricing
+- connecteam.com/pricing
+- joinhomebase.com/pricing
+- zoho.com/people pricing
+
+FAQ
+
+### Questions, answered.
+
+**What is the best time and attendance software?**
+
+It depends on your team. For a free time clock with kiosk, face recognition and geofencing at any size, Jibble. For shift rostering, Deputy from $5 per user per month. For office and hybrid teams that want attendance, leave and timesheets in one app, FlexDays, free for 10 employees and $2 per employee per month beyond that.
+
+**Is there a free attendance app?**
+
+Yes. Jibble lists its time clock as free for unlimited users, FlexDays and Connecteam are free for up to 10, and Homebase is free for one location with up to 10 employees.
+
+**Which attendance apps stop buddy punching?**
+
+Jibble offers face recognition, selfie capture and geofencing, Deputy offers biometric clock-in on Core, and Connecteam has a GPS time clock. FlexDays' upcoming Attendance module will sign each record with the employee's registered phone and Face ID or fingerprint.
+
+**Does attendance software handle leave and holidays?**
+
+FlexDays, Deputy (Lite) and Jibble include leave. In FlexDays, approved leave and local public holidays are already on each person's schedule, so they never show up as absences.
+
+**What is the best attendance app for the Middle East?**
+
+FlexDays works in English and Arabic with a right-to-left layout, applies public holidays automatically for countries such as Saudi Arabia, the UAE, Egypt, Qatar and Kuwait, and supports local work weeks.
+
+Best HR software for small businesses Best time tracking software Best free time clock apps Best timesheet software Best free PTO trackers Best free leave management apps FlexDays time tracking HR software for MENA
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+
+---
+
+# Best Free PTO Trackers (2027) | FlexDays
+
+Source: https://www.flexdays.app/best-free-pto-tracker
+Last updated: 2026-12-14
+
+Comparison
+
+## The best free PTO trackers for 2027
+
+Six free ways to track paid time off and staff holidays, how many people each free plan covers, and what happens to the bill when you grow.
+
+Updated 14 December 2026. Written by the FlexDays team; prices checked on each vendor's own pricing page on 14 December 2026. Prices are in US dollars unless noted.
+
+### Short answer
+
+**FlexDays** is the best free PTO tracker for most teams: it is free for your first 10 employees with balances, multi-level approvals and local public holidays, then $2 per employee per month only beyond 10. **LeaveBoard** is free up to 9 employees and is the cheapest pure leave tracker after that. **Zoho People** is free for 5 users and **Connecteam** for 10. **Jibble** lists a time-off module in its free product, and **Homebase** covers unpaid time-off requests for free.
+
+At a glance
+
+### Free PTO trackers compared
+
+What each free plan covers, based on each vendor's public pricing page on 14 December 2026.
+
+| | FlexDays | LeaveBoard | Zoho People | Connecteam | Jibble | Homebase |
+| --- | --- | --- | --- | --- | --- | --- |
+| Free for | Up to 10 employees, no time limit | Up to 9 employees | Up to 5 users | Up to 10 users | Unlimited users | 1 location, up to 10 employees |
+| PTO balances on the free plan | Yes | Yes | Yes | Yes (all features up to 10 users) | Leave policies and accruals listed | No, unpaid time-off requests only |
+| After the free plan | $2 per employee/month beyond 10 | $1.35 per employee/month, every employee | Per user, priced by region | HR & Skills hub from $29/month; balances on Advanced ($49) | Enterprise by quote | Plus, $70 per location/month, for PTO controls |
+| Also included | Timesheets and time tracking | Absence calendar and HR reports | Employee database | Scheduling, chat, time clock | Time clock and timesheets | Scheduling and time clock |
+
+The apps
+
+### Each app, in detail
+
+#### 1. FlexDays Our app
+
+Best for: teams that want PTO, holidays and timesheets to agree
+
+FlexDays tracks every leave type (annual, sick, work from home or your own) with its own rules and balances, half days, multi-level approvals and a team calendar of who is off. Public holidays are applied automatically by country and location, so a holiday never comes out of anyone's PTO. You can import existing balances from Excel on any day of the year, so you can switch mid-year, and approved leave shows on timesheets straight away.
+
+##### Free plan
+
+- First 10 employees free, no time limit, no credit card
+- First 30 days free at any company size
+- All features included
+
+##### Worth knowing
+
+- $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt)
+- Web portal, iOS and Android apps all live
+- Payroll is not built in
+
+#### 2. LeaveBoard
+
+Best for: teams that only need a leave tracker at the lowest price
+
+LeaveBoard's free plan covers up to 9 employees with time-off tracking and management. PRO costs $1.35 per employee per month for unlimited users, with a 14-day trial, and it connects with Microsoft Office 365, Google Calendar, Slack and Apple iCal.
+
+##### Strengths
+
+- Focused and inexpensive
+- Calendar and Slack integrations
+
+##### Watch out for
+
+- No timesheets or time tracking
+- Once you pay, every employee is billed
+
+#### 3. Zoho People
+
+Best for: very small teams already on Zoho
+
+Zoho People's free-forever edition covers up to 5 users with the employee database and time-off management, including leave policies and holidays. Paid plans are per user with a 5-user minimum, priced by region, with a 30-day trial.
+
+##### Strengths
+
+- Grows into a full HR suite
+- Free edition includes leave
+
+##### Watch out for
+
+- Free edition stops at 5 users
+- More setup than a focused PTO tracker
+
+Read: FlexDays vs Zoho People
+
+#### 4. Connecteam
+
+Best for: deskless teams of up to 10
+
+Connecteam is free for up to 10 users with all features. Above that, time off lives in the HR & Skills hub, billed yearly for the first 30 users: Basic $29 a month (approval for time-off requests), Advanced $49 (up to 9 time-off policies with balances) and Expert $99 (unlimited policies).
+
+##### Strengths
+
+- Everything free up to 10 users
+- Strong mobile app
+
+##### Watch out for
+
+- Balances need Advanced once you pay
+- Time clock is a separate hub
+
+Read: FlexDays vs Connecteam
+
+#### 5. Jibble
+
+Best for: teams that want a time clock first and time off alongside
+
+Jibble describes itself as 100% free for unlimited users, and its product includes a time-off module for leave policies, accruals and requests next to the time clock. Its pricing page does not break features down by plan, so check the time-off features you need when you sign up.
+
+##### Strengths
+
+- No user limit
+- Accruals listed
+
+##### Watch out for
+
+- Leave is secondary to time tracking
+- Plan details not spelled out
+
+#### 6. Homebase
+
+Best for: hourly teams at a single location
+
+Homebase's free Basic plan (1 location, up to 10 employees) lets employees request unpaid time off. PTO policies with automatic accruals and balances need the Plus plan at $70 per location per month.
+
+##### Strengths
+
+- Free scheduling and time clock too
+- Priced per location
+
+##### Watch out for
+
+- No PTO balances on the free plan
+- Built for hourly shift teams
+
+Real costs
+
+### What you pay as you grow
+
+Monthly cost of tracking PTO balances, from public prices on 14 December 2026.
+
+| Team size | FlexDays | LeaveBoard PRO | Connecteam HR Advanced | Homebase Plus (1 location) | Jibble |
+| --- | --- | --- | --- | --- | --- |
+| 10 employees | $0 | $13.50 | $0 (free plan) | $70 | $0 |
+| 25 employees | $30 | $33.75 | $49 | $70 | $0 |
+| 50 employees | $80 | $67.50 | $79 | $70 | $0 |
+| Timesheets included? | Yes | No | Separate hub | Yes | Yes |
+
+FlexDays: (employees − 10) × $2. LeaveBoard PRO: $1.35 × employees (the free plan ends at 9). Connecteam HR & Skills Advanced, billed yearly: $49 for the first 30 users plus $1.50 per additional user, and free up to 10 users. Homebase Plus: $70 per location with unlimited employees. Jibble lists its product as free for unlimited users. Zoho People is left out because its prices depend on your region. Taxes are extra where they apply.
+
+How to choose
+
+### Which one should you pick?
+
+#### Pick FlexDays if…
+
+- you want PTO, public holidays and timesheets in one place
+- your team works across countries with different holidays
+- you have up to 10 people and want it free for good
+- your team needs Arabic or local public holidays across countries
+
+#### Pick another app if…
+
+- **LeaveBoard:** you only need leave and want the lowest price per employee
+- **Zoho People:** you have 5 people or fewer and already use Zoho
+- **Connecteam:** a deskless team of up to 10
+- **Jibble:** a time clock first, with time off alongside, at any team size
+- **Homebase:** an hourly team at one location
+
+Prices and limits come from these pages, checked 14 December 2026:
+
+- flexdays.app pricing
+- leaveboard.com/pricing
+- zoho.com/people pricing
+- connecteam.com/pricing
+- jibble.io
+- joinhomebase.com/pricing
+
+FAQ
+
+### Questions, answered.
+
+**What is the best free PTO tracker?**
+
+For most teams, FlexDays: free for 10 employees with balances, multi-level approvals and automatic public holidays. LeaveBoard is free for 9 employees, Zoho People for 5 users and Connecteam for 10 users.
+
+**Is there a free staff holiday planner?**
+
+Yes. Every app on this page has a free plan. FlexDays shows who is off on a team calendar, applies public holidays automatically, and its free plan covers 10 employees.
+
+**What is the cheapest PTO tracker after the free plan?**
+
+LeaveBoard PRO is $1.35 per employee per month for every employee. FlexDays is $2 per employee per month but only for employees beyond the first 10, so FlexDays costs less for teams of up to 30 people, and it includes timesheets and time tracking.
+
+**Can I import PTO balances from a spreadsheet?**
+
+Yes, on any day of the year, so there is no need to wait for a new PTO year. FlexDays imports employees from Excel and lets you upload each person's remaining balances with a template; it previews every change and applies nothing if a row has a mistake. We also offer a free leave tracker spreadsheet.
+
+**Does PTO tracking handle public holidays?**
+
+In FlexDays, yes: public holidays are applied automatically by country and location, so they are never deducted from anyone's PTO.
+
+Best HR software for small businesses Best time tracking software Best free time clock apps Best timesheet software Best time and attendance software Best free leave management apps Free PTO tracker FlexDays vs Timetastic FlexDays vs Vacation Tracker Free leave tracker spreadsheet Leave management software
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
 
 
 ---
@@ -3838,7 +5238,7 @@ Yes. FlexDays is fully available in English and Arabic, including a right-to-lef
 
 **Which is easier to set up?**
 
-FlexDays is designed to be live in under 5 minutes with a guided checklist and Excel import for employees and leave balances. Zoho People offers more modules, which usually means more configuration.
+FlexDays is designed to be live in under 5 minutes with a guided checklist and Excel import for employees and leave balances on any day of the year. Zoho People offers more modules, which usually means more configuration.
 
 **Can I switch from Zoho People to FlexDays?**
 
@@ -3886,7 +5286,7 @@ Why FlexDays
 - **Free for your first 10 employees, forever.** No trial clock and no credit card.
 - **One simple price.** $2 per employee per month beyond 10. No minimums, no add-ons, no annual contract.
 - **Leave and time tracking in one app.** Timesheets already know who's on vacation, sick or on a public holiday.
-- **Live in about 5 minutes.** Import employees and their current balances from Excel, with no sales call.
+- **Live in about 5 minutes.** Import employees and their current balances from Excel on any day of the year, with no sales call.
 - **Public holidays done for you.** Applied automatically by country and location, so balances stay right.
 - **Try everything risk-free.** Every company gets its first 30 days free at any size, with 14-day refunds after that.
 
@@ -4010,7 +5410,7 @@ Why FlexDays
 - **Free for your first 10 employees, forever.** No trial clock and no credit card.
 - **One simple price.** $2 per employee per month beyond 10. No minimums, no add-ons, no annual contract.
 - **Leave and time tracking in one app.** Timesheets already know who's on vacation, sick or on a public holiday.
-- **Live in about 5 minutes.** Import employees and their current balances from Excel, with no sales call.
+- **Live in about 5 minutes.** Import employees and their current balances from Excel on any day of the year, with no sales call.
 - **Public holidays done for you.** Applied automatically by country and location, so balances stay right.
 - **Try everything risk-free.** Every company gets its first 30 days free at any size, with 14-day refunds after that.
 
@@ -4134,7 +5534,7 @@ Why FlexDays
 - **Free for your first 10 employees, forever.** No trial clock and no credit card.
 - **One simple price.** $2 per employee per month beyond 10. No minimums, no add-ons, no annual contract.
 - **Leave and time tracking in one app.** Timesheets already know who's on vacation, sick or on a public holiday.
-- **Live in about 5 minutes.** Import employees and their current balances from Excel, with no sales call.
+- **Live in about 5 minutes.** Import employees and their current balances from Excel on any day of the year, with no sales call.
 - **Public holidays done for you.** Applied automatically by country and location, so balances stay right.
 - **Try everything risk-free.** Every company gets its first 30 days free at any size, with 14-day refunds after that.
 
@@ -4257,7 +5657,7 @@ Why FlexDays
 - **Free for your first 10 employees, forever.** No trial clock and no credit card.
 - **One simple price.** $2 per employee per month beyond 10. No minimums, no add-ons, no annual contract.
 - **Leave and time tracking in one app.** Timesheets already know who's on vacation, sick or on a public holiday.
-- **Live in about 5 minutes.** Import employees and their current balances from Excel, with no sales call.
+- **Live in about 5 minutes.** Import employees and their current balances from Excel on any day of the year, with no sales call.
 - **Public holidays done for you.** Applied automatically by country and location, so balances stay right.
 - **Try everything risk-free.** Every company gets its first 30 days free at any size, with 14-day refunds after that.
 
@@ -4383,7 +5783,7 @@ Side by side
 | Leave management | Leave requests in seconds, automatic balances, custom leave types, carry-over, multi-level approvals | Leave management with labor law compliance |
 | Payroll, WPS and GOSI | Not included. FlexDays focuses on leave and time | Included: payroll with WPS and GOSI, plus Mudad, Muqeem and Qiwa integrations |
 | Time and attendance | Timesheets and a one-tap time tracker included, with clock in and out | Attendance tracking and shift scheduling |
-| Languages and apps | English and Arabic with right-to-left layout; Android app and web portal, iOS coming soon | Arabic and English website; iOS and Android apps |
+| Languages and apps | English and Arabic with right-to-left layout; iOS and Android apps and a web portal | Arabic and English website; iOS and Android apps |
 | Best known for | Simple, affordable leave and time for any size | Saudi HR, payroll and compliance suite |
 
 Cost
@@ -4443,7 +5843,7 @@ Yes. Saudi public holidays are applied automatically, you can set working days p
 
 **Which is faster to set up?**
 
-FlexDays is self-serve: sign up and follow a guided checklist to be live in under 5 minutes, with Excel import for employees and leave balances. If you'd like a hand, you can request a free 15-minute setup call in English or Arabic. Jisr starts with booking a demo with its sales team.
+FlexDays is self-serve: sign up and follow a guided checklist to be live in under 5 minutes, with Excel import for employees and leave balances on any day of the year. If you'd like a hand, you can request a free 15-minute setup call in English or Arabic. Jisr starts with booking a demo with its sales team.
 
 **Can I switch from Jisr to FlexDays?**
 
@@ -4495,7 +5895,7 @@ Side by side
 | Payroll | Not included. FlexDays focuses on leave and time | Included: multi-payroll with WPS and bank transfers, plus end-of-service |
 | Time and attendance | Timesheets and a one-tap time tracker included, with clock in and out | Attendance with geolocation, ZKTeco devices and shifts |
 | Countries | Any country, with public holidays set automatically by country | Localized across 11 MENA countries |
-| Languages and apps | English and Arabic with right-to-left layout; Android app and web portal, iOS coming soon | Arabic and English; employee and manager self-service mobile app |
+| Languages and apps | English and Arabic with right-to-left layout; iOS and Android apps and a web portal | Arabic and English; employee and manager self-service mobile app |
 | Best known for | Simple, affordable leave and time for any size | MENA HR and payroll with deep localization |
 
 Cost
@@ -4555,7 +5955,7 @@ Any country. Public holidays and working weeks are set automatically by country 
 
 **Which is faster to set up?**
 
-FlexDays is self-serve: sign up and follow a guided checklist to be live in under 5 minutes, with Excel import for employees and leave balances. If you'd like a hand, you can request a free 15-minute setup call in English or Arabic. ZenHR starts with a demo request or a conversation with its sales team.
+FlexDays is self-serve: sign up and follow a guided checklist to be live in under 5 minutes, with Excel import for employees and leave balances on any day of the year. If you'd like a hand, you can request a free 15-minute setup call in English or Arabic. ZenHR starts with a demo request or a conversation with its sales team.
 
 **Can I switch from ZenHR to FlexDays?**
 
@@ -4607,7 +6007,7 @@ Side by side
 | Payroll and insurance | Not included. FlexDays focuses on leave and time | Included: payroll with WPS (MOHRE in the UAE, Mudad in Saudi Arabia), group health insurance and benefits |
 | Time and attendance | Timesheets and a one-tap time tracker included, with clock in and out | Attendance, shift scheduling and mobile check-in |
 | Countries | Any country, with public holidays set automatically by country | UAE and Saudi Arabia |
-| Languages and apps | English and Arabic with right-to-left layout; Android app and web portal, iOS coming soon | Arabic and English; iOS and Android app |
+| Languages and apps | English and Arabic with right-to-left layout; iOS and Android apps and a web portal | Arabic and English; iOS and Android app |
 | Best known for | Simple, affordable leave and time for any size | HR, payroll and insurance in one platform |
 
 Cost
@@ -4667,7 +6067,7 @@ Yes. You can create custom leave types such as Hajj or compassionate leave along
 
 **Which is faster to set up?**
 
-FlexDays is self-serve: sign up and follow a guided checklist to be live in under 5 minutes, with Excel import for employees and leave balances. If you'd like a hand, you can request a free 15-minute setup call in English or Arabic. Bayzat starts with a demo, and its site says most companies are fully live within 2 to 4 weeks.
+FlexDays is self-serve: sign up and follow a guided checklist to be live in under 5 minutes, with Excel import for employees and leave balances on any day of the year. If you'd like a hand, you can request a free 15-minute setup call in English or Arabic. Bayzat starts with a demo, and its site says most companies are fully live within 2 to 4 weeks.
 
 **Can I switch from Bayzat to FlexDays?**
 
@@ -4719,7 +6119,7 @@ Side by side
 | Payroll | Not included. FlexDays focuses on leave and time | Included in all plans |
 | Time and attendance | Timesheets and a one-tap time tracker included, with clock in and out | Fingerprint devices, time kiosks, geofencing and shifts |
 | How you start | Sign up yourself in about 5 minutes; optional free 15-minute setup call | Sign up yourself and start a 14-day trial |
-| Languages and apps | English and Arabic with right-to-left layout; Android app and web portal, iOS coming soon | Arabic and English; several apps, including an employee attendance and self-service app |
+| Languages and apps | English and Arabic with right-to-left layout; iOS and Android apps and a web portal | Arabic and English; several apps, including an employee attendance and self-service app |
 | Best known for | Simple, affordable leave and time for any size | All-in-one ERP for accounting and sales, with e-invoicing |
 
 Cost
@@ -4778,7 +6178,7 @@ No. FlexDays is focused on leave, timesheets, time tracking, approvals and compa
 
 **Which is faster to set up?**
 
-FlexDays is self-serve: sign up and follow a guided checklist to be live in under 5 minutes, with Excel import for employees and leave balances. If you'd like a hand, you can request a free 15-minute setup call in English or Arabic. Daftra is also self-serve with a 14-day trial, and because it covers your whole business, setup usually involves more than HR.
+FlexDays is self-serve: sign up and follow a guided checklist to be live in under 5 minutes, with Excel import for employees and leave balances on any day of the year. If you'd like a hand, you can request a free 15-minute setup call in English or Arabic. Daftra is also self-serve with a 14-day trial, and because it covers your whole business, setup usually involves more than HR.
 
 **Can I switch from Daftra to FlexDays?**
 
@@ -4888,7 +6288,7 @@ An Employees tab with automatic Days Taken and Remaining balances, a Leave Log w
 
 **What if I outgrow the spreadsheet?**
 
-That's exactly what FlexDays is for. It automates leave, timesheets, approvals, and onboarding in one app. Your first 10 employees are free, and it scales to any size. You can upload the balances from your spreadsheet straight into it, so nobody starts from zero.
+That's exactly what FlexDays is for. It automates leave, timesheets, approvals, and onboarding in one app. Your first 10 employees are free, and it scales to any size. You can upload the balances from your spreadsheet straight into it on any day of the year, so nobody starts from zero and you don't wait for a new leave year.
 
 
 ---
@@ -4951,7 +6351,7 @@ In FlexDays
 - **Approvals without chasing.** Approval chains with one or more levels, set up by HR without IT. Managers approve from a push notification or the web.
 - **See who's out.** A shared team calendar shows time off, public holidays and company events in one place.
 - **Time tracking included.** A one-tap timer or clock in and out, with hours and time off together in the same timesheet.
-- **Set up in about 5 minutes.** A guided checklist sets up your company, and you can import employees and their current PTO balances from Excel.
+- **Set up in about 5 minutes.** A guided checklist sets up your company, and you can import employees and their current PTO balances from Excel on any day of the year, so you can switch mid-year.
 
 #### What FlexDays doesn't do
 
@@ -4999,17 +6399,21 @@ Yes. Carry-over rules move unused days into the next year, so balances are right
 
 **Can employees request time off from their phone?**
 
-Yes, from the FlexDays Android app on Google Play or from the web portal in any browser, including on an iPhone. The iOS app is coming soon to the App Store.
+Yes, from the FlexDays app on the App Store or Google Play, or from the web portal in any browser.
 
 **Can we import our current PTO balances?**
 
-Yes. Import your employees from Excel, then upload each person's remaining balance per time-off type with the balance template. FlexDays previews every change before applying it.
+Yes, on any day of the year, so there's no need to wait for a new PTO year. Import your employees from Excel, then upload each person's remaining balance per time-off type with the balance template. FlexDays previews every change before applying it.
+
+**Can we switch to FlexDays in the middle of the year?**
+
+Yes, on any day of the year. You don't need to wait for a new leave year: download the balance template, enter the days each person has left today for each leave type, and upload it. FlexDays previews every change before applying it, nothing changes if any row has a mistake, and an empty cell keeps that balance as it is. From then on, balances update with every approval, and you can run the import again later to correct any balance.
 
 **Do US employers have to offer paid time off?**
 
 Not under federal law. The US Department of Labor says the Fair Labor Standards Act doesn't require pay for time not worked, such as vacations, sick leave or holidays, and that these benefits are a matter of agreement between employer and employee. State laws can add rules, so check your state before writing your policy.
 
-FlexDays vs Timetastic FlexDays vs Vacation Tracker FlexDays vs BambooHR FlexDays vs Clockify Free PTO tracker spreadsheet Best free leave management apps Leave management software US federal holidays 2027 Time tracking software FlexDays vs Connecteam FlexDays vs Zoho People
+Best free PTO trackers (2027) Best free leave management apps FlexDays vs Timetastic FlexDays vs Vacation Tracker FlexDays vs BambooHR FlexDays vs Clockify Free PTO tracker spreadsheet Best free leave management apps Leave management software US federal holidays 2027 Time tracking software FlexDays vs Connecteam FlexDays vs Zoho People
 
 Live now
 

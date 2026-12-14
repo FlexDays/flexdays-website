@@ -11,7 +11,7 @@ const BASE = 'https://www.flexdays.app';
 const pages = [
   '', 'leave-management-software', 'timesheet-software', 'time-tracking-software', 'announcements-and-events',
   'free-hr-software-for-small-teams', 'hr-software-growing-companies', 'hr-software-mena', 'hr-software-southeast-asia', 'leave-management-software-saudi-arabia',
-  'best-free-leave-management-apps', 'flexdays-vs-connecteam', 'flexdays-vs-zoho-people', 'flexdays-vs-timetastic', 'flexdays-vs-vacation-tracker', 'flexdays-vs-bamboohr', 'flexdays-vs-clockify',
+  'best-free-leave-management-apps', 'best-hr-software-small-business', 'best-time-tracking-software', 'best-free-time-tracking-apps', 'best-timesheet-software', 'best-time-and-attendance-software', 'best-free-pto-tracker', 'flexdays-vs-connecteam', 'flexdays-vs-zoho-people', 'flexdays-vs-timetastic', 'flexdays-vs-vacation-tracker', 'flexdays-vs-bamboohr', 'flexdays-vs-clockify',
   'flexdays-vs-jisr', 'flexdays-vs-zenhr', 'flexdays-vs-bayzat', 'flexdays-vs-daftra',
   'free-leave-tracker', 'pto-tracker', 'security', 'refund-policy',
   'blog/us-federal-holidays-2027', 'blog/uae-public-holidays-2027', 'blog/saudi-arabia-public-holidays-2027',
