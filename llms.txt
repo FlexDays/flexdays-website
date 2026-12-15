@@ -87,6 +87,7 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 - [HR software for the Middle East & North Africa](https://www.flexdays.app/hr-software-mena): FlexDays for MENA teams, with local work weeks and holidays
 - [Leave management software for Saudi Arabia](https://www.flexdays.app/leave-management-software-saudi-arabia): every leave type in the Saudi Labor Law (annual 21/30 days, sick, 12-week maternity, paternity, Hajj, Ramadan hours) and how to run them in FlexDays; Arabic version: [برنامج إدارة الإجازات في السعودية](https://www.flexdays.app/ar/leave-management-software-saudi-arabia)
 - [Free PTO tracker for small teams](https://www.flexdays.app/pto-tracker): FlexDays as a free PTO tracker app for US teams (free for 10 employees, then $2 per employee per month), a PTO spreadsheet vs app comparison, and US PTO basics from the US Department of Labor
+- [Free staff holiday tracker for UK teams](https://www.flexdays.app/staff-holiday-tracker): FlexDays as a free annual leave tracker for UK teams (free for 10 employees, then $2 per employee per month), with UK entitlement by days worked, bank holiday rules and the holiday record-keeping duty, from GOV.UK and Acas
 - [Free employee leave and PTO tracker spreadsheet](https://www.flexdays.app/free-leave-tracker): a free Excel and Google Sheets leave tracker template
 - [Refund policy](https://www.flexdays.app/refund-policy): 14-day refunds, cancel anytime
 - [Privacy policy](https://www.flexdays.app/privacy-policy): what FlexDays collects across the website, web portal and apps, who processes it, and your rights
@@ -117,6 +118,7 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 ## Blog: public holidays 2027
 
 - [US federal holidays 2027](https://www.flexdays.app/blog/us-federal-holidays-2027): all US federal holidays with observed days off and HR rules
+- [UK bank holidays 2027](https://www.flexdays.app/blog/uk-bank-holidays-2027): official GOV.UK dates for England and Wales, Scotland and Northern Ireland, substitute days, and the best days to book off
 - [Malaysia public holidays 2027](https://www.flexdays.app/blog/malaysia-public-holidays-2027): national and state holidays, replacement days and compulsory holidays
 - [Singapore public holidays 2027](https://www.flexdays.app/blog/singapore-public-holidays-2027): the official MOM list with pay rules
 - [Philippines holidays 2027](https://www.flexdays.app/blog/philippines-holidays-2027): regular holidays and special non-working days under Proclamation No. 1427

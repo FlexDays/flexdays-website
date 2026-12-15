@@ -3714,7 +3714,7 @@ You can, and we offer a free leave tracker spreadsheet. Spreadsheets work for a 
 
 If you need more than a free plan: Timetastic from $1.50 per user per month, Vacation Tracker from $1.83 per user per month billed yearly ($550 a year minimum) with Slack and Teams built in, and BambooHR if you want a full HR system (a flat $250 a month for 25 employees or fewer on Core). FlexDays costs $2 per employee per month only beyond your first 10, with timesheets and time tracking included.
 
-Best HR software for small businesses Best time tracking software Best free time clock apps Best timesheet software Best time and attendance software Best free PTO trackers Free PTO tracker FlexDays vs Timetastic FlexDays vs Vacation Tracker FlexDays vs BambooHR FlexDays vs Clockify FlexDays vs Connecteam FlexDays vs Zoho People Free leave tracker spreadsheet Leave management software FlexDays vs Jisr FlexDays vs ZenHR FlexDays vs Bayzat FlexDays vs Daftra
+Free staff holiday tracker (UK) Best HR software for small businesses Best time tracking software Best free time clock apps Best timesheet software Best time and attendance software Best free PTO trackers Free PTO tracker FlexDays vs Timetastic FlexDays vs Vacation Tracker FlexDays vs BambooHR FlexDays vs Clockify FlexDays vs Connecteam FlexDays vs Zoho People Free leave tracker spreadsheet Leave management software FlexDays vs Jisr FlexDays vs ZenHR FlexDays vs Bayzat FlexDays vs Daftra
 
 Live now
 
@@ -5301,7 +5301,7 @@ Side by side
 | Leave tracking | Custom leave types with their own balances, half days, carry-over, multi-level approvals | Leave types, allowances, approvals and annual booking limits; leave accruals listed on its pricing page |
 | Time tracking and timesheets | Included: one-tap timer, clock in and out, timesheets with leave built in | A separate product, Rota & Time Clock, at $5.50 per user/month |
 | Public holidays | Public holidays applied automatically by country and location | Not described on its pricing page |
-| Apps | Android app and web portal; iPhone app coming soon (use the web portal until then) | iPhone and Android apps; Google, Outlook and Apple calendar sync |
+| Apps | iPhone and Android apps, plus a full web portal | iPhone and Android apps; Google, Outlook and Apple calendar sync |
 | Integrations | None with chat tools; Excel and CSV export | Lists Slack, Microsoft Teams, Google Workspace, Sage 50 and QuickBooks |
 | Payroll | Not included; export time off and timesheets to Excel or CSV | Payroll data export |
 
@@ -5336,7 +5336,6 @@ Verdict
 #### Consider Timetastic only if…
 
 - you only need leave tracking for 40 or more people, where Business at $1.50 per user costs less
-- your team needs a native iPhone app today
 - you want leave inside Slack, Microsoft Teams or Google Workspace
 
 Try FlexDays free
@@ -5362,13 +5361,13 @@ Not in its leave plans. Clocking in and out and timesheets come with Rota & Time
 
 **Which has better mobile apps?**
 
-Timetastic has native iPhone and Android apps. FlexDays has an Android app and a full web portal that works in any phone browser; its iPhone app is coming soon.
+Both have native iPhone and Android apps. The FlexDays app covers leave, timesheets and time tracking, in English and Arabic, and stays in sync with a full web portal.
 
 **Can I switch from Timetastic to FlexDays?**
 
 Yes. Import your employees into FlexDays from Excel, then upload each person's remaining balance per leave type with the balance template. FlexDays previews every change before applying it.
 
-Free PTO tracker FlexDays vs Vacation Tracker FlexDays vs BambooHR FlexDays vs Clockify Best free leave management apps FlexDays vs Connecteam FlexDays vs Zoho People
+Free staff holiday tracker (UK) Free PTO tracker FlexDays vs Vacation Tracker FlexDays vs BambooHR FlexDays vs Clockify Best free leave management apps FlexDays vs Connecteam FlexDays vs Zoho People
 
 Live now
 
@@ -5426,7 +5425,7 @@ Side by side
 | Leave tracking | Custom leave types with their own balances, half days, carry-over, multi-level approvals | Custom leave types, carry-over and negative balances; accruals, TOIL, hourly leave and multi-level approvals on Complete |
 | Time tracking and timesheets | Included: one-tap timer, clock in and out, timesheets with leave built in | Not offered; it tracks leave, not working hours |
 | Public holidays | Public holidays applied automatically by country and location | Loaded for each location, down to state or province |
-| Apps | Android app and web portal; iPhone app coming soon (use the web portal until then) | iOS and Android apps |
+| Apps | iPhone and Android apps, plus a full web portal | iOS and Android apps |
 | Integrations | None with chat tools; Excel and CSV export | Slack, Microsoft Teams, Google Workspace, ADP Workforce Now, Zapier and an API |
 
 Cost
@@ -5461,7 +5460,6 @@ Verdict
 
 - your team requests and approves leave inside Slack, Microsoft Teams or Google Workspace
 - you need hourly leave, accruals or TOIL
-- your team needs a native iPhone app today
 
 Try FlexDays free
 
@@ -5482,7 +5480,7 @@ No. It offers a 14-day free trial of every feature with no credit card, then Cor
 
 **Does Vacation Tracker work with Slack and Microsoft Teams?**
 
-Yes. Vacation Tracker lets your team request and approve leave inside Slack, Microsoft Teams and Google Workspace, on both plans. FlexDays works through its Android app and web portal instead.
+Yes. Vacation Tracker lets your team request and approve leave inside Slack, Microsoft Teams and Google Workspace, on both plans. FlexDays works through its iPhone and Android apps and web portal instead.
 
 **Can Vacation Tracker track working hours?**
 
@@ -5672,7 +5670,7 @@ Side by side
 | Leave tracking | Custom leave types with their own balances, half days, carry-over, multi-level approvals | Standard and up: time-off policies and holidays, requests and approvals, remaining balances |
 | Time tracking | Included: one-tap timer, clock in and out, timesheets with leave built in | Its core strength: timer, timesheets, kiosk, billable rates, reports |
 | Invoicing and projects | Projects and time reports; no invoicing | Invoicing on Standard; budgets, expenses and profit on Pro |
-| Apps | Android app and web portal; iPhone app coming soon (use the web portal until then) | Mobile and desktop apps on every plan, including the free plan |
+| Apps | iPhone and Android apps, plus a full web portal | Mobile and desktop apps on every plan, including the free plan |
 | Language | English and Arabic with right-to-left layout | Not compared here |
 
 Cost
@@ -5732,7 +5730,7 @@ For tracking hours, yes: FlexDays has a one-tap timer, clock in and out, project
 
 **Does FlexDays have an iPhone app like Clockify?**
 
-Not yet. FlexDays has an Android app and a full web portal that works in any phone browser, and its iPhone app is coming soon. Clockify has mobile and desktop apps.
+Yes. FlexDays is on the App Store and Google Play, with a full web portal alongside. Clockify has mobile and desktop apps.
 
 **Can I switch from Clockify to FlexDays?**
 
@@ -6210,7 +6208,7 @@ Free Excel / Google Sheets template
 ## Free employee
 leave tracker.
 
-A clean spreadsheet to track staff leave, vacation and PTO for small teams, with balances that calculate themselves, dropdowns to avoid typos, and a live team summary. Free to download, no strings.
+A clean spreadsheet to track annual leave, staff holiday, vacation and PTO for small teams, with balances that calculate themselves, dropdowns to avoid typos, and a live team summary. Free to download, no strings.
 
 #### Get your free copy
 
@@ -6270,7 +6268,7 @@ Yours to keep and share. No watermark, no locked cells, no catch.
 A tracker is a great start, but spreadsheets break as you grow. FlexDays does all of this automatically: leave requests, approvals, balances, timesheets, and onboarding in one simple app. Moving over is one upload: your team's current balances come with you. Your first 10 employees are free, and it scales with you.
 
 Try FlexDays free →
-Tracking PTO for a US team? See the free PTO tracker app for small teams.
+Tracking PTO for a US team? See the free PTO tracker app for small teams. In the UK? See the free staff holiday tracker.
 
 ### Questions
 
@@ -6304,11 +6302,11 @@ PTO tracker
 
 Track vacation, sick days and other paid time off without a spreadsheet. Employees request time off from their phone, managers approve in one tap, and every balance stays right.
 
-Updated 14 December 2026. US law notes are taken from the US Department of Labor. This page is a guide, not legal advice.
+Updated December 15, 2026. US law notes are taken from the US Department of Labor. This page is a guide, not legal advice.
 
 ### Short answer
 
-FlexDays is a **free PTO tracker for teams of up to 10 employees**, with no time limit and no credit card. Above 10, it costs **$2 per employee per month**, and only for employees beyond the first 10. Employees request time off from the Android app or the web, managers approve in one tap, and PTO balances update automatically after every approval.
+FlexDays is a **free PTO tracker for teams of up to 10 employees**, with no time limit and no credit card. Above 10, it costs **$2 per employee per month**, and only for employees beyond the first 10. Employees request time off from the iPhone or Android app or the web, managers approve in one tap, and PTO balances update automatically after every approval.
 
 Side by side
 
@@ -6316,7 +6314,7 @@ Side by side
 
 | What you need | In a spreadsheet | In FlexDays |
 | --- | --- | --- |
-| Requesting time off | An email, a chat message or a word in the hallway | A request from the Android app or the web in a few taps |
+| Requesting time off | An email, a chat message or a word in the hallway | A request from the iPhone or Android app or the web in a few taps |
 | Approvals | Chasing managers for a reply | One or more approvers, one-tap approval and push notifications |
 | PTO balances | Formulas that drift and break | Update automatically after every approval |
 | Vacation, sick and personal days | A tab or column per type | Custom time-off types, each with its own balance |
@@ -6356,7 +6354,6 @@ In FlexDays
 #### What FlexDays doesn't do
 
 - It doesn't run payroll or connect to US payroll providers. Export time off and timesheets to Excel or CSV for whoever runs payroll.
-- There's no iPhone app yet; it's coming soon. Until then, iPhone users can use the full web portal in their phone's browser.
 - It doesn't check your policy against state law. Set your allowances, types and rollover rules to match the policy you've written.
 
 Pricing
@@ -6413,7 +6410,151 @@ Yes, on any day of the year. You don't need to wait for a new leave year: downlo
 
 Not under federal law. The US Department of Labor says the Fair Labor Standards Act doesn't require pay for time not worked, such as vacations, sick leave or holidays, and that these benefits are a matter of agreement between employer and employee. State laws can add rules, so check your state before writing your policy.
 
-Best free PTO trackers (2027) Best free leave management apps FlexDays vs Timetastic FlexDays vs Vacation Tracker FlexDays vs BambooHR FlexDays vs Clockify Free PTO tracker spreadsheet Best free leave management apps Leave management software US federal holidays 2027 Time tracking software FlexDays vs Connecteam FlexDays vs Zoho People
+Free staff holiday tracker (UK) Best free PTO trackers (2027) Best free leave management apps FlexDays vs Timetastic FlexDays vs Vacation Tracker FlexDays vs BambooHR FlexDays vs Clockify Free PTO tracker spreadsheet Leave management software US federal holidays 2027 Time tracking software FlexDays vs Connecteam FlexDays vs Zoho People
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+Built by two founders who were tired of overpriced, bloated HR tools. FlexDays is our answer: simple, affordable HR that just works.
+
+
+---
+
+# Free Staff Holiday Tracker for UK Small Teams | FlexDays
+
+Source: https://www.flexdays.app/staff-holiday-tracker
+Last updated: 2026-12-15
+
+Staff holiday tracker
+
+## Free staff holiday tracker for UK small teams
+
+Track annual leave without a spreadsheet. Your team books holiday from their phone, managers approve in one tap, and everyone can see how many days they have left.
+
+Updated 15 December 2026. UK rules are taken from GOV.UK and Acas. This page is a guide, not legal advice.
+
+### Short answer
+
+FlexDays is a **free staff holiday tracker for teams of up to 10 employees**, with no time limit and no credit card. Above 10, it costs **$2 per employee per month**, and only for employees beyond the first 10. It replaces the holiday spreadsheet, the wall planner and the email requests with one app on iPhone, Android and the web.
+
+Start free, no credit card
+
+Side by side
+
+### Holiday spreadsheet vs. a staff holiday app
+
+| What you need | In a spreadsheet | In FlexDays |
+| --- | --- | --- |
+| Booking holiday | An email, a message or a paper form | A request from the iPhone or Android app or the web |
+| Approvals | Chasing a manager for a reply | One or more approvers, one-tap approval and push notifications |
+| Days left | Someone has to look it up | Always visible to the employee, and updated after every approval |
+| Who's off this week | Hidden in tabs or on the wall planner | A shared team calendar |
+| Bank holidays | Typed in again every year | Public holidays set by country and location |
+| Half days | Easy to miscount | Supported in requests and balances |
+| Carry-over | Worked out by hand each year | Carry-over rules move unused days into the next year |
+| Timesheets | A separate file | Hours and holiday in one timesheet |
+
+Not ready for an app? Use our free annual leave tracker spreadsheet, then upload your balances to FlexDays when you outgrow it.
+
+UK entitlement
+
+### How much annual leave to give in the UK
+
+Almost all workers are entitled to 5.6 weeks of paid holiday a year. For regular hours, multiply the days worked each week by 5.6. These are the legal minimums, and they can include bank holidays.
+
+| Days worked per week | Minimum paid holiday a year |
+| --- | --- |
+| 6 days | 28 days (the statutory cap) |
+| 5 days | 28 days |
+| 4 days | 22.4 days |
+| 3 days | 16.8 days |
+| 2 days | 11.2 days |
+| 1 day | 5.6 days |
+
+Source: GOV.UK holiday entitlement. Staff with irregular hours, or who work only part of the year, build up holiday from the hours they work. Use the GOV.UK holiday calculator for them.
+
+UK rules
+
+### UK holiday rules to settle before you track anything
+
+- **Holiday records are now a legal duty.** From 6 April 2026, employers must record holiday taken, holiday carried over, holiday pay and payments in lieu, and keep the records for at least 6 years. Any reasonable format is fine, including an online system or a spreadsheet, says Acas.
+- **Decide if bank holidays are included.** "28 days including bank holidays" and "28 days plus bank holidays" are very different offers. England and Wales have 8 bank holidays in 2027, so the first leaves 20 days to book. See the UK bank holidays for 2027.
+- **Set your leave year.** Many teams use January to December. Tell each new starter the dates when they join, and give them a share of the allowance if they start part way through.
+- **Agree the notice period.** Unless the contract says otherwise, staff give notice of at least twice the length of the leave, plus 1 day. That means 3 days' notice for 1 day off.
+- **Know when you can say no.** You can refuse a request if you give as much notice as the leave requested, plus 1 day. You can't stop someone taking their holiday altogether.
+
+In FlexDays
+
+### How holiday tracking works in FlexDays
+
+#### What you get
+
+- **A separate balance for each type of leave.** Keep annual leave, sick leave and any custom type apart, each with its own yearly allowance.
+- **Approvals that fit your team.** One approver or a chain, set up without IT.
+- **A clear view of clashes.** The team calendar shows who is already off before you approve the next request.
+- **Leave reports you can export.** Download leave and time reports to Excel or CSV for your records or your payroll provider.
+- **Time tracking included.** A timer or clock in and out, in the same app and at no extra cost.
+
+#### What FlexDays doesn't do
+
+- It doesn't work out statutory entitlement. You set each allowance to match your contracts.
+- It doesn't build up holiday from hours worked, which irregular-hours staff need.
+- It doesn't run payroll or record holiday pay. Keep those records in your payroll system.
+
+Pricing
+
+### What the staff holiday tracker costs
+
+| Team size | FlexDays per month |
+| --- | --- |
+| Up to 10 employees | Free, no time limit |
+| 25 employees | $30 |
+| 50 employees | $80 |
+| 100 employees | $180 |
+
+Prices are in US dollars, excluding VAT. Only employees beyond 10 are charged, at $2 each per month. Every company gets its first 30 days free at any size. No setup fees, no annual contract, cancel anytime, 14-day refunds.
+
+Start tracking holiday free
+
+- GOV.UK: Holiday entitlement
+- Acas: Keeping holiday records
+- GOV.UK: UK bank holidays
+
+FAQ
+
+### Questions, answered.
+
+**Is there a free staff holiday tracker for small businesses?**
+
+Yes. FlexDays is free for your first 10 employees, with no time limit and no credit card. Above 10, you pay $2 per employee per month, only for employees beyond the first 10. If you only want a spreadsheet, we also have a free leave tracker for Excel and Google Sheets.
+
+**How much annual leave do UK employees get?**
+
+Almost all workers are legally entitled to 5.6 weeks of paid holiday a year. For someone who works 5 days a week, that is at least 28 days. Statutory entitlement is capped at 28 days, even for people who work 6 days a week, but you can offer more.
+
+**Do bank holidays count as annual leave in the UK?**
+
+They can. Bank holidays do not have to be given as paid leave, and an employer can choose to include them in the 5.6 weeks. Say clearly in the contract whether the allowance includes bank holidays or is on top of them.
+
+**Do UK employers have to keep holiday records?**
+
+Yes. From 6 April 2026, employers must keep records of annual leave and holiday pay for at least 6 years, according to Acas. The records cover holiday taken, holiday carried over, holiday pay and any payments in lieu of holiday.
+
+**How do I work out part-time holiday entitlement?**
+
+For regular hours, multiply the days worked per week by 5.6. Someone who works 3 days a week gets at least 16.8 days a year. People with irregular hours or who work part of the year build up holiday from the hours they work, so use the GOV.UK calculator for them.
+
+**Can we start using FlexDays in the middle of our leave year?**
+
+Yes, on any day of the year. Import your team from Excel, then upload the days each person has left today. FlexDays shows a preview of every change before it applies anything.
+
+UK bank holidays 2027 Free leave tracker spreadsheet FlexDays vs Timetastic Best free leave management apps Leave management software Free HR software for small teams Timesheet software
 
 Live now
 
@@ -6589,7 +6730,7 @@ Questions about billing or refunds: support@beanvoid.com.
 # US Federal Holidays 2027: All 11 Dates and Observed Days
 
 Source: https://www.flexdays.app/blog/us-federal-holidays-2027
-Last updated: 2026-10-09
+Last updated: 2026-12-15
 
 Home › Blog › US public holidays 2027
 
@@ -6600,7 +6741,7 @@ the complete list.
 
 Every US federal holiday in 2027 with the exact day off, including the four holidays that land on a weekend and move to a Friday or Monday.
 
-By the FlexDays team · Last updated 9 October 2026
+By the FlexDays team · Last updated December 15, 2026
 
 Planning PTO around these dates? FlexDays applies US public holidays to your team's PTO balances and timesheets automatically. See the free PTO tracker or start free.
 
@@ -6610,24 +6751,24 @@ Planning PTO around these dates? FlexDays applies US public holidays to your tea
 
 **12**holidays on a working day
 
-### US public holidays 2027: full list
+### Federal holidays 2027: full list
 
-Here's every public holiday day off in United States in 2027, with the day of the week so you can plan rosters and leave ahead of time.
+Here's every federal holiday day off in the United States in 2027, with the day of the week so you can plan schedules and PTO ahead of time.
 
 | Date | Day | Holiday | Status |
 | --- | --- | --- | --- |
-| 1 Jan | Fri | New Year's Day Confirmed | Confirmed |
-| 18 Jan | Mon | Birthday of Martin Luther King, Jr. Third Monday of January Confirmed | Confirmed |
-| 15 Feb | Mon | Washington's Birthday (Presidents' Day) Third Monday of February Confirmed | Confirmed |
-| 31 May | Mon | Memorial Day Last Monday of May Confirmed | Confirmed |
-| 18 Jun | Fri | Juneteenth National Independence Day June 19 is a Saturday, so Friday is the day off Observed day | Observed day |
-| 5 Jul | Mon | Independence Day July 4 is a Sunday, so Monday is the day off Observed day | Observed day |
-| 6 Sep | Mon | Labor Day First Monday of September Confirmed | Confirmed |
-| 11 Oct | Mon | Columbus Day / Indigenous Peoples' Day Second Monday of October. Many states and cities call it Indigenous Peoples' Day Confirmed | Confirmed |
-| 11 Nov | Thu | Veterans Day Confirmed | Confirmed |
-| 25 Nov | Thu | Thanksgiving Day Fourth Thursday of November. Many employers also give Friday off Confirmed | Confirmed |
-| 24 Dec | Fri | Christmas Day December 25 is a Saturday, so Friday is the day off Observed day | Observed day |
-| 31 Dec | Fri | New Year's Day 2028 January 1, 2028 is a Saturday, so most federal employees get Friday, December 31 off Observed day | Observed day |
+| Jan 1 | Fri | New Year's Day Confirmed | Confirmed |
+| Jan 18 | Mon | Birthday of Martin Luther King, Jr. Third Monday of January Confirmed | Confirmed |
+| Feb 15 | Mon | Washington's Birthday (Presidents' Day) Third Monday of February Confirmed | Confirmed |
+| May 31 | Mon | Memorial Day Last Monday of May Confirmed | Confirmed |
+| Jun 18 | Fri | Juneteenth National Independence Day June 19 is a Saturday, so Friday is the day off Observed day | Observed day |
+| Jul 5 | Mon | Independence Day July 4 is a Sunday, so Monday is the day off Observed day | Observed day |
+| Sep 6 | Mon | Labor Day First Monday of September Confirmed | Confirmed |
+| Oct 11 | Mon | Columbus Day / Indigenous Peoples' Day Second Monday of October. Many states and cities call it Indigenous Peoples' Day Confirmed | Confirmed |
+| Nov 11 | Thu | Veterans Day Confirmed | Confirmed |
+| Nov 25 | Thu | Thanksgiving Day Fourth Thursday of November. Many employers also give Friday off Confirmed | Confirmed |
+| Dec 24 | Fri | Christmas Day December 25 is a Saturday, so Friday is the day off Observed day | Observed day |
+| Dec 31 | Fri | New Year's Day 2028 January 1, 2028 is a Saturday, so most federal employees get Friday, December 31 off Observed day | Observed day |
 
 These are the federal holidays set by US law (5 U.S.C. 6103) and published by the Office of Personnel Management.
 
@@ -6635,37 +6776,37 @@ These are the federal holidays set by US law (5 U.S.C. 6103) and published by th
 
 Start free
 
-### Long weekends in US in 2027
+### Long weekends in the US in 2027
 
 With a Saturday & Sunday weekend, these holidays create breaks of three days or more. They're the busiest times for leave requests, so it pays to plan cover early.
 
-**Fri 1 – Sun 3 Jan**3 days New Year's Day
+**Fri, Jan 1 – Sun, Jan 3**3 days New Year's Day
 
-**Sat 16 – Mon 18 Jan**3 days Birthday of Martin Luther King, Jr.
+**Sat, Jan 16 – Mon, Jan 18**3 days Birthday of Martin Luther King, Jr.
 
-**Sat 13 – Mon 15 Feb**3 days Washington's Birthday
+**Sat, Feb 13 – Mon, Feb 15**3 days Washington's Birthday
 
-**Sat 29 – Mon 31 May**3 days Memorial Day
+**Sat, May 29 – Mon, May 31**3 days Memorial Day
 
-**Fri 18 – Sun 20 Jun**3 days Juneteenth National Independence Day
+**Fri, Jun 18 – Sun, Jun 20**3 days Juneteenth National Independence Day
 
-**Sat 3 – Mon 5 Jul**3 days Independence Day
+**Sat, Jul 3 – Mon, Jul 5**3 days Independence Day
 
-**Sat 4 – Mon 6 Sep**3 days Labor Day
+**Sat, Sep 4 – Mon, Sep 6**3 days Labor Day
 
-**Sat 9 – Mon 11 Oct**3 days Columbus Day / Indigenous Peoples' Day
+**Sat, Oct 9 – Mon, Oct 11**3 days Columbus Day / Indigenous Peoples' Day
 
-**Fri 24 – Sun 26 Dec**3 days Christmas Day
+**Fri, Dec 24 – Sun, Dec 26**3 days Christmas Day
 
-**Fri 31 Dec – Sun 2 Jan**3 days New Year's Day 2028
+**Fri, Dec 31 – Sun, Jan 2**3 days New Year's Day 2028
 
 📋 **Track these US holidays for your team.** Get our free leave tracker with automatic balances.
 
 Get the free tracker
 
-Managing leave for a whole team? FlexDays is leave management software with a mobile leave tracker app, and it's free HR software for small teams of up to 10 employees.
+Managing time off for a whole team? FlexDays is a free PTO tracker for up to 10 employees, with time tracking in the same app. Comparing options? See the best free PTO trackers, or FlexDays next to BambooHR and Vacation Tracker.
 
-### What HR teams in US should know
+### What US employers should know
 
 #### Federal holidays aren't mandatory for private employers
 
@@ -6723,6 +6864,180 @@ Get started free → See how it works
 
 ### Public holidays 2027 in other countries
 
+🇬🇧 UK bank holidays 2027All four nations, with days to book off
+🇲🇾 Malaysia public holidays 2027Full list, long weekends & HR rules
+🇸🇬 Singapore public holidays 2027Full list, long weekends & HR rules
+🇵🇭 Philippines public holidays 2027Full list, long weekends & HR rules
+🇨🇳 China public holidays 2027Full list, long weekends & HR rules
+🇸🇦 Saudi Arabia public holidays 2027Full list, long weekends & HR rules
+🇦🇪 UAE public holidays 2027Full list, long weekends & HR rules
+🇪🇬 Egypt public holidays 2027Full list, long weekends & HR rules
+🇶🇦 Qatar public holidays 2027Full list, long weekends & HR rules
+🇰🇼 Kuwait public holidays 2027Full list, long weekends & HR rules
+🇮🇩 Indonesia public holidays 2027Full list, long weekends & HR rules
+🇮🇳 India public holidays 2027Full list, long weekends & HR rules
+🇻🇳 Vietnam public holidays 2027Full list, long weekends & HR rules
+
+
+---
+
+# UK Bank Holidays 2027: England, Scotland, Wales & NI Dates
+
+Source: https://www.flexdays.app/blog/uk-bank-holidays-2027
+Last updated: 2026-12-15
+
+Home › Blog › UK bank holidays 2027
+
+🇬🇧 Bank holidays 2027
+
+## UK bank holidays 2027:
+dates for all four nations.
+
+Every 2027 bank holiday in England, Wales, Scotland and Northern Ireland, plus the best days to book off for a longer break.
+
+By the FlexDays team · Last updated 15 December 2026 · Dates from GOV.UK
+
+Planning annual leave around these dates? See the free staff holiday tracker or start free.
+
+**8**bank holidays in England & Wales
+
+**9**bank holidays in Scotland
+
+**10**bank holidays in Northern Ireland
+
+### England and Wales bank holidays 2027
+
+| Date | Day | Bank holiday | Status |
+| --- | --- | --- | --- |
+| 1 Jan | Fri | New Year's Day Confirmed | Confirmed |
+| 26 Mar | Fri | Good Friday Confirmed | Confirmed |
+| 29 Mar | Mon | Easter Monday Confirmed | Confirmed |
+| 3 May | Mon | Early May bank holiday Confirmed | Confirmed |
+| 31 May | Mon | Spring bank holiday Confirmed | Confirmed |
+| 30 Aug | Mon | Summer bank holiday Confirmed | Confirmed |
+| 27 Dec | Mon | Christmas Day 25 December is a Saturday Substitute day | Substitute day |
+| 28 Dec | Tue | Boxing Day 26 December is a Sunday Substitute day | Substitute day |
+
+### Scotland bank holidays 2027
+
+Scotland has an extra day after New Year and St Andrew's Day, and its summer bank holiday is at the start of August. Easter Monday isn't a bank holiday.
+
+| Date | Day | Bank holiday | Status |
+| --- | --- | --- | --- |
+| 1 Jan | Fri | New Year's Day Confirmed | Confirmed |
+| 4 Jan | Mon | 2nd January 2 January is a Saturday Substitute day | Substitute day |
+| 26 Mar | Fri | Good Friday Confirmed | Confirmed |
+| 3 May | Mon | Early May bank holiday Confirmed | Confirmed |
+| 31 May | Mon | Spring bank holiday Confirmed | Confirmed |
+| 2 Aug | Mon | Summer bank holiday Confirmed | Confirmed |
+| 30 Nov | Tue | St Andrew's Day Confirmed | Confirmed |
+| 27 Dec | Mon | Christmas Day 25 December is a Saturday Substitute day | Substitute day |
+| 28 Dec | Tue | Boxing Day 26 December is a Sunday Substitute day | Substitute day |
+
+### Northern Ireland bank holidays 2027
+
+Northern Ireland has the same 8 days as England and Wales, plus St Patrick's Day and the Battle of the Boyne.
+
+| Date | Day | Bank holiday | Status |
+| --- | --- | --- | --- |
+| 1 Jan | Fri | New Year's Day Confirmed | Confirmed |
+| 17 Mar | Wed | St Patrick's Day Confirmed | Confirmed |
+| 26 Mar | Fri | Good Friday Confirmed | Confirmed |
+| 29 Mar | Mon | Easter Monday Confirmed | Confirmed |
+| 3 May | Mon | Early May bank holiday Confirmed | Confirmed |
+| 31 May | Mon | Spring bank holiday Confirmed | Confirmed |
+| 12 Jul | Mon | Battle of the Boyne (Orangemen's Day) Confirmed | Confirmed |
+| 30 Aug | Mon | Summer bank holiday Confirmed | Confirmed |
+| 27 Dec | Mon | Christmas Day 25 December is a Saturday Substitute day | Substitute day |
+| 28 Dec | Tue | Boxing Day 26 December is a Sunday Substitute day | Substitute day |
+
+Dates come from the official GOV.UK bank holidays list. When a bank holiday falls on a weekend, a weekday becomes the substitute day, usually the following Monday.
+
+🗓️ **Keep bank holidays and annual leave in one calendar.** Your team books holiday from their phone and balances update themselves. Free for your first 10 employees.
+
+Start free
+
+### How to get more time off in 2027
+
+If you work Monday to Friday, book these days around the England and Wales bank holidays.
+
+**Tue 30 Mar – Fri 2 Apr**10 days off Book 4 days after Easter: off from Fri 26 Mar to Sun 4 Apr
+
+**Tue 4 – Fri 7 May**9 days off Book 4 days: off from Sat 1 to Sun 9 May
+
+**Tue 1 – Fri 4 Jun**9 days off Book 4 days: off from Sat 29 May to Sun 6 Jun
+
+**Tue 31 Aug – Fri 3 Sep**9 days off Book 4 days: off from Sat 28 Aug to Sun 5 Sep
+
+**Wed 29 – Fri 31 Dec**10 days off Book only 3 days: off from Sat 25 Dec to Mon 3 Jan 2028
+
+Christmas is the best deal of the year, because Monday 3 January 2028 is also a bank holiday. Expect several people to ask for the same three days, so agree early how you'll choose.
+
+📋 **Still using a spreadsheet for annual leave?** Get our free leave tracker with automatic balances.
+
+Get the free tracker
+
+Managing leave for a whole team? FlexDays is a free staff holiday tracker for up to 10 employees, with timesheets in the same app. Comparing options? See FlexDays vs Timetastic.
+
+### What UK employers should know
+
+#### Bank holidays can count towards annual leave
+
+Most workers are entitled to 5.6 weeks of paid holiday, which is 28 days for a 5-day week. Employers can include bank holidays in that total. In England and Wales, that leaves 20 days to book in the 2027 calendar year.
+
+#### April leave years: 2027 to 2028 has no Easter
+
+If your leave year runs from 1 April 2027 to 31 March 2028, Easter 2027 falls before it and Easter 2028 falls after it. That leaves only 6 bank holidays in England and Wales. A contract for "20 days plus bank holidays" would give 26 days, which is below the 28-day minimum for a 5-day week, so plan to top it up.
+
+#### Treat part-time staff fairly
+
+In England and Wales, 5 of the 8 bank holidays in 2027 fall on a Monday. People who don't work Mondays can lose out, so many employers give part-timers a pro-rata share of bank holiday time.
+
+#### Keep holiday records
+
+From 6 April 2026, employers must keep records of annual leave and holiday pay for at least 6 years, according to Acas.
+
+### Frequently asked questions
+
+**How many bank holidays are there in the UK in 2027?**
+
+England and Wales have 8 bank holidays in 2027, Scotland has 9 and Northern Ireland has 10.
+
+**When is Easter 2027 in the UK?**
+
+Good Friday is 26 March 2027 and Easter Monday is 29 March 2027. Easter Monday is a bank holiday in England, Wales and Northern Ireland, but not in Scotland.
+
+**When are the Christmas bank holidays in 2027?**
+
+Christmas Day falls on a Saturday and Boxing Day on a Sunday, so the bank holidays move to Monday 27 December and Tuesday 28 December 2027.
+
+**Do employers have to give bank holidays off?**
+
+No. Bank holidays do not have to be given as paid leave. Employers can include them in the statutory 5.6 weeks of annual leave, so check the contract.
+
+**How can HR track UK bank holidays and annual leave together?**
+
+Use a staff holiday tracker that keeps public holidays and leave in one calendar. FlexDays sets public holidays by country and location, so they are left out of leave balances and timesheets. It is free for up to 10 employees, and you can sign up free.
+
+This guide is for planning only and isn't legal advice. Bank holiday dates can change, so confirm them on the GOV.UK bank holidays list.
+
+✦ The HR super app
+
+### Stop tracking staff holiday by hand
+
+FlexDays keeps bank holidays, annual leave and timesheets in one place, so balances stay right and everyone can see who's off.
+
+- 🌍 Holidays set by country & location
+- 📱 Holiday requests in seconds
+- ⏱️ One-tap time tracker
+- 📣 Team announcements
+- 💸 Your first 10 employees are free
+
+Get started free → See how it works
+
+### Public holidays 2027 in other countries
+
+🇺🇸 US public holidays 2027Full list, long weekends & HR rules
 🇲🇾 Malaysia public holidays 2027Full list, long weekends & HR rules
 🇸🇬 Singapore public holidays 2027Full list, long weekends & HR rules
 🇵🇭 Philippines public holidays 2027Full list, long weekends & HR rules
@@ -6803,7 +7118,7 @@ With a Saturday & Sunday weekend, these holidays create breaks of three days or 
 
 Get the free tracker
 
-Managing leave for a whole team? FlexDays is leave management software with a mobile leave tracker app, and it's free HR software for small teams of up to 10 employees.
+Managing leave for a whole team? FlexDays is leave management software with a mobile leave tracker app, and it's free HR software for small teams of up to 10 employees. Comparing options in the Gulf? See FlexDays next to Jisr, Bayzat and ZenHR.
 
 ### What HR teams in UAE should know
 
@@ -6863,6 +7178,7 @@ Get started free → See how it works
 
 ### Public holidays 2027 in other countries
 
+🇬🇧 UK bank holidays 2027All four nations, with days to book off
 🇺🇸 US public holidays 2027Full list, long weekends & HR rules
 🇲🇾 Malaysia public holidays 2027Full list, long weekends & HR rules
 🇸🇬 Singapore public holidays 2027Full list, long weekends & HR rules
@@ -6951,7 +7267,7 @@ With a Friday & Saturday weekend, these holidays create breaks of three days or 
 
 Get the free tracker
 
-Managing leave for a whole team? FlexDays is leave management software with a mobile leave tracker app, and it's free HR software for small teams of up to 10 employees.
+Managing leave for a whole team? FlexDays is leave management software with a mobile leave tracker app, and it's free HR software for small teams of up to 10 employees. Comparing options in the Gulf? See FlexDays next to Jisr, Bayzat and ZenHR.
 
 ### What HR teams in Saudi Arabia should know
 
@@ -7019,6 +7335,7 @@ Get started free → See how it works
 
 ### Public holidays 2027 in other countries
 
+🇬🇧 UK bank holidays 2027All four nations, with days to book off
 🇺🇸 US public holidays 2027Full list, long weekends & HR rules
 🇲🇾 Malaysia public holidays 2027Full list, long weekends & HR rules
 🇸🇬 Singapore public holidays 2027Full list, long weekends & HR rules
@@ -7167,6 +7484,7 @@ Get started free → See how it works
 
 ### Public holidays 2027 in other countries
 
+🇬🇧 UK bank holidays 2027All four nations, with days to book off
 🇺🇸 US public holidays 2027Full list, long weekends & HR rules
 🇲🇾 Malaysia public holidays 2027Full list, long weekends & HR rules
 🇸🇬 Singapore public holidays 2027Full list, long weekends & HR rules
@@ -7238,7 +7556,7 @@ With a Friday & Saturday weekend, the Eid holidays create long breaks. They're t
 
 Get the free tracker
 
-Managing leave for a whole team? FlexDays is leave management software with a mobile leave tracker app, and it's free HR software for small teams of up to 10 employees.
+Managing leave for a whole team? FlexDays is leave management software with a mobile leave tracker app, and it's free HR software for small teams of up to 10 employees. Comparing options in the Gulf? See FlexDays next to Jisr, Bayzat and ZenHR.
 
 ### What HR teams in Qatar should know
 
@@ -7306,6 +7624,7 @@ Get started free → See how it works
 
 ### Public holidays 2027 in other countries
 
+🇬🇧 UK bank holidays 2027All four nations, with days to book off
 🇺🇸 US public holidays 2027Full list, long weekends & HR rules
 🇲🇾 Malaysia public holidays 2027Full list, long weekends & HR rules
 🇸🇬 Singapore public holidays 2027Full list, long weekends & HR rules
@@ -7391,7 +7710,7 @@ With a Friday & Saturday weekend, these holidays create breaks of three days or 
 
 Get the free tracker
 
-Managing leave for a whole team? FlexDays is leave management software with a mobile leave tracker app, and it's free HR software for small teams of up to 10 employees.
+Managing leave for a whole team? FlexDays is leave management software with a mobile leave tracker app, and it's free HR software for small teams of up to 10 employees. Comparing options in the Gulf? See FlexDays next to Jisr, Bayzat and ZenHR.
 
 ### What HR teams in Kuwait should know
 
@@ -7451,6 +7770,7 @@ Get started free → See how it works
 
 ### Public holidays 2027 in other countries
 
+🇬🇧 UK bank holidays 2027All four nations, with days to book off
 🇺🇸 US public holidays 2027Full list, long weekends & HR rules
 🇲🇾 Malaysia public holidays 2027Full list, long weekends & HR rules
 🇸🇬 Singapore public holidays 2027Full list, long weekends & HR rules
@@ -7608,6 +7928,7 @@ Get started free → See how it works
 
 ### Public holidays 2027 in other countries
 
+🇬🇧 UK bank holidays 2027All four nations, with days to book off
 🇺🇸 US public holidays 2027Full list, long weekends & HR rules
 🇸🇬 Singapore public holidays 2027Full list, long weekends & HR rules
 🇵🇭 Philippines public holidays 2027Full list, long weekends & HR rules
@@ -7750,6 +8071,7 @@ Get started free → See how it works
 
 ### Public holidays 2027 in other countries
 
+🇬🇧 UK bank holidays 2027All four nations, with days to book off
 🇺🇸 US public holidays 2027Full list, long weekends & HR rules
 🇲🇾 Malaysia public holidays 2027Full list, long weekends & HR rules
 🇵🇭 Philippines public holidays 2027Full list, long weekends & HR rules
@@ -7906,6 +8228,7 @@ Get started free → See how it works
 
 ### Public holidays 2027 in other countries
 
+🇬🇧 UK bank holidays 2027All four nations, with days to book off
 🇺🇸 US public holidays 2027Full list, long weekends & HR rules
 🇲🇾 Malaysia public holidays 2027Full list, long weekends & HR rules
 🇸🇬 Singapore public holidays 2027Full list, long weekends & HR rules
@@ -8066,6 +8389,7 @@ Get started free → See how it works
 
 ### Public holidays 2027 in other countries
 
+🇬🇧 UK bank holidays 2027All four nations, with days to book off
 🇺🇸 US public holidays 2027Full list, long weekends & HR rules
 🇲🇾 Malaysia public holidays 2027Full list, long weekends & HR rules
 🇸🇬 Singapore public holidays 2027Full list, long weekends & HR rules
@@ -8214,6 +8538,7 @@ Get started free → See how it works
 
 ### Public holidays 2027 in other countries
 
+🇬🇧 UK bank holidays 2027All four nations, with days to book off
 🇺🇸 US public holidays 2027Full list, long weekends & HR rules
 🇲🇾 Malaysia public holidays 2027Full list, long weekends & HR rules
 🇸🇬 Singapore public holidays 2027Full list, long weekends & HR rules
@@ -8354,6 +8679,7 @@ Get started free → See how it works
 
 ### Public holidays 2027 in other countries
 
+🇬🇧 UK bank holidays 2027All four nations, with days to book off
 🇺🇸 US public holidays 2027Full list, long weekends & HR rules
 🇲🇾 Malaysia public holidays 2027Full list, long weekends & HR rules
 🇸🇬 Singapore public holidays 2027Full list, long weekends & HR rules
@@ -8510,6 +8836,7 @@ Get started free → See how it works
 
 ### Public holidays 2027 in other countries
 
+🇬🇧 UK bank holidays 2027All four nations, with days to book off
 🇺🇸 US public holidays 2027Full list, long weekends & HR rules
 🇲🇾 Malaysia public holidays 2027Full list, long weekends & HR rules
 🇸🇬 Singapore public holidays 2027Full list, long weekends & HR rules
