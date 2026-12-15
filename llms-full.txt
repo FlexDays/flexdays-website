@@ -70,7 +70,7 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 - Does FlexDays have attendance tracking? Today, the time tracker's clock in and out mode gives HR a daily attendance report. A dedicated Attendance module with phone and biometric proof, office location matching and late or early reports is coming very soon, included in every plan.
 - Who makes FlexDays? beanvoid, a product studio based in Egypt.
 
-This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-14.
+This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-15.
 
 
 ---
@@ -89,7 +89,7 @@ Time-off requests, approvals, leave and PTO balances, and hours that always agre
 Get started free
 Watch the 1-min tour
 
-Trusted by **10+ companies**
+Trusted by **20+ companies**
 
 Get the app GET IT ON Google Play Download on the App Store
 
