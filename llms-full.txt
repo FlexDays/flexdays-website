@@ -70,7 +70,7 @@ All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt p
 - Does FlexDays have attendance tracking? Today, the time tracker's clock in and out mode gives HR a daily attendance report. A dedicated Attendance module with phone and biometric proof, office location matching and late or early reports is coming very soon, included in every plan.
 - Who makes FlexDays? beanvoid, a product studio based in Egypt.
 
-This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-14.
+This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-15.
 
 
 ---
@@ -5301,7 +5301,7 @@ Side by side
 | Leave tracking | Custom leave types with their own balances, half days, carry-over, multi-level approvals | Leave types, allowances, approvals and annual booking limits; leave accruals listed on its pricing page |
 | Time tracking and timesheets | Included: one-tap timer, clock in and out, timesheets with leave built in | A separate product, Rota & Time Clock, at $5.50 per user/month |
 | Public holidays | Public holidays applied automatically by country and location | Not described on its pricing page |
-| Apps | Android app and web portal; iPhone app coming soon (use the web portal until then) | iPhone and Android apps; Google, Outlook and Apple calendar sync |
+| Apps | iPhone and Android apps, plus a full web portal | iPhone and Android apps; Google, Outlook and Apple calendar sync |
 | Integrations | None with chat tools; Excel and CSV export | Lists Slack, Microsoft Teams, Google Workspace, Sage 50 and QuickBooks |
 | Payroll | Not included; export time off and timesheets to Excel or CSV | Payroll data export |
 
@@ -5336,7 +5336,6 @@ Verdict
 #### Consider Timetastic only if…
 
 - you only need leave tracking for 40 or more people, where Business at $1.50 per user costs less
-- your team needs a native iPhone app today
 - you want leave inside Slack, Microsoft Teams or Google Workspace
 
 Try FlexDays free
@@ -5362,7 +5361,7 @@ Not in its leave plans. Clocking in and out and timesheets come with Rota & Time
 
 **Which has better mobile apps?**
 
-Timetastic has native iPhone and Android apps. FlexDays has an Android app and a full web portal that works in any phone browser; its iPhone app is coming soon.
+Both have native iPhone and Android apps. The FlexDays app covers leave, timesheets and time tracking, in English and Arabic, and stays in sync with a full web portal.
 
 **Can I switch from Timetastic to FlexDays?**
 
@@ -5426,7 +5425,7 @@ Side by side
 | Leave tracking | Custom leave types with their own balances, half days, carry-over, multi-level approvals | Custom leave types, carry-over and negative balances; accruals, TOIL, hourly leave and multi-level approvals on Complete |
 | Time tracking and timesheets | Included: one-tap timer, clock in and out, timesheets with leave built in | Not offered; it tracks leave, not working hours |
 | Public holidays | Public holidays applied automatically by country and location | Loaded for each location, down to state or province |
-| Apps | Android app and web portal; iPhone app coming soon (use the web portal until then) | iOS and Android apps |
+| Apps | iPhone and Android apps, plus a full web portal | iOS and Android apps |
 | Integrations | None with chat tools; Excel and CSV export | Slack, Microsoft Teams, Google Workspace, ADP Workforce Now, Zapier and an API |
 
 Cost
@@ -5461,7 +5460,6 @@ Verdict
 
 - your team requests and approves leave inside Slack, Microsoft Teams or Google Workspace
 - you need hourly leave, accruals or TOIL
-- your team needs a native iPhone app today
 
 Try FlexDays free
 
@@ -5482,7 +5480,7 @@ No. It offers a 14-day free trial of every feature with no credit card, then Cor
 
 **Does Vacation Tracker work with Slack and Microsoft Teams?**
 
-Yes. Vacation Tracker lets your team request and approve leave inside Slack, Microsoft Teams and Google Workspace, on both plans. FlexDays works through its Android app and web portal instead.
+Yes. Vacation Tracker lets your team request and approve leave inside Slack, Microsoft Teams and Google Workspace, on both plans. FlexDays works through its iPhone and Android apps and web portal instead.
 
 **Can Vacation Tracker track working hours?**
 
@@ -5672,7 +5670,7 @@ Side by side
 | Leave tracking | Custom leave types with their own balances, half days, carry-over, multi-level approvals | Standard and up: time-off policies and holidays, requests and approvals, remaining balances |
 | Time tracking | Included: one-tap timer, clock in and out, timesheets with leave built in | Its core strength: timer, timesheets, kiosk, billable rates, reports |
 | Invoicing and projects | Projects and time reports; no invoicing | Invoicing on Standard; budgets, expenses and profit on Pro |
-| Apps | Android app and web portal; iPhone app coming soon (use the web portal until then) | Mobile and desktop apps on every plan, including the free plan |
+| Apps | iPhone and Android apps, plus a full web portal | Mobile and desktop apps on every plan, including the free plan |
 | Language | English and Arabic with right-to-left layout | Not compared here |
 
 Cost
@@ -5732,7 +5730,7 @@ For tracking hours, yes: FlexDays has a one-tap timer, clock in and out, project
 
 **Does FlexDays have an iPhone app like Clockify?**
 
-Not yet. FlexDays has an Android app and a full web portal that works in any phone browser, and its iPhone app is coming soon. Clockify has mobile and desktop apps.
+Yes. FlexDays is on the App Store and Google Play, with a full web portal alongside. Clockify has mobile and desktop apps.
 
 **Can I switch from Clockify to FlexDays?**
 
@@ -6308,7 +6306,7 @@ Updated 14 December 2026. US law notes are taken from the US Department of Labor
 
 ### Short answer
 
-FlexDays is a **free PTO tracker for teams of up to 10 employees**, with no time limit and no credit card. Above 10, it costs **$2 per employee per month**, and only for employees beyond the first 10. Employees request time off from the Android app or the web, managers approve in one tap, and PTO balances update automatically after every approval.
+FlexDays is a **free PTO tracker for teams of up to 10 employees**, with no time limit and no credit card. Above 10, it costs **$2 per employee per month**, and only for employees beyond the first 10. Employees request time off from the iPhone or Android app or the web, managers approve in one tap, and PTO balances update automatically after every approval.
 
 Side by side
 
@@ -6316,7 +6314,7 @@ Side by side
 
 | What you need | In a spreadsheet | In FlexDays |
 | --- | --- | --- |
-| Requesting time off | An email, a chat message or a word in the hallway | A request from the Android app or the web in a few taps |
+| Requesting time off | An email, a chat message or a word in the hallway | A request from the iPhone or Android app or the web in a few taps |
 | Approvals | Chasing managers for a reply | One or more approvers, one-tap approval and push notifications |
 | PTO balances | Formulas that drift and break | Update automatically after every approval |
 | Vacation, sick and personal days | A tab or column per type | Custom time-off types, each with its own balance |
@@ -6356,7 +6354,6 @@ In FlexDays
 #### What FlexDays doesn't do
 
 - It doesn't run payroll or connect to US payroll providers. Export time off and timesheets to Excel or CSV for whoever runs payroll.
-- There's no iPhone app yet; it's coming soon. Until then, iPhone users can use the full web portal in their phone's browser.
 - It doesn't check your policy against state law. Set your allowances, types and rollover rules to match the policy you've written.
 
 Pricing
@@ -6413,7 +6410,7 @@ Yes, on any day of the year. You don't need to wait for a new leave year: downlo
 
 Not under federal law. The US Department of Labor says the Fair Labor Standards Act doesn't require pay for time not worked, such as vacations, sick leave or holidays, and that these benefits are a matter of agreement between employer and employee. State laws can add rules, so check your state before writing your policy.
 
-Best free PTO trackers (2027) Best free leave management apps FlexDays vs Timetastic FlexDays vs Vacation Tracker FlexDays vs BambooHR FlexDays vs Clockify Free PTO tracker spreadsheet Best free leave management apps Leave management software US federal holidays 2027 Time tracking software FlexDays vs Connecteam FlexDays vs Zoho People
+Best free PTO trackers (2027) Best free leave management apps FlexDays vs Timetastic FlexDays vs Vacation Tracker FlexDays vs BambooHR FlexDays vs Clockify Free PTO tracker spreadsheet Leave management software US federal holidays 2027 Time tracking software FlexDays vs Connecteam FlexDays vs Zoho People
 
 Live now
 
@@ -6803,7 +6800,7 @@ With a Saturday & Sunday weekend, these holidays create breaks of three days or 
 
 Get the free tracker
 
-Managing leave for a whole team? FlexDays is leave management software with a mobile leave tracker app, and it's free HR software for small teams of up to 10 employees.
+Managing leave for a whole team? FlexDays is leave management software with a mobile leave tracker app, and it's free HR software for small teams of up to 10 employees. Comparing options in the Gulf? See FlexDays next to Jisr, Bayzat and ZenHR.
 
 ### What HR teams in UAE should know
 
@@ -6951,7 +6948,7 @@ With a Friday & Saturday weekend, these holidays create breaks of three days or 
 
 Get the free tracker
 
-Managing leave for a whole team? FlexDays is leave management software with a mobile leave tracker app, and it's free HR software for small teams of up to 10 employees.
+Managing leave for a whole team? FlexDays is leave management software with a mobile leave tracker app, and it's free HR software for small teams of up to 10 employees. Comparing options in the Gulf? See FlexDays next to Jisr, Bayzat and ZenHR.
 
 ### What HR teams in Saudi Arabia should know
 
@@ -7238,7 +7235,7 @@ With a Friday & Saturday weekend, the Eid holidays create long breaks. They're t
 
 Get the free tracker
 
-Managing leave for a whole team? FlexDays is leave management software with a mobile leave tracker app, and it's free HR software for small teams of up to 10 employees.
+Managing leave for a whole team? FlexDays is leave management software with a mobile leave tracker app, and it's free HR software for small teams of up to 10 employees. Comparing options in the Gulf? See FlexDays next to Jisr, Bayzat and ZenHR.
 
 ### What HR teams in Qatar should know
 
@@ -7391,7 +7388,7 @@ With a Friday & Saturday weekend, these holidays create breaks of three days or 
 
 Get the free tracker
 
-Managing leave for a whole team? FlexDays is leave management software with a mobile leave tracker app, and it's free HR software for small teams of up to 10 employees.
+Managing leave for a whole team? FlexDays is leave management software with a mobile leave tracker app, and it's free HR software for small teams of up to 10 employees. Comparing options in the Gulf? See FlexDays next to Jisr, Bayzat and ZenHR.
 
 ### What HR teams in Kuwait should know
 
