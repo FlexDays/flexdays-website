@@ -28,6 +28,13 @@ function toEgyptPrices(html) {
   const bodyStart = html.indexOf('<body');
   if (bodyStart < 0) return html;
   const arabic = /<html[^>]*\blang="ar"/.test(html);
+  // Comparison pages also list competitors' dollar prices, so only FlexDays' own amounts, wrapped as
+  // <span class="fd-price" data-usd="30">$30</span> by scripts/fd_prices.py, are converted there (Egypt pays half).
+  if (html.includes('class="fd-price"')) {
+    return html.slice(0, bodyStart) + html.slice(bodyStart).replace(
+      /<span class="fd-price" data-usd="(\d+)">\$\d+<\/span>/g,
+      (match, usd) => `<span class="fd-price">${egp(Number(usd) / 2, arabic)}</span>`);
+  }
   const calc = arabic ? 'data-prefix="" data-suffix=" ج.م"' : 'data-prefix="EGP " data-suffix=""';
   const body = html
     .slice(bodyStart)

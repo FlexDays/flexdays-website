@@ -1153,6 +1153,7 @@
   @media (max-width: 720px) { .cp-cols, .cp-verdict { grid-template-columns: 1fr; } .cp-hero { padding-top: 112px; } .cp-tool { padding: 22px; } }
 </style>
   <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="/lang-menu.css" />
 </head>
 <body>
 
@@ -1190,6 +1191,7 @@
         <span class="brand-name">FlexDays</span>
       </a>
       <div class="nav-right">
+        <details class="lang-menu"><summary aria-label="Language" title="Language"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><path d="M2.75 12h18.5"/><path d="M12 2.75c2.5 2.55 3.75 5.63 3.75 9.25S14.5 18.7 12 21.25C9.5 18.7 8.25 15.62 8.25 12S9.5 5.3 12 2.75z"/></svg></summary><div class="lang-menu-list"><a href="/flexdays-vs-bamboohr" lang="en" hreflang="en" aria-current="page">English<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a><a href="/ar/" lang="ar" hreflang="ar">العربية</a></div></details>
         <a href="https://portal.flexdays.app/login" class="btn btn-signin btn-nav">Sign in</a>
         <a href="https://portal.flexdays.app/register" class="btn btn-primary btn-nav"><span class="cta-long">Get started free</span><span class="cta-short">Sign up</span></a>
       </div>
@@ -1207,7 +1209,7 @@
     <p class="cp-meta">Updated 14 December 2026. Written by the FlexDays team; competitor details checked on each vendor's own pricing page.</p>
     <div class="cp-answer">
       <h2>Short answer</h2>
-      <p>If you need PTO tracking, approvals and time tracking, <strong>FlexDays</strong> does the job for a fraction of the price: free for your first 10 employees, then $2 per employee per month, and you can start yourself today. BambooHR Core is a flat $250 a month for 25 employees or fewer, you request a quote to start, and time tracking is an add-on. At 25 employees you pay <strong>$30 a month with FlexDays</strong> and $250 with BambooHR Core.</p>
+      <p>If you need PTO tracking, approvals and time tracking, <strong>FlexDays</strong> does the job for a fraction of the price: free for your first 10 employees, then <span class="fd-price" data-usd="2">$2</span> per employee per month, and you can start yourself today. BambooHR Core is a flat $250 a month for 25 employees or fewer, you request a quote to start, and time tracking is an add-on. At 25 employees you pay <strong><span class="fd-price" data-usd="30">$30</span> a month with FlexDays</strong> and $250 with BambooHR Core.</p>
       <p style="margin-top:16px"><a class="btn btn-primary" href="https://portal.flexdays.app/register" style="color:#fff">Start free, no credit card</a></p>
     </div>
   </div>
@@ -1218,7 +1220,7 @@
     <div class="cp-verdict">
       <div class="is-us reveal" style="grid-column:1/-1"><ul>
         <li><strong>Free for your first 10 employees, forever.</strong> No trial clock and no credit card.</li>
-        <li><strong>One simple price.</strong> $2 per employee per month beyond 10. No minimums, no add-ons, no annual contract.</li>
+        <li><strong>One simple price.</strong> <span class="fd-price" data-usd="2">$2</span> per employee per month beyond 10. No minimums, no add-ons, no annual contract.</li>
         <li><strong>Leave and time tracking in one app.</strong> Timesheets already know who's on vacation, sick or on a public holiday.</li>
         <li><strong>Live in about 5 minutes.</strong> Import employees and their current balances from Excel on any day of the year, with no sales call.</li>
         <li><strong>Public holidays done for you.</strong> Applied automatically by country and location, so balances stay right.</li>
@@ -1234,7 +1236,7 @@
         <thead><tr><th></th><th class="cmp-good">FlexDays</th><th>BambooHR</th></tr></thead>
         <tbody>
           <tr><td>Free plan</td><td class="cmp-good">First 10 employees, no time limit</td><td class="cmp-bad">No free plan</td></tr>
-          <tr><td>Price</td><td class="cmp-good">One plan: $2 per employee/month, only for employees beyond 10</td><td class="cmp-bad">Core $10, Pro $17, Elite $25 per employee/month; flat $250, $425 or $650 a month for 25 employees or fewer</td></tr>
+          <tr><td>Price</td><td class="cmp-good">One plan: <span class="fd-price" data-usd="2">$2</span> per employee/month, only for employees beyond 10</td><td class="cmp-bad">Core $10, Pro $17, Elite $25 per employee/month; flat $250, $425 or $650 a month for 25 employees or fewer</td></tr>
           <tr><td>How you start</td><td class="cmp-good">Sign up yourself in about 5 minutes</td><td class="cmp-bad">Request a quote from its sales team</td></tr>
           <tr><td>PTO tracking</td><td class="cmp-good">Custom leave types with their own balances, half days, carry-over, multi-level approvals</td><td class="cmp-bad">Included in Core: time-off requests, accruals, approvals and custom policies</td></tr>
           <tr><td>Time tracking and timesheets</td><td class="cmp-good">Included: one-tap timer, clock in and out, timesheets with leave built in</td><td class="cmp-bad">Time &amp; Attendance add-on; price not shown</td></tr>
@@ -1252,15 +1254,15 @@
       <table class="cmp-table">
         <thead><tr><th>Team size</th><th class="cmp-good">FlexDays (PTO + time tracking)</th><th>BambooHR Core</th></tr></thead>
         <tbody>
-          <tr><td>10 employees</td><td class="cmp-good">$0</td><td class="cmp-bad">$250</td></tr>
-          <tr><td>25 employees</td><td class="cmp-good">$30</td><td class="cmp-bad">$250</td></tr>
-          <tr><td>50 employees</td><td class="cmp-good">$80</td><td class="cmp-bad">about $500</td></tr>
-          <tr><td>100 employees</td><td class="cmp-good">$180</td><td class="cmp-bad">about $1,000</td></tr>
+          <tr><td>10 employees</td><td class="cmp-good"><span class="fd-price" data-usd="0">$0</span></td><td class="cmp-bad">$250</td></tr>
+          <tr><td>25 employees</td><td class="cmp-good"><span class="fd-price" data-usd="30">$30</span></td><td class="cmp-bad">$250</td></tr>
+          <tr><td>50 employees</td><td class="cmp-good"><span class="fd-price" data-usd="80">$80</span></td><td class="cmp-bad">about $500</td></tr>
+          <tr><td>100 employees</td><td class="cmp-good"><span class="fd-price" data-usd="180">$180</span></td><td class="cmp-bad">about $1,000</td></tr>
         </tbody>
       </table>
     </div>
-      <p class="cp-answer" style="margin-top:20px">At 25 employees, FlexDays saves you <strong>$220 a month</strong> ($2,640 a year) against BambooHR Core, before its time tracking add-on.</p>
-      <p class="cp-foot">FlexDays: (employees − 10) × $2 per month in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract. BambooHR Core: a flat $250 a month for 25 employees or fewer, then from $10 per employee per month as shown on its plan cards (its FAQ says $10.25). Volume and non-profit discounts are available, and time tracking and payroll are add-ons on top.</p>
+      <p class="cp-answer" style="margin-top:20px">At 25 employees, FlexDays costs <strong><span class="fd-price" data-usd="30">$30</span> a month</strong>, against $250 for BambooHR Core before its time tracking add-on.</p>
+      <p class="cp-foot">FlexDays: (employees − 10) × <span class="fd-price" data-usd="2">$2</span> per month, charged in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract. BambooHR Core: a flat $250 a month for 25 employees or fewer, then from $10 per employee per month as shown on its plan cards (its FAQ says $10.25). Volume and non-profit discounts are available, and time tracking and payroll are add-ons on top.</p>
       <p class="text-center" style="margin-top:24px"><a class="btn btn-primary" href="https://portal.flexdays.app/register">Start free and see your savings</a></p>
   </div>
 </section>
@@ -1287,7 +1289,7 @@
   <div class="container">
     <div class="text-center reveal"><span class="tag tag-blue">FAQ</span><h2 class="section-title mt-sm">Questions, answered.</h2></div>
     <div class="faqwrap" data-stagger>
-      <details open><summary>Is FlexDays cheaper than BambooHR?</summary><p>Yes, for time off. FlexDays is free for 10 employees and costs $30 a month for 25, while BambooHR Core is a flat $250 a month for 25 employees or fewer. At 100 employees, FlexDays costs $180 a month and BambooHR Core about $1,000 before discounts.</p></details>
+      <details open><summary>Is FlexDays cheaper than BambooHR?</summary><p>Yes, for time off. FlexDays is free for 10 employees and costs <span class="fd-price" data-usd="30">$30</span> a month for 25, while BambooHR Core is a flat $250 a month for 25 employees or fewer. At 100 employees, FlexDays costs $180 a month and BambooHR Core about $1,000 before discounts.</p></details>
       <details><summary>Does BambooHR have a free plan?</summary><p>No. BambooHR's pricing page shows paid plans only, starting with a flat monthly rate for small companies. FlexDays is free for your first 10 employees with no time limit.</p></details>
       <details><summary>Is PTO tracking included in BambooHR Core?</summary><p>Yes. Time-off requests, accruals, approvals and custom policies are part of Core. Time tracking is a separate Time & Attendance add-on.</p></details>
       <details><summary>Does FlexDays do payroll like BambooHR?</summary><p>No. FlexDays tracks PTO and time, and you export time off and timesheets to Excel or CSV for payroll. BambooHR sells payroll and benefits as add-ons for US employees.</p></details>
@@ -1443,5 +1445,6 @@
 
 </script>
 <script src="js/main.js" defer></script>
+<script src="/lang-menu.js" defer></script>
 </body>
 </html>

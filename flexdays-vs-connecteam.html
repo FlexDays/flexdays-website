@@ -1154,6 +1154,7 @@
   @media (max-width: 720px) { .cp-cols, .cp-verdict { grid-template-columns: 1fr; } .cp-hero { padding-top: 112px; } .cp-tool { padding: 22px; } }
 </style>
   <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="/lang-menu.css" />
 </head>
 <body>
 
@@ -1191,6 +1192,7 @@
         <span class="brand-name">FlexDays</span>
       </a>
       <div class="nav-right">
+        <details class="lang-menu"><summary aria-label="Language" title="Language"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><path d="M2.75 12h18.5"/><path d="M12 2.75c2.5 2.55 3.75 5.63 3.75 9.25S14.5 18.7 12 21.25C9.5 18.7 8.25 15.62 8.25 12S9.5 5.3 12 2.75z"/></svg></summary><div class="lang-menu-list"><a href="/flexdays-vs-connecteam" lang="en" hreflang="en" aria-current="page">English<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a><a href="/ar/flexdays-vs-connecteam" lang="ar" hreflang="ar">العربية</a></div></details>
         <a href="https://portal.flexdays.app/login" class="btn btn-signin btn-nav">Sign in</a>
         <a href="https://portal.flexdays.app/register" class="btn btn-primary btn-nav"><span class="cta-long">Get started free</span><span class="cta-short">Sign up</span></a>
       </div>
@@ -1208,8 +1210,8 @@
     <p class="cp-meta">Updated 30 November 2026. Written by the FlexDays team; competitor prices checked on each vendor's own pricing page.</p>
     <div class="cp-answer">
       <h2>Short answer</h2>
-      <p>Choose <strong>FlexDays</strong> if you want leave, timesheets and time tracking in one simple app at a flat $2 per employee per month beyond your first 10, with English and Arabic and automatic public holidays by country. Choose <strong>Connecteam</strong> if you run shift-based, deskless teams and need scheduling, a GPS time clock, chat and training in one platform, and are happy to pay per hub.</p>
-      <p>At 25 employees, FlexDays costs $30 a month; Connecteam costs $49 a month for leave balances (HR &amp; Skills Advanced) or $78 with its time clock hub, billed yearly.</p>
+      <p>Choose <strong>FlexDays</strong> if you want leave, timesheets and time tracking in one simple app at a flat <span class="fd-price" data-usd="2">$2</span> per employee per month beyond your first 10, with English and Arabic and automatic public holidays by country. Choose <strong>Connecteam</strong> if you run shift-based, deskless teams and need scheduling, a GPS time clock, chat and training in one platform, and are happy to pay per hub.</p>
+      <p>At 25 employees, FlexDays costs <span class="fd-price" data-usd="30">$30</span> a month; Connecteam costs $49 a month for leave balances (HR &amp; Skills Advanced) or $78 with its time clock hub, billed yearly.</p>
     </div>
   </div>
 </section>
@@ -1221,7 +1223,7 @@
         <thead><tr><th></th><th class="cmp-good">FlexDays</th><th>Connecteam</th></tr></thead>
         <tbody>
           <tr><td>Free plan</td><td class="cmp-good">First 10 employees, no time limit</td><td class="cmp-bad">Up to 10 users, free for life</td></tr>
-          <tr><td>Pricing model</td><td class="cmp-good">One plan: $2 per employee/month beyond 10</td><td class="cmp-bad">Per hub (Operations, Communications, HR &amp; Skills), each from $29/month for the first 30 users, billed yearly</td></tr>
+          <tr><td>Pricing model</td><td class="cmp-good">One plan: <span class="fd-price" data-usd="2">$2</span> per employee/month beyond 10</td><td class="cmp-bad">Per hub (Operations, Communications, HR &amp; Skills), each from $29/month for the first 30 users, billed yearly</td></tr>
           <tr><td>Leave balances and carryover</td><td class="cmp-good">Included</td><td class="cmp-bad">HR &amp; Skills Advanced ($49/month billed yearly) adds 9 policies with balances and carryover limits</td></tr>
           <tr><td>Timesheets and time tracking</td><td class="cmp-good">Included: one-tap timer, clock in/out, projects and reports</td><td class="cmp-bad">Operations hub: GPS time clock and scheduling</td></tr>
           <tr><td>Scheduling, chat, training</td><td class="cmp-good">Working schedules and announcements; no chat or courses</td><td class="cmp-bad">Yes, a major strength</td></tr>
@@ -1239,10 +1241,10 @@
       <table class="cmp-table">
         <thead><tr><th>Team size</th><th class="cmp-good">FlexDays</th><th>Connecteam: leave balances only</th><th>Connecteam: leave + time clock</th></tr></thead>
         <tbody>
-          <tr><td>10 employees</td><td class="cmp-good">$0</td><td class="cmp-bad">$0</td><td class="cmp-bad">$0</td></tr>
-          <tr><td>25 employees</td><td class="cmp-good">$30</td><td class="cmp-bad">$49</td><td class="cmp-bad">$78</td></tr>
-          <tr><td>50 employees</td><td class="cmp-good">$80</td><td class="cmp-bad">$79</td><td class="cmp-bad">$124</td></tr>
-          <tr><td>100 employees</td><td class="cmp-good">$180</td><td class="cmp-bad">$154</td><td class="cmp-bad">$239</td></tr>
+          <tr><td>10 employees</td><td class="cmp-good"><span class="fd-price" data-usd="0">$0</span></td><td class="cmp-bad">$0</td><td class="cmp-bad">$0</td></tr>
+          <tr><td>25 employees</td><td class="cmp-good"><span class="fd-price" data-usd="30">$30</span></td><td class="cmp-bad">$49</td><td class="cmp-bad">$78</td></tr>
+          <tr><td>50 employees</td><td class="cmp-good"><span class="fd-price" data-usd="80">$80</span></td><td class="cmp-bad">$79</td><td class="cmp-bad">$124</td></tr>
+          <tr><td>100 employees</td><td class="cmp-good"><span class="fd-price" data-usd="180">$180</span></td><td class="cmp-bad">$154</td><td class="cmp-bad">$239</td></tr>
         </tbody>
       </table>
     </div>
@@ -1272,7 +1274,7 @@
   <div class="container">
     <div class="text-center reveal"><span class="tag tag-blue">FAQ</span><h2 class="section-title mt-sm">Questions, answered.</h2></div>
     <div class="faqwrap" data-stagger>
-      <details open><summary>Is FlexDays cheaper than Connecteam?</summary><p>For leave plus time tracking, usually yes. At 25 employees FlexDays costs $30 a month, while Connecteam costs $49 a month for leave balances and $78 with its time clock hub (billed yearly). At larger sizes Connecteam's HR hub alone can cost less, but you need a second hub for time tracking.</p></details>
+      <details open><summary>Is FlexDays cheaper than Connecteam?</summary><p>For leave plus time tracking, usually yes. At 25 employees FlexDays costs <span class="fd-price" data-usd="30">$30</span> a month, while Connecteam costs $49 a month for leave balances and $78 with its time clock hub (billed yearly). At larger sizes Connecteam's HR hub alone can cost less, but you need a second hub for time tracking.</p></details>
       <details><summary>Are both free for small teams?</summary><p>Yes. FlexDays is free for your first 10 employees with no time limit, and Connecteam's Small Business plan is free for life for up to 10 users.</p></details>
       <details><summary>Does Connecteam track leave balances?</summary><p>Yes, through its HR &amp; Skills hub. On paid plans, leave policies with balances and carryover limits come with the Advanced tier.</p></details>
       <details><summary>Which is better for office teams?</summary><p>FlexDays is built for office, hybrid and remote teams that need leave, timesheets and approvals. Connecteam's strengths in scheduling, GPS time clocks and chat matter most for deskless and shift-based teams.</p></details>
@@ -1428,5 +1430,6 @@
 
 </script>
 <script src="js/main.js" defer></script>
+<script src="/lang-menu.js" defer></script>
 </body>
 </html>

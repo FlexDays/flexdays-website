@@ -93,7 +93,7 @@
   }
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is FlexDays free for more users than Zoho People?","acceptedAnswer":{"@type":"Answer","text":"Yes. FlexDays is free for your first 10 employees with every feature, while Zoho People's free edition covers up to 5 users with an employee database and time-off management."}},{"@type":"Question","name":"How does pricing differ after the free plan?","acceptedAnswer":{"@type":"Answer","text":"FlexDays charges $2 per employee per month ($1 for companies based in Egypt) only for employees beyond the first 10. Zoho People charges per user for every user, with prices set by region; in Egypt, Essential HR starts at E£43.75 per user per month billed yearly."}},{"@type":"Question","name":"Does FlexDays support Arabic like Zoho?","acceptedAnswer":{"@type":"Answer","text":"Yes. FlexDays is fully available in English and Arabic, including a right-to-left layout, and applies public holidays automatically by country."}},{"@type":"Question","name":"Which is easier to set up?","acceptedAnswer":{"@type":"Answer","text":"FlexDays is designed to be live in under 5 minutes with a guided checklist and Excel import for employees and leave balances on any day of the year. Zoho People offers more modules, which usually means more configuration."}},{"@type":"Question","name":"Can I switch from Zoho People to FlexDays?","acceptedAnswer":{"@type":"Answer","text":"Yes. Export your employees, import them into FlexDays from Excel, then upload remaining leave balances with the balance template. FlexDays previews every change before applying it."}}]}
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is FlexDays free for more users than Zoho People?","acceptedAnswer":{"@type":"Answer","text":"Yes. FlexDays is free for your first 10 employees with every feature, while Zoho People's free edition covers up to 5 users with an employee database and time-off management."}},{"@type":"Question","name":"How does pricing differ after the free plan?","acceptedAnswer":{"@type":"Answer","text":"FlexDays charges $2 per employee per month only for employees beyond the first 10. Zoho People charges per user for every user, with prices set by region; in Egypt, Essential HR starts at E£43.75 per user per month billed yearly."}},{"@type":"Question","name":"Does FlexDays support Arabic like Zoho?","acceptedAnswer":{"@type":"Answer","text":"Yes. FlexDays is fully available in English and Arabic, including a right-to-left layout, and applies public holidays automatically by country."}},{"@type":"Question","name":"Which is easier to set up?","acceptedAnswer":{"@type":"Answer","text":"FlexDays is designed to be live in under 5 minutes with a guided checklist and Excel import for employees and leave balances on any day of the year. Zoho People offers more modules, which usually means more configuration."}},{"@type":"Question","name":"Can I switch from Zoho People to FlexDays?","acceptedAnswer":{"@type":"Answer","text":"Yes. Export your employees, import them into FlexDays from Excel, then upload remaining leave balances with the balance template. FlexDays previews every change before applying it."}}]}
   </script>
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1154,6 +1154,7 @@
   @media (max-width: 720px) { .cp-cols, .cp-verdict { grid-template-columns: 1fr; } .cp-hero { padding-top: 112px; } .cp-tool { padding: 22px; } }
 </style>
   <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="/lang-menu.css" />
 </head>
 <body>
 
@@ -1191,6 +1192,7 @@
         <span class="brand-name">FlexDays</span>
       </a>
       <div class="nav-right">
+        <details class="lang-menu"><summary aria-label="Language" title="Language"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><path d="M2.75 12h18.5"/><path d="M12 2.75c2.5 2.55 3.75 5.63 3.75 9.25S14.5 18.7 12 21.25C9.5 18.7 8.25 15.62 8.25 12S9.5 5.3 12 2.75z"/></svg></summary><div class="lang-menu-list"><a href="/flexdays-vs-zoho-people" lang="en" hreflang="en" aria-current="page">English<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a><a href="/ar/flexdays-vs-zoho-people" lang="ar" hreflang="ar">العربية</a></div></details>
         <a href="https://portal.flexdays.app/login" class="btn btn-signin btn-nav">Sign in</a>
         <a href="https://portal.flexdays.app/register" class="btn btn-primary btn-nav"><span class="cta-long">Get started free</span><span class="cta-short">Sign up</span></a>
       </div>
@@ -1208,7 +1210,7 @@
     <p class="cp-meta">Updated 30 November 2026. Written by the FlexDays team; competitor prices checked on each vendor's own pricing page.</p>
     <div class="cp-answer">
       <h2>Short answer</h2>
-      <p>Choose <strong>FlexDays</strong> if you want simple leave management, timesheets and time tracking that are free for your first 10 employees and $2 per employee per month only beyond that ($1 for companies based in Egypt), set up in under 5 minutes. Choose <strong>Zoho People</strong> if you already use Zoho's apps and want a broad HR suite with more modules, and are fine paying for every user once you pass its 5-user free edition.</p>
+      <p>Choose <strong>FlexDays</strong> if you want simple leave management, timesheets and time tracking that are free for your first 10 employees and <span class="fd-price" data-usd="2">$2</span> per employee per month only beyond that, set up in under 5 minutes. Choose <strong>Zoho People</strong> if you already use Zoho's apps and want a broad HR suite with more modules, and are fine paying for every user once you pass its 5-user free edition.</p>
     </div>
   </div>
 </section>
@@ -1221,7 +1223,7 @@
         <tbody>
           <tr><td>Free plan</td><td class="cmp-good">First 10 employees, no time limit</td><td class="cmp-bad">Up to 5 users, free forever</td></tr>
           <tr><td>Free plan includes</td><td class="cmp-good">Every feature: leave, timesheets, time tracker, approvals, holidays</td><td class="cmp-bad">Employee database and time-off management</td></tr>
-          <tr><td>Paid pricing</td><td class="cmp-good">$2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt)</td><td class="cmp-bad">Per user/month for every user, priced by region (Egypt: from E£43.75 billed yearly)</td></tr>
+          <tr><td>Paid pricing</td><td class="cmp-good"><span class="fd-price" data-usd="2">$2</span> per employee/month, only for employees beyond 10</td><td class="cmp-bad">Per user/month for every user, priced by region (Egypt: from E£43.75 billed yearly)</td></tr>
           <tr><td>Time tracking and timesheets</td><td class="cmp-good">Included</td><td class="cmp-bad">Not in the free edition</td></tr>
           <tr><td>Languages</td><td class="cmp-good">English and Arabic with right-to-left layout</td><td class="cmp-bad">Arabic website available; check the product for your language</td></tr>
           <tr><td>Free trial of paid features</td><td class="cmp-good">First 30 days free at any size</td><td class="cmp-bad">30-day free trial</td></tr>
@@ -1236,16 +1238,16 @@
     <div class="reveal"><span class="tag tag-blue">Cost</span><h2 class="section-title">What you'd pay each month</h2></div>
     <div class="cmp-wrap reveal">
       <table class="cmp-table">
-        <thead><tr><th>Team size</th><th class="cmp-good">FlexDays (Egypt price)</th><th>Zoho People Essential HR (Egypt list price)</th></tr></thead>
+        <thead><tr><th>Team size</th><th class="cmp-good">FlexDays</th><th>Zoho People Essential HR (Egypt list price)</th></tr></thead>
         <tbody>
-          <tr><td>5 employees</td><td class="cmp-good">$0</td><td class="cmp-bad">Free edition</td></tr>
-          <tr><td>10 employees</td><td class="cmp-good">$0</td><td class="cmp-bad">E£437.50</td></tr>
-          <tr><td>25 employees</td><td class="cmp-good">$15</td><td class="cmp-bad">E£1,093.75</td></tr>
-          <tr><td>50 employees</td><td class="cmp-good">$40</td><td class="cmp-bad">E£2,187.50</td></tr>
+          <tr><td>5 employees</td><td class="cmp-good"><span class="fd-price" data-usd="0">$0</span></td><td class="cmp-bad">Free edition</td></tr>
+          <tr><td>10 employees</td><td class="cmp-good"><span class="fd-price" data-usd="0">$0</span></td><td class="cmp-bad">E£437.50</td></tr>
+          <tr><td>25 employees</td><td class="cmp-good"><span class="fd-price" data-usd="30">$30</span></td><td class="cmp-bad">E£1,093.75</td></tr>
+          <tr><td>50 employees</td><td class="cmp-good"><span class="fd-price" data-usd="80">$80</span></td><td class="cmp-bad">E£2,187.50</td></tr>
         </tbody>
       </table>
     </div>
-      <p class="cp-foot">Both columns show the price for a company based in Egypt. Zoho People prices differ by country and are shown here as Zoho's Egyptian list price for Essential HR (E£43.75 per user per month, billed yearly, local taxes extra) rather than converted. Check Zoho's pricing page for your region. FlexDays in Egypt: (employees − 10) × $1 in US dollars; elsewhere it is $2, so $30 at 25 employees and $80 at 50. Prices checked 30 November 2026.</p>
+      <p class="cp-foot">Zoho People prices differ by country and are shown here as Zoho's Egyptian list price for Essential HR (E£43.75 per user per month, billed yearly, local taxes extra) rather than converted. Check Zoho's pricing page for your region. FlexDays: (employees − 10) × <span class="fd-price" data-usd="2">$2</span> per month. Prices checked 30 November 2026.</p>
   </div>
 </section>
 <section class="cp-section">
@@ -1272,7 +1274,7 @@
     <div class="text-center reveal"><span class="tag tag-blue">FAQ</span><h2 class="section-title mt-sm">Questions, answered.</h2></div>
     <div class="faqwrap" data-stagger>
       <details open><summary>Is FlexDays free for more users than Zoho People?</summary><p>Yes. FlexDays is free for your first 10 employees with every feature, while Zoho People's free edition covers up to 5 users with an employee database and time-off management.</p></details>
-      <details><summary>How does pricing differ after the free plan?</summary><p>FlexDays charges $2 per employee per month ($1 for companies based in Egypt) only for employees beyond the first 10. Zoho People charges per user for every user, with prices set by region; in Egypt, Essential HR starts at E£43.75 per user per month billed yearly.</p></details>
+      <details><summary>How does pricing differ after the free plan?</summary><p>FlexDays charges <span class="fd-price" data-usd="2">$2</span> per employee per month only for employees beyond the first 10. Zoho People charges per user for every user, with prices set by region; in Egypt, Essential HR starts at E£43.75 per user per month billed yearly.</p></details>
       <details><summary>Does FlexDays support Arabic like Zoho?</summary><p>Yes. FlexDays is fully available in English and Arabic, including a right-to-left layout, and applies public holidays automatically by country.</p></details>
       <details><summary>Which is easier to set up?</summary><p>FlexDays is designed to be live in under 5 minutes with a guided checklist and Excel import for employees and leave balances on any day of the year. Zoho People offers more modules, which usually means more configuration.</p></details>
       <details><summary>Can I switch from Zoho People to FlexDays?</summary><p>Yes. Export your employees, import them into FlexDays from Excel, then upload remaining leave balances with the balance template. FlexDays previews every change before applying it.</p></details>
@@ -1427,5 +1429,6 @@
 
 </script>
 <script src="js/main.js" defer></script>
+<script src="/lang-menu.js" defer></script>
 </body>
 </html>

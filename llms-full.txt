@@ -9,7 +9,7 @@ FlexDays is built for companies that want to replace spreadsheets, email chains,
 
 - Product: FlexDays, the HR super app
 - Status: live. Sign up free at https://portal.flexdays.app/register (web portal); the iOS app is live on the App Store (https://apps.apple.com/us/app/flexdays-leave-time-tracker/id6812475369) and the Android app on Google Play (https://play.google.com/store/apps/details?id=com.flexdays.flexdaysMobile)
-- Pricing: every company gets its first 30 days free at any size; after that, the first 10 employees are free, with no time limit and no credit card; $2 per employee per month above 10 employees (you only pay for employees over 10); $1 per employee per month for companies based in Egypt, charged in US dollars; prices exclude VAT or sales tax; no setup fees; cancel anytime; 14-day refunds
+- Pricing: every company gets its first 30 days free at any size; after that, the first 10 employees are free, with no time limit and no credit card; $2 per employee per month above 10 employees (you only pay for employees over 10); prices exclude VAT or sales tax; no setup fees; cancel anytime; 14-day refunds
 - Self-serve: no demo, sales call or quote needed; pricing is public and set by the country your company is in, and you can sign up and start on your own in about five minutes
 - Free setup call (optional): companies that want a hand can request a free 15-minute setup call, in English or Arabic, from https://www.flexdays.app/. The FlexDays team emails to pick a time, then sets up the company with them: public holidays, leave types and employees
 - Billing: handled securely by Paddle
@@ -28,7 +28,7 @@ FlexDays is built for companies that want to replace spreadsheets, email chains,
 | 50 employees | $80 (40 paid employees x $2) |
 | 100 employees | $180 (90 paid employees x $2) |
 
-All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt pay $1 per employee instead of $2. No setup fees, no annual contract, cancel anytime, 14-day refunds.
+All prices in US dollars, excluding VAT or sales tax. No setup fees, no annual contract, cancel anytime, 14-day refunds.
 
 ## Features
 
@@ -3402,7 +3402,7 @@ Pricing
 | 50 employees | $80 |
 | 100 employees | $180 |
 
-Only employees beyond 10 are charged, at $2 each per month in US dollars. Every company gets its first 30 days free at any size, with no setup fees and an optional free 15-minute setup call in Arabic or English.
+Only employees beyond 10 are charged, at $2 each per month, charged in US dollars. Every company gets its first 30 days free at any size, with no setup fees and an optional free 15-minute setup call in Arabic or English.
 
 Start free
 
@@ -3483,7 +3483,7 @@ How each free plan compares, based on each vendor's public pricing page on 30 No
 | | FlexDays | Connecteam | LeaveBoard | Zoho People | Jibble |
 | --- | --- | --- | --- | --- | --- |
 | Free plan | Up to 10 employees, no time limit | Up to 10 users, free for life | Up to 9 employees | Up to 5 users, free forever | Unlimited users, free forever |
-| After the free plan | $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt) | Priced per hub: HR hub from $29/month for the first 30 users (billed yearly) | $1.35 per employee/month, every employee | Per user/month for every user, priced by region | Paid tiers per user; check the vendor for current prices |
+| After the free plan | $2 per employee/month, only for employees beyond 10 | Priced per hub: HR hub from $29/month for the first 30 users (billed yearly) | $1.35 per employee/month, every employee | Per user/month for every user, priced by region | Paid tiers per user; check the vendor for current prices |
 | Leave balances and approvals | Yes, free | Yes; balances with carryover need HR Advanced on paid plans | Yes | Yes, on the free edition | Time-off module with policies and accruals |
 | Timesheets and time tracking | Yes, included | Time clock is a separate Operations hub | Not included | Not in the free edition | Yes, its main strength |
 
@@ -3505,7 +3505,7 @@ FlexDays is an HR app for leave management, timesheets, a one-tap time tracker, 
 
 ##### Worth knowing
 
-- $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt)
+- $2 per employee/month, only for employees beyond 10
 - Web portal, iOS and Android apps all live
 - Payroll is not built in yet
 
@@ -3590,7 +3590,7 @@ Monthly cost for the cheapest plan that tracks leave balances, using each vendor
 | 50 employees | $80 | $79 (HR Advanced), or $124 with the time clock hub | $67.50 | 50 × E£43.75 = E£2,187.50 |
 | Includes time tracking? | Yes | Only with the Operations hub | No | Not in the free edition |
 
-FlexDays: (employees − 10) × $2, or × $1 for companies based in Egypt ($15 at 25 employees and $40 at 50, next to the Egyptian Zoho prices). Connecteam HR & Skills Advanced: $49 for the first 30 users plus $1.50 per additional user; Operations Basic: $29 for the first 30 users plus $0.80 per additional user. LeaveBoard PRO: $1.35 × employees (the free plan ends at 9). Zoho People's prices differ by country, so we show the Egyptian list price rather than convert currencies. Taxes are extra where they apply.
+FlexDays: (employees − 10) × $2. Connecteam HR & Skills Advanced: $49 for the first 30 users plus $1.50 per additional user; Operations Basic: $29 for the first 30 users plus $0.80 per additional user. LeaveBoard PRO: $1.35 × employees (the free plan ends at 9). Zoho People's prices differ by country, so we show the Egyptian list price rather than convert currencies. Taxes are extra where they apply.
 
 Paid options
 
@@ -3777,7 +3777,7 @@ FlexDays is an HR app for leave management, timesheets, a time tracker (timer or
 
 ##### Worth knowing
 
-- $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt)
+- $2 per employee/month, only for employees beyond 10
 - Web portal, iOS and Android apps all live
 - Payroll is not built in; timesheets export to Excel or CSV for your payroll provider
 
@@ -3997,7 +3997,7 @@ The FlexDays time tracker has two modes: a timer on projects and tasks for offic
 
 ##### Worth knowing
 
-- $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt)
+- $2 per employee/month, only for employees beyond 10
 - Web portal, iOS and Android apps all live
 - No invoicing, screenshots or activity monitoring
 
@@ -4213,7 +4213,7 @@ FlexDays gives each team the tracking style that fits: a timer on projects and t
 
 ##### Worth knowing
 
-- $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt)
+- $2 per employee/month, only for employees beyond 10
 - Web portal, iOS and Android apps all live
 - No kiosk or geofencing yet
 
@@ -4448,7 +4448,7 @@ FlexDays builds each timesheet from what the company already knows: the person's
 
 ##### Worth knowing
 
-- $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt)
+- $2 per employee/month, only for employees beyond 10
 - Web portal, iOS and Android apps all live
 - No built-in payroll; export to your payroll provider
 
@@ -4664,7 +4664,7 @@ In FlexDays, people clock in and out with breaks from the app or the web, and HR
 
 ##### Worth knowing
 
-- $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt)
+- $2 per employee/month, only for employees beyond 10
 - Web portal, iOS and Android apps all live
 - No kiosk or shift rostering; location-verified attendance is coming soon, not live yet
 
@@ -4881,7 +4881,7 @@ FlexDays tracks every leave type (annual, sick, work from home or your own) with
 
 ##### Worth knowing
 
-- $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt)
+- $2 per employee/month, only for employees beyond 10
 - Web portal, iOS and Android apps all live
 - Payroll is not built in
 
@@ -5171,7 +5171,7 @@ Updated 30 November 2026. Written by the FlexDays team; competitor prices checke
 
 ### Short answer
 
-Choose **FlexDays** if you want simple leave management, timesheets and time tracking that are free for your first 10 employees and $2 per employee per month only beyond that ($1 for companies based in Egypt), set up in under 5 minutes. Choose **Zoho People** if you already use Zoho's apps and want a broad HR suite with more modules, and are fine paying for every user once you pass its 5-user free edition.
+Choose **FlexDays** if you want simple leave management, timesheets and time tracking that are free for your first 10 employees and $2 per employee per month only beyond that, set up in under 5 minutes. Choose **Zoho People** if you already use Zoho's apps and want a broad HR suite with more modules, and are fine paying for every user once you pass its 5-user free edition.
 
 Side by side
 
@@ -5181,7 +5181,7 @@ Side by side
 | --- | --- | --- |
 | Free plan | First 10 employees, no time limit | Up to 5 users, free forever |
 | Free plan includes | Every feature: leave, timesheets, time tracker, approvals, holidays | Employee database and time-off management |
-| Paid pricing | $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt) | Per user/month for every user, priced by region (Egypt: from E£43.75 billed yearly) |
+| Paid pricing | $2 per employee/month, only for employees beyond 10 | Per user/month for every user, priced by region (Egypt: from E£43.75 billed yearly) |
 | Time tracking and timesheets | Included | Not in the free edition |
 | Languages | English and Arabic with right-to-left layout | Arabic website available; check the product for your language |
 | Free trial of paid features | First 30 days free at any size | 30-day free trial |
@@ -5191,14 +5191,14 @@ Cost
 
 ### What you'd pay each month
 
-| Team size | FlexDays (Egypt price) | Zoho People Essential HR (Egypt list price) |
+| Team size | FlexDays | Zoho People Essential HR (Egypt list price) |
 | --- | --- | --- |
 | 5 employees | $0 | Free edition |
 | 10 employees | $0 | E£437.50 |
-| 25 employees | $15 | E£1,093.75 |
-| 50 employees | $40 | E£2,187.50 |
+| 25 employees | $30 | E£1,093.75 |
+| 50 employees | $80 | E£2,187.50 |
 
-Both columns show the price for a company based in Egypt. Zoho People prices differ by country and are shown here as Zoho's Egyptian list price for Essential HR (E£43.75 per user per month, billed yearly, local taxes extra) rather than converted. Check Zoho's pricing page for your region. FlexDays in Egypt: (employees − 10) × $1 in US dollars; elsewhere it is $2, so $30 at 25 employees and $80 at 50. Prices checked 30 November 2026.
+Zoho People prices differ by country and are shown here as Zoho's Egyptian list price for Essential HR (E£43.75 per user per month, billed yearly, local taxes extra) rather than converted. Check Zoho's pricing page for your region. FlexDays: (employees − 10) × $2 per month. Prices checked 30 November 2026.
 
 Verdict
 
@@ -5230,7 +5230,7 @@ Yes. FlexDays is free for your first 10 employees with every feature, while Zoho
 
 **How does pricing differ after the free plan?**
 
-FlexDays charges $2 per employee per month ($1 for companies based in Egypt) only for employees beyond the first 10. Zoho People charges per user for every user, with prices set by region; in Egypt, Essential HR starts at E£43.75 per user per month billed yearly.
+FlexDays charges $2 per employee per month only for employees beyond the first 10. Zoho People charges per user for every user, with prices set by region; in Egypt, Essential HR starts at E£43.75 per user per month billed yearly.
 
 **Does FlexDays support Arabic like Zoho?**
 
@@ -5316,9 +5316,9 @@ Cost
 | 50 employees | $80 | $350 |
 | 100 employees | $180 | $700 |
 
-At 25 employees, FlexDays saves you **$145 a month** ($1,740 a year) against Timetastic with time tracking.
+At 25 employees, FlexDays costs **$30 a month**, against $175 for Timetastic with time tracking.
 
-FlexDays: (employees − 10) × $2 per month in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract. Timetastic: Business at $1.50 plus Rota & Time Clock at $5.50 per user per month, as shown in US dollars on its pricing page; UK customers see prices in pounds. For leave alone, Business costs $1.50 per user, which is less than FlexDays from about 40 people, and Pro costs $2.50 per user.
+FlexDays: (employees − 10) × $2 per month, charged in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract. Timetastic: Business at $1.50 plus Rota & Time Clock at $5.50 per user per month, as shown in US dollars on its pricing page; UK customers see prices in pounds. For leave alone, Business costs $1.50 per user, which is less than FlexDays from about 40 people, and Pro costs $2.50 per user.
 
 Start free and see your savings
 
@@ -5349,7 +5349,7 @@ FAQ
 
 **Is FlexDays cheaper than Timetastic?**
 
-For small teams, yes. FlexDays is free for 10 employees and costs $30 a month for 25, while Timetastic costs $37.50 (Business) or $62.50 (Pro) for 25 users. From about 40 people, Timetastic Business costs less for leave alone ($150 vs $180 at 100 people), but FlexDays includes time tracking, which Timetastic sells separately at $5.50 per user. FlexDays is cheaper than Timetastic Pro at every size.
+For small teams, yes. FlexDays is free for 10 employees and costs $30 a month for 25, while Timetastic costs $37.50 (Business) or $62.50 (Pro) for 25 users. From about 40 people, Timetastic Business costs less for leave alone (at 100 people, Timetastic Business is $150 and FlexDays $180), but FlexDays includes time tracking, which Timetastic sells separately at $5.50 per user. FlexDays is cheaper than Timetastic Pro at every size.
 
 **Does Timetastic have a free plan?**
 
@@ -5439,9 +5439,9 @@ Cost
 | 50 employees | $80 | about $92 |
 | 100 employees | $180 | about $183 |
 
-At 25 employees, FlexDays costs about **$16 a month less** than Vacation Tracker Core, and adds time tracking, which Vacation Tracker doesn't offer.
+At 25 employees, FlexDays costs **$30 a month**, against about $46 for Vacation Tracker Core, and adds time tracking, which Vacation Tracker doesn't offer.
 
-FlexDays: (employees − 10) × $2 per month in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract. Vacation Tracker Core: $1.83 per user per month billed yearly, with a $550 yearly minimum that covers up to 25 users, shown here as a monthly average. Complete, which adds accruals, hourly leave and multi-level approvals, costs $3.67 per user per month billed yearly with a $1,100 minimum.
+FlexDays: (employees − 10) × $2 per month, charged in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract. Vacation Tracker Core: $1.83 per user per month billed yearly, with a $550 yearly minimum that covers up to 25 users, shown here as a monthly average. Complete, which adds accruals, hourly leave and multi-level approvals, costs $3.67 per user per month billed yearly with a $1,100 minimum.
 
 Start free and see your savings
 
@@ -5561,9 +5561,9 @@ Cost
 | 50 employees | $80 | about $500 |
 | 100 employees | $180 | about $1,000 |
 
-At 25 employees, FlexDays saves you **$220 a month** ($2,640 a year) against BambooHR Core, before its time tracking add-on.
+At 25 employees, FlexDays costs **$30 a month**, against $250 for BambooHR Core before its time tracking add-on.
 
-FlexDays: (employees − 10) × $2 per month in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract. BambooHR Core: a flat $250 a month for 25 employees or fewer, then from $10 per employee per month as shown on its plan cards (its FAQ says $10.25). Volume and non-profit discounts are available, and time tracking and payroll are add-ons on top.
+FlexDays: (employees − 10) × $2 per month, charged in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract. BambooHR Core: a flat $250 a month for 25 employees or fewer, then from $10 per employee per month as shown on its plan cards (its FAQ says $10.25). Volume and non-profit discounts are available, and time tracking and payroll are add-ons on top.
 
 Start free and see your savings
 
@@ -5684,9 +5684,9 @@ Cost
 | 50 employees | $80 | $274.50 |
 | 100 employees | $180 | $549 |
 
-At 25 employees, FlexDays saves you **$107.25 a month** (about $1,287 a year) against Clockify Standard.
+At 25 employees, FlexDays costs **$30 a month**, against $137.25 for Clockify Standard.
 
-FlexDays: (employees − 10) × $2 per month in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract. Clockify Standard: $5.49 per seat per month billed yearly ($6.99 monthly), in US dollars as shown to US visitors; every active or invited user is a seat, including the owner and admins. Its free plan has no time off.
+FlexDays: (employees − 10) × $2 per month, charged in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract. Clockify Standard: $5.49 per seat per month billed yearly ($6.99 monthly), in US dollars as shown to US visitors; every active or invited user is a seat, including the owner and admins. Its free plan has no time off.
 
 Start free and see your savings
 
@@ -5776,7 +5776,7 @@ Side by side
 | | FlexDays | Jisr |
 | --- | --- | --- |
 | Free plan | First 10 employees, no time limit | No free plan shown on its pricing page |
-| Pricing | Public: $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt) | Quoted on request; a Monshaat startup offer starts from 3,000 SAR per year |
+| Pricing | Public: $2 per employee/month, only for employees beyond 10 | Quoted on request; a Monshaat startup offer starts from 3,000 SAR per year |
 | How you start | Sign up yourself in about 5 minutes; optional free 15-minute setup call | Book a demo with Jisr's sales team |
 | Leave management | Leave requests in seconds, automatic balances, custom leave types, carry-over, multi-level approvals | Leave management with labor law compliance |
 | Payroll, WPS and GOSI | Not included. FlexDays focuses on leave and time | Included: payroll with WPS and GOSI, plus Mudad, Muqeem and Qiwa integrations |
@@ -5791,12 +5791,12 @@ Cost
 | | FlexDays | Jisr |
 | --- | --- | --- |
 | Start without talking to sales | Yes: sign up and start in about 5 minutes | No: starts with booking a demo |
-| Published price list | Yes: $2 per employee/month beyond 10 ($1 in Egypt) | No: quoted on request |
+| Published price list | Yes: $2 per employee/month beyond 10 | No: quoted on request |
 | Free for small teams | First 10 employees free, no time limit | No free plan shown |
 | Free period at any size | First 30 days free | Not stated; a demo comes first |
 | Cost for 25 employees | $30 a month | Ask for a quote |
 
-FlexDays: (employees − 10) × $2 per month in US dollars; companies based in Egypt pay $1. Every company also gets its first 30 days free at any size, with no setup fees. Jisr doesn't publish prices: its plans (Core HR, Talent and Spend) are quoted on request, and its pricing page lists a Monshaat startup offer from 3,000 SAR per year (see Jisr's offer terms). Jisr says it serves companies with 50 to 3,000 employees across Saudi Arabia. Checked on Jisr's own site on 11 December 2026.
+FlexDays: (employees − 10) × $2 per month. Every company also gets its first 30 days free at any size, with no setup fees. Jisr doesn't publish prices: its plans (Core HR, Talent and Spend) are quoted on request, and its pricing page lists a Monshaat startup offer from 3,000 SAR per year (see Jisr's offer terms). Jisr says it serves companies with 50 to 3,000 employees across Saudi Arabia. Checked on Jisr's own site on 11 December 2026.
 
 Verdict
 
@@ -5887,7 +5887,7 @@ Side by side
 | | FlexDays | ZenHR |
 | --- | --- | --- |
 | Free plan | First 10 employees, no time limit | No free plan shown on its pricing page |
-| Pricing | Public: $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt) | Quoted per organization based on headcount, countries and bundle (Value or Advanced) |
+| Pricing | Public: $2 per employee/month, only for employees beyond 10 | Quoted per organization based on headcount, countries and bundle (Value or Advanced) |
 | How you start | Sign up yourself in about 5 minutes; optional free 15-minute setup call | Request a demo or contact sales |
 | Leave management | Leave requests in seconds, automatic balances, custom leave types, carry-over, multi-level approvals | Localized leave types, balances and approvals with automated rules |
 | Payroll | Not included. FlexDays focuses on leave and time | Included: multi-payroll with WPS and bank transfers, plus end-of-service |
@@ -5903,12 +5903,12 @@ Cost
 | | FlexDays | ZenHR |
 | --- | --- | --- |
 | Start without talking to sales | Yes: sign up and start in about 5 minutes | No: starts with a demo request or a sales call |
-| Published price list | Yes: $2 per employee/month beyond 10 ($1 in Egypt) | No: quoted on request |
+| Published price list | Yes: $2 per employee/month beyond 10 | No: quoted on request |
 | Free for small teams | First 10 employees free, no time limit | No free plan shown |
 | Free period at any size | First 30 days free | Not stated; a demo comes first |
 | Cost for 25 employees | $30 a month | Ask for a quote |
 
-FlexDays: (employees − 10) × $2 per month in US dollars; companies based in Egypt pay $1. Every company also gets its first 30 days free at any size, with no setup fees. ZenHR doesn't publish prices; its pricing page says pricing is quoted per organization based on headcount, countries and bundle. Checked on ZenHR's own site on 11 December 2026.
+FlexDays: (employees − 10) × $2 per month. Every company also gets its first 30 days free at any size, with no setup fees. ZenHR doesn't publish prices; its pricing page says pricing is quoted per organization based on headcount, countries and bundle. Checked on ZenHR's own site on 11 December 2026.
 
 Verdict
 
@@ -5941,7 +5941,7 @@ If you mainly need leave management, timesheets and time tracking, FlexDays is a
 
 **Does ZenHR publish its prices?**
 
-No. ZenHR quotes each organization based on headcount, countries and bundle, through a demo or its sales team. FlexDays has one public price: free for your first 10 employees, then $2 per employee per month only beyond that ($1 for companies based in Egypt).
+No. ZenHR quotes each organization based on headcount, countries and bundle, through a demo or its sales team. FlexDays has one public price: free for your first 10 employees, then $2 per employee per month only beyond that.
 
 **Does FlexDays do payroll like ZenHR?**
 
@@ -5999,7 +5999,7 @@ Side by side
 | | FlexDays | Bayzat |
 | --- | --- | --- |
 | Free plan | First 10 employees, no time limit | No free plan stated; a free demo is offered |
-| Pricing | Public: $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt) | Not published; quoted by company size and modules after a free consultation |
+| Pricing | Public: $2 per employee/month, only for employees beyond 10 | Not published; quoted by company size and modules after a free consultation |
 | How you start | Sign up yourself in about 5 minutes; optional free 15-minute setup call | Book a free demo; Bayzat says most companies are live in 2 to 4 weeks |
 | Leave management | Leave requests in seconds, automatic balances, custom leave types, carry-over, multi-level approvals | Annual, sick, maternity, compassionate, Hajj and unpaid leave, with accruals, carry-over, encashment and multi-level approvals |
 | Payroll and insurance | Not included. FlexDays focuses on leave and time | Included: payroll with WPS (MOHRE in the UAE, Mudad in Saudi Arabia), group health insurance and benefits |
@@ -6015,12 +6015,12 @@ Cost
 | | FlexDays | Bayzat |
 | --- | --- | --- |
 | Start without talking to sales | Yes: sign up and start in about 5 minutes | No: starts with a free demo |
-| Published price list | Yes: $2 per employee/month beyond 10 ($1 in Egypt) | No: quoted on request |
+| Published price list | Yes: $2 per employee/month beyond 10 | No: quoted on request |
 | Free for small teams | First 10 employees free, no time limit | No free plan shown |
 | Free period at any size | First 30 days free | Not stated; a free demo and consultation come first |
 | Cost for 25 employees | $30 a month | Ask for a quote |
 
-FlexDays: (employees − 10) × $2 per month in US dollars; companies based in Egypt pay $1. Every company also gets its first 30 days free at any size, with no setup fees. Bayzat doesn't publish prices; its site says pricing depends on company size, the modules you need and your requirements, with a quote after a free consultation. Checked on Bayzat's own site on 11 December 2026.
+FlexDays: (employees − 10) × $2 per month. Every company also gets its first 30 days free at any size, with no setup fees. Bayzat doesn't publish prices; its site says pricing depends on company size, the modules you need and your requirements, with a quote after a free consultation. Checked on Bayzat's own site on 11 December 2026.
 
 Verdict
 
@@ -6102,7 +6102,7 @@ Updated 11 December 2026. Written by the FlexDays team; competitor details check
 
 ### Short answer
 
-Choose **FlexDays** if you want leave management, timesheets and time tracking that are free for your first 10 employees and $2 per employee per month only beyond that ($1 for companies based in Egypt), set up in under 5 minutes. Choose **Daftra** if you want accounting, invoicing (including e-invoicing), POS and inventory in one system, with its HR module for payroll, attendance and leave alongside them.
+Choose **FlexDays** if you want leave management, timesheets and time tracking that are free for your first 10 employees and $2 per employee per month only beyond that, set up in under 5 minutes. Choose **Daftra** if you want accounting, invoicing (including e-invoicing), POS and inventory in one system, with its HR module for payroll, attendance and leave alongside them.
 
 Side by side
 
@@ -6111,7 +6111,7 @@ Side by side
 | | FlexDays | Daftra |
 | --- | --- | --- |
 | Free plan | First 10 employees, no time limit | 14-day free trial, no credit card |
-| Pricing | Public: $2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt) | A plan plus a fee per employee for HR: Basic from 489.50 L.E. a month billed yearly, plus 107.80 L.E. per employee per month (Egypt list prices) |
+| Pricing | Public: $2 per employee/month, only for employees beyond 10 | A plan plus a fee per employee for HR: Basic from 489.50 L.E. a month billed yearly, plus 107.80 L.E. per employee per month (Egypt list prices) |
 | What it covers | Leave, timesheets, time tracking, approvals, announcements and events | Accounting, invoicing, POS, inventory, CRM and HR |
 | Leave management | Leave requests in seconds, automatic balances, custom leave types, carry-over, multi-level approvals | Leave types, public holidays, single or multi-level approvals and leave balance reports |
 | Payroll | Not included. FlexDays focuses on leave and time | Included in all plans |
@@ -6124,14 +6124,14 @@ Cost
 
 ### What you'd pay each month
 
-| Team size | FlexDays (Egypt price) | Daftra Basic with HR (Egypt list price) |
+| Team size | FlexDays | Daftra Basic with HR (Egypt list price) |
 | --- | --- | --- |
 | 5 employees | $0 | 1,028.50 L.E. |
 | 10 employees | $0 | 1,567.50 L.E. |
-| 25 employees | $15 | 3,184.50 L.E. |
-| 50 employees | $40 | 5,879.50 L.E. |
+| 25 employees | $30 | 3,184.50 L.E. |
+| 50 employees | $80 | 5,879.50 L.E. |
 
-Both columns show the monthly price for a company based in Egypt. Daftra is shown at its Basic plan, 489.50 L.E. a month billed yearly (5,874 L.E. a year), plus 107.80 L.E. per employee per month for HR, as listed on Daftra's plans page with yearly billing; monthly billing costs more and taxes may apply. Daftra's plans also include accounting, invoicing and POS, which FlexDays doesn't. FlexDays in Egypt: (employees − 10) × $1 per month in US dollars; elsewhere it is $2, so $30 at 25 employees and $80 at 50. Checked on Daftra's own site on 11 December 2026.
+Daftra is shown at its Egypt list price for the Basic plan, 489.50 L.E. a month billed yearly (5,874 L.E. a year), plus 107.80 L.E. per employee per month for HR, as listed on Daftra's plans page with yearly billing; monthly billing costs more and taxes may apply. Daftra's plans also include accounting, invoicing and POS, which FlexDays doesn't. FlexDays: (employees − 10) × $2 per month. Checked on Daftra's own site on 11 December 2026.
 
 Verdict
 
@@ -6160,7 +6160,7 @@ FAQ
 
 **What is a cheaper alternative to Daftra for HR?**
 
-If you only need leave, timesheets and time tracking, FlexDays costs less. For a company in Egypt with 25 employees, FlexDays is $15 a month, while Daftra's Basic plan with HR comes to about 3,184.50 L.E. a month at list prices billed yearly. FlexDays is also free for your first 10 employees. It isn't an accounting system, so keep Daftra or another tool if you need accounting and invoicing.
+If you only need leave, timesheets and time tracking, FlexDays costs less. For 25 employees, FlexDays is $30 a month, while Daftra's Basic plan with HR comes to about 3,184.50 L.E. a month at list prices billed yearly. FlexDays is also free for your first 10 employees. It isn't an accounting system, so keep Daftra or another tool if you need accounting and invoicing.
 
 **Is Daftra free?**
 
@@ -6168,7 +6168,7 @@ Daftra offers a 14-day free trial with no credit card. After that you pick a pai
 
 **How much does Daftra cost for HR?**
 
-On Daftra's plans page for Egypt, the Basic plan is 489.50 L.E. a month billed yearly, and HR adds 107.80 L.E. per employee per month. For 25 employees that comes to about 3,184.50 L.E. a month, while FlexDays costs $15 a month for a company based in Egypt.
+On Daftra's plans page for Egypt, the Basic plan is 489.50 L.E. a month billed yearly, and HR adds 107.80 L.E. per employee per month. For 25 employees that comes to about 3,184.50 L.E. a month, while FlexDays costs $30 a month.
 
 **Is FlexDays an accounting system like Daftra?**
 
@@ -6367,7 +6367,7 @@ Pricing
 | 50 employees | $80 |
 | 100 employees | $180 |
 
-Only employees beyond 10 are charged, at $2 each per month in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract, cancel anytime, 14-day refunds.
+Only employees beyond 10 are charged, at $2 each per month, charged in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract, cancel anytime, 14-day refunds.
 
 Start tracking PTO free
 

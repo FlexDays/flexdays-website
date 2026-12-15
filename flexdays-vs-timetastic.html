@@ -92,7 +92,7 @@
   }
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is FlexDays cheaper than Timetastic?","acceptedAnswer":{"@type":"Answer","text":"For small teams, yes. FlexDays is free for 10 employees and costs $30 a month for 25, while Timetastic costs $37.50 (Business) or $62.50 (Pro) for 25 users. From about 40 people, Timetastic Business costs less for leave alone ($150 vs $180 at 100 people), but FlexDays includes time tracking, which Timetastic sells separately at $5.50 per user. FlexDays is cheaper than Timetastic Pro at every size."}},{"@type":"Question","name":"Does Timetastic have a free plan?","acceptedAnswer":{"@type":"Answer","text":"No. Timetastic offers a 30-day free trial with no card required, then charges per user. FlexDays is free for your first 10 employees with no time limit."}},{"@type":"Question","name":"Does Timetastic track time and timesheets?","acceptedAnswer":{"@type":"Answer","text":"Not in its leave plans. Clocking in and out and timesheets come with Rota & Time Clock, a separate product at $5.50 per user per month. FlexDays includes a one-tap timer, clock in and out, and timesheets in its single plan."}},{"@type":"Question","name":"Which has better mobile apps?","acceptedAnswer":{"@type":"Answer","text":"Both have native iPhone and Android apps. The FlexDays app covers leave, timesheets and time tracking, in English and Arabic, and stays in sync with a full web portal."}},{"@type":"Question","name":"Can I switch from Timetastic to FlexDays?","acceptedAnswer":{"@type":"Answer","text":"Yes. Import your employees into FlexDays from Excel, then upload each person's remaining balance per leave type with the balance template. FlexDays previews every change before applying it."}}]}
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is FlexDays cheaper than Timetastic?","acceptedAnswer":{"@type":"Answer","text":"For small teams, yes. FlexDays is free for 10 employees and costs $30 a month for 25, while Timetastic costs $37.50 (Business) or $62.50 (Pro) for 25 users. From about 40 people, Timetastic Business costs less for leave alone (at 100 people, Timetastic Business is $150 and FlexDays $180), but FlexDays includes time tracking, which Timetastic sells separately at $5.50 per user. FlexDays is cheaper than Timetastic Pro at every size."}},{"@type":"Question","name":"Does Timetastic have a free plan?","acceptedAnswer":{"@type":"Answer","text":"No. Timetastic offers a 30-day free trial with no card required, then charges per user. FlexDays is free for your first 10 employees with no time limit."}},{"@type":"Question","name":"Does Timetastic track time and timesheets?","acceptedAnswer":{"@type":"Answer","text":"Not in its leave plans. Clocking in and out and timesheets come with Rota & Time Clock, a separate product at $5.50 per user per month. FlexDays includes a one-tap timer, clock in and out, and timesheets in its single plan."}},{"@type":"Question","name":"Which has better mobile apps?","acceptedAnswer":{"@type":"Answer","text":"Both have native iPhone and Android apps. The FlexDays app covers leave, timesheets and time tracking, in English and Arabic, and stays in sync with a full web portal."}},{"@type":"Question","name":"Can I switch from Timetastic to FlexDays?","acceptedAnswer":{"@type":"Answer","text":"Yes. Import your employees into FlexDays from Excel, then upload each person's remaining balance per leave type with the balance template. FlexDays previews every change before applying it."}}]}
   </script>
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1153,6 +1153,7 @@
   @media (max-width: 720px) { .cp-cols, .cp-verdict { grid-template-columns: 1fr; } .cp-hero { padding-top: 112px; } .cp-tool { padding: 22px; } }
 </style>
   <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="/lang-menu.css" />
 </head>
 <body>
 
@@ -1190,6 +1191,7 @@
         <span class="brand-name">FlexDays</span>
       </a>
       <div class="nav-right">
+        <details class="lang-menu"><summary aria-label="Language" title="Language"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><path d="M2.75 12h18.5"/><path d="M12 2.75c2.5 2.55 3.75 5.63 3.75 9.25S14.5 18.7 12 21.25C9.5 18.7 8.25 15.62 8.25 12S9.5 5.3 12 2.75z"/></svg></summary><div class="lang-menu-list"><a href="/flexdays-vs-timetastic" lang="en" hreflang="en" aria-current="page">English<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a><a href="/ar/" lang="ar" hreflang="ar">العربية</a></div></details>
         <a href="https://portal.flexdays.app/login" class="btn btn-signin btn-nav">Sign in</a>
         <a href="https://portal.flexdays.app/register" class="btn btn-primary btn-nav"><span class="cta-long">Get started free</span><span class="cta-short">Sign up</span></a>
       </div>
@@ -1207,7 +1209,7 @@
     <p class="cp-meta">Updated 14 December 2026. Written by the FlexDays team; competitor details checked on each vendor's own pricing page.</p>
     <div class="cp-answer">
       <h2>Short answer</h2>
-      <p>For most small teams, <strong>FlexDays</strong> is the better value: it's free for your first 10 employees with no time limit, then $2 per employee per month, and time tracking and timesheets are included. Timetastic has no free plan, and its time clock (Rota &amp; Time Clock) costs another $5.50 per user. At 25 employees, leave plus time tracking costs <strong>$30 a month with FlexDays</strong> and $175 with Timetastic Business and Rota &amp; Time Clock.</p>
+      <p>For most small teams, <strong>FlexDays</strong> is the better value: it's free for your first 10 employees with no time limit, then <span class="fd-price" data-usd="2">$2</span> per employee per month, and time tracking and timesheets are included. Timetastic has no free plan, and its time clock (Rota &amp; Time Clock) costs another $5.50 per user. At 25 employees, leave plus time tracking costs <strong><span class="fd-price" data-usd="30">$30</span> a month with FlexDays</strong> and $175 with Timetastic Business and Rota &amp; Time Clock.</p>
       <p style="margin-top:16px"><a class="btn btn-primary" href="https://portal.flexdays.app/register" style="color:#fff">Start free, no credit card</a></p>
     </div>
   </div>
@@ -1218,7 +1220,7 @@
     <div class="cp-verdict">
       <div class="is-us reveal" style="grid-column:1/-1"><ul>
         <li><strong>Free for your first 10 employees, forever.</strong> No trial clock and no credit card.</li>
-        <li><strong>One simple price.</strong> $2 per employee per month beyond 10. No minimums, no add-ons, no annual contract.</li>
+        <li><strong>One simple price.</strong> <span class="fd-price" data-usd="2">$2</span> per employee per month beyond 10. No minimums, no add-ons, no annual contract.</li>
         <li><strong>Leave and time tracking in one app.</strong> Timesheets already know who's on vacation, sick or on a public holiday.</li>
         <li><strong>Live in about 5 minutes.</strong> Import employees and their current balances from Excel on any day of the year, with no sales call.</li>
         <li><strong>Public holidays done for you.</strong> Applied automatically by country and location, so balances stay right.</li>
@@ -1234,7 +1236,7 @@
         <thead><tr><th></th><th class="cmp-good">FlexDays</th><th>Timetastic</th></tr></thead>
         <tbody>
           <tr><td>Free plan</td><td class="cmp-good">First 10 employees, no time limit</td><td class="cmp-bad">No free plan; 30-day free trial, no card required</td></tr>
-          <tr><td>Price</td><td class="cmp-good">One plan: $2 per employee/month, only for employees beyond 10</td><td class="cmp-bad">Business $1.50 or Pro $2.50 per user/month, shown in US dollars; billed monthly, no contract</td></tr>
+          <tr><td>Price</td><td class="cmp-good">One plan: <span class="fd-price" data-usd="2">$2</span> per employee/month, only for employees beyond 10</td><td class="cmp-bad">Business $1.50 or Pro $2.50 per user/month, shown in US dollars; billed monthly, no contract</td></tr>
           <tr><td>Leave tracking</td><td class="cmp-good">Custom leave types with their own balances, half days, carry-over, multi-level approvals</td><td class="cmp-bad">Leave types, allowances, approvals and annual booking limits; leave accruals listed on its pricing page</td></tr>
           <tr><td>Time tracking and timesheets</td><td class="cmp-good">Included: one-tap timer, clock in and out, timesheets with leave built in</td><td class="cmp-bad">A separate product, Rota &amp; Time Clock, at $5.50 per user/month</td></tr>
           <tr><td>Public holidays</td><td class="cmp-good">Public holidays applied automatically by country and location</td><td class="cmp-bad">Not described on its pricing page</td></tr>
@@ -1253,15 +1255,15 @@
       <table class="cmp-table">
         <thead><tr><th>Team size</th><th class="cmp-good">FlexDays (leave + time tracking)</th><th>Timetastic Business + Rota &amp; Time Clock</th></tr></thead>
         <tbody>
-          <tr><td>10 employees</td><td class="cmp-good">$0</td><td class="cmp-bad">$70</td></tr>
-          <tr><td>25 employees</td><td class="cmp-good">$30</td><td class="cmp-bad">$175</td></tr>
-          <tr><td>50 employees</td><td class="cmp-good">$80</td><td class="cmp-bad">$350</td></tr>
-          <tr><td>100 employees</td><td class="cmp-good">$180</td><td class="cmp-bad">$700</td></tr>
+          <tr><td>10 employees</td><td class="cmp-good"><span class="fd-price" data-usd="0">$0</span></td><td class="cmp-bad">$70</td></tr>
+          <tr><td>25 employees</td><td class="cmp-good"><span class="fd-price" data-usd="30">$30</span></td><td class="cmp-bad">$175</td></tr>
+          <tr><td>50 employees</td><td class="cmp-good"><span class="fd-price" data-usd="80">$80</span></td><td class="cmp-bad">$350</td></tr>
+          <tr><td>100 employees</td><td class="cmp-good"><span class="fd-price" data-usd="180">$180</span></td><td class="cmp-bad">$700</td></tr>
         </tbody>
       </table>
     </div>
-      <p class="cp-answer" style="margin-top:20px">At 25 employees, FlexDays saves you <strong>$145 a month</strong> ($1,740 a year) against Timetastic with time tracking.</p>
-      <p class="cp-foot">FlexDays: (employees − 10) × $2 per month in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract. Timetastic: Business at $1.50 plus Rota &amp; Time Clock at $5.50 per user per month, as shown in US dollars on its pricing page; UK customers see prices in pounds. For leave alone, Business costs $1.50 per user, which is less than FlexDays from about 40 people, and Pro costs $2.50 per user.</p>
+      <p class="cp-answer" style="margin-top:20px">At 25 employees, FlexDays costs <strong><span class="fd-price" data-usd="30">$30</span> a month</strong>, against $175 for Timetastic with time tracking.</p>
+      <p class="cp-foot">FlexDays: (employees − 10) × <span class="fd-price" data-usd="2">$2</span> per month, charged in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract. Timetastic: Business at $1.50 plus Rota &amp; Time Clock at $5.50 per user per month, as shown in US dollars on its pricing page; UK customers see prices in pounds. For leave alone, Business costs $1.50 per user, which is less than FlexDays from about 40 people, and Pro costs $2.50 per user.</p>
       <p class="text-center" style="margin-top:24px"><a class="btn btn-primary" href="https://portal.flexdays.app/register">Start free and see your savings</a></p>
   </div>
 </section>
@@ -1287,7 +1289,7 @@
   <div class="container">
     <div class="text-center reveal"><span class="tag tag-blue">FAQ</span><h2 class="section-title mt-sm">Questions, answered.</h2></div>
     <div class="faqwrap" data-stagger>
-      <details open><summary>Is FlexDays cheaper than Timetastic?</summary><p>For small teams, yes. FlexDays is free for 10 employees and costs $30 a month for 25, while Timetastic costs $37.50 (Business) or $62.50 (Pro) for 25 users. From about 40 people, Timetastic Business costs less for leave alone ($150 vs $180 at 100 people), but FlexDays includes time tracking, which Timetastic sells separately at $5.50 per user. FlexDays is cheaper than Timetastic Pro at every size.</p></details>
+      <details open><summary>Is FlexDays cheaper than Timetastic?</summary><p>For small teams, yes. FlexDays is free for 10 employees and costs <span class="fd-price" data-usd="30">$30</span> a month for 25, while Timetastic costs $37.50 (Business) or $62.50 (Pro) for 25 users. From about 40 people, Timetastic Business costs less for leave alone (at 100 people, Timetastic Business is $150 and FlexDays <span class="fd-price" data-usd="180">$180</span>), but FlexDays includes time tracking, which Timetastic sells separately at $5.50 per user. FlexDays is cheaper than Timetastic Pro at every size.</p></details>
       <details><summary>Does Timetastic have a free plan?</summary><p>No. Timetastic offers a 30-day free trial with no card required, then charges per user. FlexDays is free for your first 10 employees with no time limit.</p></details>
       <details><summary>Does Timetastic track time and timesheets?</summary><p>Not in its leave plans. Clocking in and out and timesheets come with Rota & Time Clock, a separate product at $5.50 per user per month. FlexDays includes a one-tap timer, clock in and out, and timesheets in its single plan.</p></details>
       <details><summary>Which has better mobile apps?</summary><p>Both have native iPhone and Android apps. The FlexDays app covers leave, timesheets and time tracking, in English and Arabic, and stays in sync with a full web portal.</p></details>
@@ -1443,5 +1445,6 @@
 
 </script>
 <script src="js/main.js" defer></script>
+<script src="/lang-menu.js" defer></script>
 </body>
 </html>

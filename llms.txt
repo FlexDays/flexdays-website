@@ -10,7 +10,7 @@ Facts on this page were last checked on 11 December 2026. The full text of the m
 
 - Product: FlexDays, the HR super app
 - Status: live. Sign up free at https://portal.flexdays.app/register (web portal); the iOS app is live on the App Store (https://apps.apple.com/us/app/flexdays-leave-time-tracker/id6812475369) and the Android app on Google Play (https://play.google.com/store/apps/details?id=com.flexdays.flexdaysMobile)
-- Pricing: every company gets its first 30 days free at any size; after that, the first 10 employees are free, with no time limit and no credit card; $2 per employee per month above 10 employees (you only pay for employees over 10); $1 per employee per month for companies based in Egypt, charged in US dollars; prices exclude VAT or sales tax; no setup fees; cancel anytime; 14-day refunds
+- Pricing: every company gets its first 30 days free at any size; after that, the first 10 employees are free, with no time limit and no credit card; $2 per employee per month above 10 employees (you only pay for employees over 10); prices exclude VAT or sales tax; no setup fees; cancel anytime; 14-day refunds
 - Self-serve: no demo, sales call or quote needed; pricing is public and set by the country your company is in, and you can sign up and start on your own in about five minutes
 - Free setup call (optional): companies that want a hand can request a free 15-minute setup call, in English or Arabic, from https://www.flexdays.app/. The FlexDays team emails to pick a time, then sets up the company with them: public holidays, leave types and employees
 - Billing: handled securely by Paddle
@@ -29,7 +29,7 @@ Facts on this page were last checked on 11 December 2026. The full text of the m
 | 50 employees | $80 (40 paid employees x $2) |
 | 100 employees | $180 (90 paid employees x $2) |
 
-All prices in US dollars, excluding VAT or sales tax. Companies based in Egypt pay $1 per employee instead of $2. No setup fees, no annual contract, cancel anytime, 14-day refunds.
+All prices in US dollars, excluding VAT or sales tax. No setup fees, no annual contract, cancel anytime, 14-day refunds.
 
 ## Features
 

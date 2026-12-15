@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import best_of_data_en as EN  # noqa: E402
 import best_of_data_ar as AR  # noqa: E402
+from fd_prices import mark as mark_fd_prices  # noqa: E402
 
 BASE = "https://www.flexdays.app"
 PUBLISHED = "2026-12-14"
@@ -244,12 +245,15 @@ def build(lang, slug, d, M):
     tail_start = tpl.index("<!-- ── Get started ── -->")
     out = tpl[:head_start] + head_block(lang, slug, d, tpl[head_start:head_end], M) + tpl[head_end:main_start] \
         + main_block(lang, slug, d, M) + tpl[tail_start:]
+    out = out.replace(f'href="/{TEMPLATE_SLUG}" lang="en"', f'href="/{slug}" lang="en"').replace(f'href="/ar/{TEMPLATE_SLUG}" lang="ar"', f'href="/ar/{slug}" lang="ar"')  # lang-menu-list + footer
     out = re.sub(r'\n\s*<p class="wl-founders">[\s\S]*?</p>', "", out)
     out = re.sub(r"<span>Built with <svg[\s\S]*?for modern HR teams\.</span>", PRODUCT_LINE_EN, out)
     if lang == "ar":
         out = out.replace(f'<a href="/{TEMPLATE_SLUG}" lang="en" hreflang="en">', f'<a href="/{slug}" lang="en" hreflang="en">')
     else:
         out = out.replace(f'<a href="/ar/{TEMPLATE_SLUG}" lang="ar" hreflang="ar">', f'<a href="/ar/{slug}" lang="ar" hreflang="ar">')
+    body_at = out.index("<body")
+    out = out[:body_at] + mark_fd_prices(out[body_at:])
     assert "—" not in main_block(lang, slug, d, M), f"em dash in {lang}/{slug}"
     dest = ROOT / ("ar" if lang == "ar" else "") / f"{slug}.html"
     dest.write_text(out, encoding="utf-8")

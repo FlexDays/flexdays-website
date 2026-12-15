@@ -16,7 +16,7 @@ L = {
 }
 
 FD_FREE = ["First 10 employees free, no time limit, no credit card", "First 30 days free at any company size", "All features included"]
-FD_PRICE = "$2 per employee/month, only for employees beyond 10 ($1 for companies based in Egypt)"
+FD_PRICE = "$2 per employee/month, only for employees beyond 10"
 FD_APPS = "Web portal, iOS and Android apps all live"
 FD_PICK_TAIL = ["you have up to 10 people and want it free for good", "your team needs Arabic or local public holidays across countries"]
 

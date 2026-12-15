@@ -1153,6 +1153,7 @@
   @media (max-width: 720px) { .cp-cols, .cp-verdict { grid-template-columns: 1fr; } .cp-hero { padding-top: 112px; } .cp-tool { padding: 22px; } }
 </style>
   <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="/lang-menu.css" />
 </head>
 <body>
 
@@ -1190,6 +1191,7 @@
         <span class="brand-name">FlexDays</span>
       </a>
       <div class="nav-right">
+        <details class="lang-menu"><summary aria-label="Language" title="Language"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><path d="M2.75 12h18.5"/><path d="M12 2.75c2.5 2.55 3.75 5.63 3.75 9.25S14.5 18.7 12 21.25C9.5 18.7 8.25 15.62 8.25 12S9.5 5.3 12 2.75z"/></svg></summary><div class="lang-menu-list"><a href="/flexdays-vs-vacation-tracker" lang="en" hreflang="en" aria-current="page">English<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a><a href="/ar/" lang="ar" hreflang="ar">العربية</a></div></details>
         <a href="https://portal.flexdays.app/login" class="btn btn-signin btn-nav">Sign in</a>
         <a href="https://portal.flexdays.app/register" class="btn btn-primary btn-nav"><span class="cta-long">Get started free</span><span class="cta-short">Sign up</span></a>
       </div>
@@ -1207,7 +1209,7 @@
     <p class="cp-meta">Updated 14 December 2026. Written by the FlexDays team; competitor details checked on each vendor's own pricing page.</p>
     <div class="cp-answer">
       <h2>Short answer</h2>
-      <p>For most small teams, <strong>FlexDays</strong> is the better value: free for your first 10 employees with no time limit, then $2 per employee per month with no minimum, with time tracking and multi-level approvals included. Vacation Tracker has no free plan, its Core plan has a $550 yearly minimum, it doesn't track working hours, and multi-level approvals need its Complete plan. At 25 employees you pay <strong>$30 a month with FlexDays</strong> and about $46 with Vacation Tracker Core.</p>
+      <p>For most small teams, <strong>FlexDays</strong> is the better value: free for your first 10 employees with no time limit, then <span class="fd-price" data-usd="2">$2</span> per employee per month with no minimum, with time tracking and multi-level approvals included. Vacation Tracker has no free plan, its Core plan has a $550 yearly minimum, it doesn't track working hours, and multi-level approvals need its Complete plan. At 25 employees you pay <strong><span class="fd-price" data-usd="30">$30</span> a month with FlexDays</strong> and about $46 with Vacation Tracker Core.</p>
       <p style="margin-top:16px"><a class="btn btn-primary" href="https://portal.flexdays.app/register" style="color:#fff">Start free, no credit card</a></p>
     </div>
   </div>
@@ -1218,7 +1220,7 @@
     <div class="cp-verdict">
       <div class="is-us reveal" style="grid-column:1/-1"><ul>
         <li><strong>Free for your first 10 employees, forever.</strong> No trial clock and no credit card.</li>
-        <li><strong>One simple price.</strong> $2 per employee per month beyond 10. No minimums, no add-ons, no annual contract.</li>
+        <li><strong>One simple price.</strong> <span class="fd-price" data-usd="2">$2</span> per employee per month beyond 10. No minimums, no add-ons, no annual contract.</li>
         <li><strong>Leave and time tracking in one app.</strong> Timesheets already know who's on vacation, sick or on a public holiday.</li>
         <li><strong>Live in about 5 minutes.</strong> Import employees and their current balances from Excel on any day of the year, with no sales call.</li>
         <li><strong>Public holidays done for you.</strong> Applied automatically by country and location, so balances stay right.</li>
@@ -1234,7 +1236,7 @@
         <thead><tr><th></th><th class="cmp-good">FlexDays</th><th>Vacation Tracker</th></tr></thead>
         <tbody>
           <tr><td>Free plan</td><td class="cmp-good">First 10 employees, no time limit</td><td class="cmp-bad">No free plan; 14-day free trial, no card required</td></tr>
-          <tr><td>Price</td><td class="cmp-good">One plan: $2 per employee/month, only for employees beyond 10</td><td class="cmp-bad">Core $1.83 or Complete $3.67 per user/month billed yearly ($2 or $4 billed monthly)</td></tr>
+          <tr><td>Price</td><td class="cmp-good">One plan: <span class="fd-price" data-usd="2">$2</span> per employee/month, only for employees beyond 10</td><td class="cmp-bad">Core $1.83 or Complete $3.67 per user/month billed yearly ($2 or $4 billed monthly)</td></tr>
           <tr><td>Minimum</td><td class="cmp-good">None</td><td class="cmp-bad">$550 a year on Core and $1,100 a year on Complete, each covering up to 25 users</td></tr>
           <tr><td>Leave tracking</td><td class="cmp-good">Custom leave types with their own balances, half days, carry-over, multi-level approvals</td><td class="cmp-bad">Custom leave types, carry-over and negative balances; accruals, TOIL, hourly leave and multi-level approvals on Complete</td></tr>
           <tr><td>Time tracking and timesheets</td><td class="cmp-good">Included: one-tap timer, clock in and out, timesheets with leave built in</td><td class="cmp-bad">Not offered; it tracks leave, not working hours</td></tr>
@@ -1253,15 +1255,15 @@
       <table class="cmp-table">
         <thead><tr><th>Team size</th><th class="cmp-good">FlexDays (PTO + time tracking)</th><th>Vacation Tracker Core, billed yearly</th></tr></thead>
         <tbody>
-          <tr><td>10 employees</td><td class="cmp-good">$0</td><td class="cmp-bad">about $46</td></tr>
-          <tr><td>25 employees</td><td class="cmp-good">$30</td><td class="cmp-bad">about $46</td></tr>
-          <tr><td>50 employees</td><td class="cmp-good">$80</td><td class="cmp-bad">about $92</td></tr>
-          <tr><td>100 employees</td><td class="cmp-good">$180</td><td class="cmp-bad">about $183</td></tr>
+          <tr><td>10 employees</td><td class="cmp-good"><span class="fd-price" data-usd="0">$0</span></td><td class="cmp-bad">about $46</td></tr>
+          <tr><td>25 employees</td><td class="cmp-good"><span class="fd-price" data-usd="30">$30</span></td><td class="cmp-bad">about $46</td></tr>
+          <tr><td>50 employees</td><td class="cmp-good"><span class="fd-price" data-usd="80">$80</span></td><td class="cmp-bad">about $92</td></tr>
+          <tr><td>100 employees</td><td class="cmp-good"><span class="fd-price" data-usd="180">$180</span></td><td class="cmp-bad">about $183</td></tr>
         </tbody>
       </table>
     </div>
-      <p class="cp-answer" style="margin-top:20px">At 25 employees, FlexDays costs about <strong>$16 a month less</strong> than Vacation Tracker Core, and adds time tracking, which Vacation Tracker doesn't offer.</p>
-      <p class="cp-foot">FlexDays: (employees − 10) × $2 per month in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract. Vacation Tracker Core: $1.83 per user per month billed yearly, with a $550 yearly minimum that covers up to 25 users, shown here as a monthly average. Complete, which adds accruals, hourly leave and multi-level approvals, costs $3.67 per user per month billed yearly with a $1,100 minimum.</p>
+      <p class="cp-answer" style="margin-top:20px">At 25 employees, FlexDays costs <strong><span class="fd-price" data-usd="30">$30</span> a month</strong>, against about $46 for Vacation Tracker Core, and adds time tracking, which Vacation Tracker doesn't offer.</p>
+      <p class="cp-foot">FlexDays: (employees − 10) × <span class="fd-price" data-usd="2">$2</span> per month, charged in US dollars, excluding sales tax. Every company gets its first 30 days free at any size. No setup fees, no annual contract. Vacation Tracker Core: $1.83 per user per month billed yearly, with a $550 yearly minimum that covers up to 25 users, shown here as a monthly average. Complete, which adds accruals, hourly leave and multi-level approvals, costs $3.67 per user per month billed yearly with a $1,100 minimum.</p>
       <p class="text-center" style="margin-top:24px"><a class="btn btn-primary" href="https://portal.flexdays.app/register">Start free and see your savings</a></p>
   </div>
 </section>
@@ -1287,7 +1289,7 @@
   <div class="container">
     <div class="text-center reveal"><span class="tag tag-blue">FAQ</span><h2 class="section-title mt-sm">Questions, answered.</h2></div>
     <div class="faqwrap" data-stagger>
-      <details open><summary>Is FlexDays cheaper than Vacation Tracker?</summary><p>For teams up to about 100, yes. FlexDays is free for 10 employees and costs $30 a month for 25, while Vacation Tracker Core has a $550 yearly minimum, about $46 a month, for up to 25 users. At 100 people the two cost about the same, and FlexDays also includes time tracking.</p></details>
+      <details open><summary>Is FlexDays cheaper than Vacation Tracker?</summary><p>For teams up to about 100, yes. FlexDays is free for 10 employees and costs <span class="fd-price" data-usd="30">$30</span> a month for 25, while Vacation Tracker Core has a $550 yearly minimum, about $46 a month, for up to 25 users. At 100 people the two cost about the same, and FlexDays also includes time tracking.</p></details>
       <details><summary>Does Vacation Tracker have a free plan?</summary><p>No. It offers a 14-day free trial of every feature with no credit card, then Core or Complete. FlexDays is free for your first 10 employees with no time limit.</p></details>
       <details><summary>Does Vacation Tracker work with Slack and Microsoft Teams?</summary><p>Yes. Vacation Tracker lets your team request and approve leave inside Slack, Microsoft Teams and Google Workspace, on both plans. FlexDays works through its iPhone and Android apps and web portal instead.</p></details>
       <details><summary>Can Vacation Tracker track working hours?</summary><p>No. Vacation Tracker tracks leave, including hourly leave on its Complete plan, but not working time or timesheets. FlexDays includes a one-tap timer, clock in and out, and timesheets.</p></details>
@@ -1443,5 +1445,6 @@
 
 </script>
 <script src="js/main.js" defer></script>
+<script src="/lang-menu.js" defer></script>
 </body>
 </html>
