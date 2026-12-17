@@ -43,10 +43,7 @@ All prices in US dollars, excluding VAT or sales tax. No setup fees, no annual c
 - Leave balance import, on any day of the year: bring existing balances over from a spreadsheet (one row per employee, one column per leave type, the days each person has left today), so a company can switch mid-year without waiting for a new leave year. FlexDays previews every change, applies nothing if any row has an error, keeps a balance as it is when its cell is empty, and the import can be run again later to correct balances
 - Smart notifications: real-time push notifications for approvals, balance reminders and team updates
 - Events and announcements: share company news and events with everyone, a location, a department, a team or specific people, with a push notification and a spot on the team calendar
-
-## Coming soon (not available yet)
-
-- Attendance (coming very soon, announced December 2026): employees tap Arrive and Leave in the mobile app, or are recorded automatically when they clock in and out. Each record is matched to the company's office locations (a pin with a radius) and signed with the employee's registered phone plus Face ID or fingerprint, which stops buddy punching. Nothing is ever blocked: records from another phone, outside every office or with fake GPS are flagged for HR to review. HR gets a daily attendance view (late arrivals, early leavers, missing departures) and seven reports with Excel or CSV export. Only the matched location is stored, never the employee's exact position. Off by default until an Admin or HR turns it on, and planned for every plan, including the free plan. Until it ships, the time tracker's clock in and out mode already gives HR a daily attendance report.
+- Attendance (live since December 2026): employees tap Arrive and Leave in the mobile app, or are recorded automatically when they clock in and out. Each record is matched to the company's office locations (a pin with a radius) and signed with the employee's registered phone plus Face ID or fingerprint, which stops buddy punching. Nothing is ever blocked: records from another phone, outside every office or with fake GPS are flagged for HR to review. HR gets a daily attendance view (late arrivals, early leavers, missing departures) and seven reports with Excel or CSV export. Only the matched location is stored, never the employee's exact position. Off by default until an Admin or HR turns it on, and included in every plan, including the free plan. The time tracker's clock in and out mode also gives HR a daily attendance report.
 
 ## FlexDays compared with a spreadsheet leave tracker
 
@@ -67,10 +64,10 @@ All prices in US dollars, excluding VAT or sales tax. No setup fees, no annual c
 - Does FlexDays handle Friday-Saturday work weeks and local holidays? Yes. Working days, weekends and shifts are set per location, and public holidays are applied automatically by country, which suits teams in Saudi Arabia, the UAE, Egypt, Qatar, Kuwait and across Southeast Asia.
 - How long does setup take? Under 5 minutes with a guided 6-step checklist. Employees and existing leave balances can be imported from Excel.
 - Is company data secure? All traffic is encrypted over HTTPS and each company's data is separated inside the database, so one company can never see another's data.
-- Does FlexDays have attendance tracking? Today, the time tracker's clock in and out mode gives HR a daily attendance report. A dedicated Attendance module with phone and biometric proof, office location matching and late or early reports is coming very soon, included in every plan.
+- Does FlexDays have attendance tracking? Yes. The Attendance module has phone and biometric proof, office location matching and late or early reports, included in every plan, the free plan too. The time tracker's clock in and out mode also gives HR a daily attendance report.
 - Who makes FlexDays? beanvoid, a product studio based in Egypt.
 
-This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-16.
+This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-17.
 
 
 ---
@@ -241,7 +238,7 @@ Summary, detailed, weekly and attendance reports. Export to Excel or CSV.
 
 Real-time push for approvals, decisions and announcements.
 
-Coming very soon
+Now live
 New module
 
 ### Attendance tracking, proven by the phone in their pocket.
@@ -508,7 +505,7 @@ Yes. All traffic is encrypted over HTTPS, and each company's data is separated i
 
 **Does FlexDays have attendance tracking?**
 
-Today, the time tracker's clock in and out mode gives HR an attendance report for every day. A dedicated Attendance module is coming very soon: employees tap Arrive and Leave in the app, each record is matched to your office locations and signed with their registered phone and Face ID or fingerprint, and HR gets a daily view and reports of late arrivals, early leavers and flagged records. Exact positions are never saved, and it will be included in every plan.
+Yes. Employees tap Arrive and Leave in the app, each record is matched to your office locations and signed with their registered phone and Face ID or fingerprint, and HR gets a daily view and reports of late arrivals, early leavers and flagged records. Exact positions are never saved. Attendance is off until an Admin or HR turns it on, and it is included in every plan, the free plan too.
 
 Live now
 
@@ -4642,7 +4639,7 @@ How each system compares, based on each vendor's public pricing page on 14 Decem
 | --- | --- | --- | --- | --- | --- | --- |
 | Free plan | Up to 10 employees | Unlimited users | No free plan | Up to 10 users | 1 location, up to 10 employees | Up to 5 users (attendance not included) |
 | Paid price | $2 per employee/month beyond 10 | Enterprise by quote | From $5 per user/month ($30 monthly minimum) | Operations hub from $29/month (first 30 users, billed yearly) | From $30 per location/month | Per user, priced by region (attendance on Professional) |
-| How people clock in | App or web, with breaks | Phone, web, kiosk, face recognition | App and time clock; biometrics on Core | Phone, with GPS | Tablet, computer, POS or phone | Attendance module on Professional |
+| How people clock in | App with office location and Face ID or fingerprint proof, or web | Phone, web, kiosk, face recognition | App and time clock; biometrics on Core | Phone, with GPS | Tablet, computer, POS or phone | Attendance module on Professional |
 | Leave | Built in, with balances and approvals | Time-off module | Leave management on Lite | HR & Skills hub | PTO controls on Plus | Yes, from the free edition |
 | Shift scheduling | Work schedules, not shift rotas | Work schedules | Yes; auto-scheduling on Core | Yes | Yes | Schedules on Professional |
 
@@ -4654,7 +4651,7 @@ The apps
 
 Best for: office, hybrid and mixed teams that want attendance tied to leave and timesheets
 
-In FlexDays, people clock in and out with breaks from the app or the web, and HR gets a daily attendance report next to leave and timesheets, already checked against work schedules and public holidays. A dedicated Attendance module is coming soon: arrivals and departures matched to your office locations and signed with the employee's registered phone and Face ID or fingerprint, with late arrivals and early leavers flagged for HR.
+In FlexDays, employees tap Arrive and Leave in the app. Each record is matched to your office locations and signed with the employee's registered phone and Face ID or fingerprint, with late arrivals, early leavers and fake GPS flagged for HR. People can also clock in and out with breaks from the app or the web, and HR sees attendance next to leave and timesheets, already checked against work schedules and public holidays.
 
 ##### Free plan
 
@@ -4666,7 +4663,7 @@ In FlexDays, people clock in and out with breaks from the app or the web, and HR
 
 - $2 per employee/month, only for employees beyond 10
 - Web portal, iOS and Android apps all live
-- No kiosk or shift rostering; location-verified attendance is coming soon, not live yet
+- No kiosk or shift rostering
 
 #### 2. Jibble
 
@@ -4809,7 +4806,7 @@ Yes. Jibble lists its time clock as free for unlimited users, FlexDays and Conne
 
 **Which attendance apps stop buddy punching?**
 
-Jibble offers face recognition, selfie capture and geofencing, Deputy offers biometric clock-in on Core, and Connecteam has a GPS time clock. FlexDays' upcoming Attendance module will sign each record with the employee's registered phone and Face ID or fingerprint.
+Jibble offers face recognition, selfie capture and geofencing, Deputy offers biometric clock-in on Core, and Connecteam has a GPS time clock. FlexDays signs each attendance record with the employee's registered phone and Face ID or fingerprint, matches it to your office locations and flags fake GPS for HR.
 
 **Does attendance software handle leave and holidays?**
 
