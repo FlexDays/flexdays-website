@@ -519,7 +519,7 @@ Already have an account? Sign in
 
 ---
 
-# Leave Management System & Leave Tracker App | FlexDays
+# Free Leave Management System & Leave Tracker | FlexDays
 
 Source: https://www.flexdays.app/leave-management-software
 Last updated: 2026-11-30
@@ -1977,10 +1977,10 @@ Already have an account? Sign in
 
 ---
 
-# Free HR Software for Small Teams & Businesses | FlexDays
+# Free HR Software for Small Businesses & Teams | FlexDays
 
 Source: https://www.flexdays.app/free-hr-software-for-small-teams
-Last updated: 2026-11-30
+Last updated: 2026-12-19
 
 First 10 employees free
 
@@ -2289,6 +2289,24 @@ Spreadsheets feel free, but small teams pay for them in hours: updating balances
 
 Not ready to switch? Start with our free leave tracker spreadsheet, then move to FlexDays when you outgrow it.
 
+UK and US
+
+### Free HR software for UK and US small businesses
+
+The rules on time off are very different in the UK and the US, and so are the words people use: annual leave and holiday in the UK, PTO and vacation in the US. Here's what each one means for a small business, and how FlexDays handles it.
+
+| | United Kingdom | United States |
+| --- | --- | --- |
+| Paid time off by law | At least 5.6 weeks a year for almost all workers: 28 days on a five-day week | No federal requirement to give paid vacation or sick leave; some states and cities require paid sick leave |
+| Public holidays | 8 bank holidays in England and Wales, 9 in Scotland and 10 in Northern Ireland; they can count towards the 5.6 weeks | 11 federal holidays; private employers don't have to give them off or pay for them |
+| What people call it | Annual leave, holiday, holiday entitlement | PTO, vacation, time off |
+| In FlexDays | Set each employee's allowance in days, including part-time staff, with public holidays applied by location | Set PTO types such as vacation, sick and personal days, each with its own balance that updates after every approval |
+| Price | Free for up to 10 employees, then $2 per extra employee a month, excluding VAT | Free for up to 10 employees, then $2 per extra employee a month, excluding sales tax |
+
+UK: use the staff holiday tracker, the holiday entitlement calculator and the UK bank holidays for 2027. US: use the PTO tracker, the PTO accrual calculator and the US federal holidays for 2027.
+
+Sources: GOV.UK: holiday entitlement, GOV.UK: bank holidays, US Department of Labor: vacation leave, OPM: federal holidays.
+
 FAQ
 
 ### Questions, answered.
@@ -2332,6 +2350,14 @@ Yes. You can add employees, organise them into departments, teams and locations,
 **Is FlexDays online HR software?**
 
 Yes. FlexDays is cloud-based: managers use the web portal in any browser and employees use the iOS or Android app. There's nothing to install on your own servers.
+
+**Is there free HR software for UK small businesses?**
+
+Yes. FlexDays is free for up to 10 employees, with no time limit. UK teams use it as a staff holiday tracker: set each person's annual leave allowance in days, including part-time staff, and balances update after every approval. Almost all UK workers are entitled to 5.6 weeks of paid holiday a year, which is 28 days on a five-day week.
+
+**Is there free HR software for US small businesses?**
+
+Yes. FlexDays is free for up to 10 employees, with no time limit. US teams use it as a PTO tracker for vacation, sick and personal days, plus timesheets and a time clock. Federal law doesn't require paid vacation, so each company sets its own PTO policy, and some states and cities require paid sick leave.
 
 Live now
 
@@ -5067,7 +5093,7 @@ Already have an account? Sign in
 
 ---
 
-# Connecteam Alternative: FlexDays vs Connecteam for Leave & Time (2027)
+# Connecteam Alternative: FlexDays vs Connecteam (2027)
 
 Source: https://www.flexdays.app/flexdays-vs-connecteam
 Last updated: 2026-11-30
@@ -5171,7 +5197,7 @@ Already have an account? Sign in
 
 ---
 
-# Zoho People Alternative: FlexDays vs Zoho People for HR & Leave (2027)
+# Zoho People Alternative: FlexDays vs Zoho People (2027)
 
 Source: https://www.flexdays.app/flexdays-vs-zoho-people
 Last updated: 2026-12-09
@@ -5273,7 +5299,7 @@ Already have an account? Sign in
 
 ---
 
-# Timetastic Alternative: FlexDays vs Timetastic Leave Tracker Pricing (2027)
+# Timetastic Alternative: FlexDays vs Timetastic Pricing
 
 Source: https://www.flexdays.app/flexdays-vs-timetastic
 Last updated: 2026-12-14
@@ -5394,7 +5420,7 @@ Already have an account? Sign in
 
 ---
 
-# Vacation Tracker Alternative: FlexDays vs Vacation Tracker PTO Software (2027)
+# Vacation Tracker Alternative: FlexDays vs Vacation Tracker
 
 Source: https://www.flexdays.app/flexdays-vs-vacation-tracker
 Last updated: 2026-12-14
@@ -5515,7 +5541,7 @@ Already have an account? Sign in
 
 ---
 
-# BambooHR Alternative: FlexDays vs BambooHR for Leave & Time (2027)
+# BambooHR Alternative: FlexDays vs BambooHR (2027)
 
 Source: https://www.flexdays.app/flexdays-vs-bamboohr
 Last updated: 2026-12-14
@@ -5636,7 +5662,7 @@ Already have an account? Sign in
 
 ---
 
-# Clockify Alternative: FlexDays vs Clockify for Time Tracking & Time Off (2027)
+# Clockify Alternative with Time Off: FlexDays vs Clockify
 
 Source: https://www.flexdays.app/flexdays-vs-clockify
 Last updated: 2026-12-14
@@ -5866,7 +5892,7 @@ Already have an account? Sign in
 
 ---
 
-# ZenHR Alternative: FlexDays vs ZenHR for Leave & HR in MENA (2027)
+# ZenHR Alternative: FlexDays vs ZenHR for MENA (2027)
 
 Source: https://www.flexdays.app/flexdays-vs-zenhr
 Last updated: 2026-12-11
@@ -6086,7 +6112,7 @@ Already have an account? Sign in
 
 ---
 
-# Daftra Alternative for HR: FlexDays vs Daftra Leave Management (2027)
+# Daftra Alternative for HR: FlexDays vs Daftra (2027)
 
 Source: https://www.flexdays.app/flexdays-vs-daftra
 Last updated: 2026-12-11
@@ -6195,7 +6221,7 @@ Already have an account? Sign in
 
 ---
 
-# Best BambooHR Alternatives (2027): Cheaper & Free Options | FlexDays
+# Best BambooHR Alternatives (2027): Cheaper & Free | FlexDays
 
 Source: https://www.flexdays.app/bamboohr-alternatives
 Last updated: 2026-12-18
@@ -6415,7 +6441,7 @@ Already have an account? Sign in
 
 ---
 
-# Best Clockify Alternatives (2027): Free & Paid Time Trackers | FlexDays
+# Best Clockify Alternatives (2027): Free & Paid | FlexDays
 
 Source: https://www.flexdays.app/clockify-alternatives
 Last updated: 2026-12-18
@@ -6648,7 +6674,7 @@ Already have an account? Sign in
 
 ---
 
-# Best Connecteam Alternatives (2027) for Shift & Field Teams | FlexDays
+# Best Connecteam Alternatives 2027 for Shift Teams | FlexDays
 
 Source: https://www.flexdays.app/connecteam-alternatives
 Last updated: 2026-12-18
@@ -6864,7 +6890,7 @@ Already have an account? Sign in
 
 ---
 
-# Best Keka Alternatives (2027): HR & Attendance Software Compared | FlexDays
+# Best Keka Alternatives (2027): HR & Attendance | FlexDays
 
 Source: https://www.flexdays.app/keka-alternatives
 Last updated: 2026-12-18
@@ -7099,7 +7125,7 @@ Already have an account? Sign in
 
 ---
 
-# Best Harvest Alternatives (2027): Time Tracking & Invoicing | FlexDays
+# Best Harvest Alternatives (2027) for Time Tracking | FlexDays
 
 Source: https://www.flexdays.app/harvest-alternatives
 Last updated: 2026-12-18
@@ -7317,7 +7343,7 @@ Already have an account? Sign in
 
 ---
 
-# Best Toggl Track Alternatives (2027): Free & Cheaper Options | FlexDays
+# Best Toggl Track Alternatives (2027): Free Options | FlexDays
 
 Source: https://www.flexdays.app/toggl-alternatives
 Last updated: 2026-12-18
@@ -7551,7 +7577,7 @@ Already have an account? Sign in
 
 ---
 
-# Best Homebase Alternatives (2027) for Hourly & Multi-Location Teams | FlexDays
+# Best Homebase Alternatives (2027) for Hourly Teams | FlexDays
 
 Source: https://www.flexdays.app/homebase-alternatives
 Last updated: 2026-12-18
@@ -7769,7 +7795,7 @@ Already have an account? Sign in
 
 ---
 
-# Best When I Work Alternatives (2027): Free & Low-Cost Options | FlexDays
+# Best When I Work Alternatives (2027): Free Options | FlexDays
 
 Source: https://www.flexdays.app/when-i-work-alternatives
 Last updated: 2026-12-18
@@ -8229,7 +8255,7 @@ Already have an account? Sign in
 
 ---
 
-# Best Bayzat Alternatives (2027) for the UAE, Saudi Arabia and Beyond | FlexDays
+# Best Bayzat Alternatives (2027) for UAE & Saudi | FlexDays
 
 Source: https://www.flexdays.app/bayzat-alternatives
 Last updated: 2026-12-18
@@ -8452,7 +8478,7 @@ Already have an account? Sign in
 
 ---
 
-# Best Jisr Alternatives (2027) for Saudi Arabia and Beyond | FlexDays
+# Best Jisr Alternatives (2027) for Saudi Arabia | FlexDays
 
 Source: https://www.flexdays.app/jisr-alternatives
 Last updated: 2026-12-18
@@ -8694,7 +8720,7 @@ Already have an account? Sign in
 
 ---
 
-# Best Gusto Alternatives (2027): Payroll, PTO & Time Tracking | FlexDays
+# Best Gusto Alternatives (2027) for PTO & Payroll | FlexDays
 
 Source: https://www.flexdays.app/gusto-alternatives
 Last updated: 2026-12-18
@@ -8986,7 +9012,7 @@ That's exactly what FlexDays is for. It automates leave, timesheets, approvals, 
 
 ---
 
-# Free PTO Tracker & Time Off Tracking Software | FlexDays
+# Free PTO & Time Off Tracker for Small Businesses | FlexDays
 
 Source: https://www.flexdays.app/pto-tracker
 Last updated: 2026-12-14
@@ -9266,7 +9292,7 @@ Already have an account? Sign in
 
 ---
 
-# PTO Accrual Calculator: Hours per Pay Period & per Hour Worked | FlexDays
+# PTO Accrual Calculator: Per Pay Period & Per Hour | FlexDays
 
 Source: https://www.flexdays.app/pto-accrual-calculator
 Last updated: 2026-12-18
@@ -9400,7 +9426,7 @@ Already have an account? Sign in
 
 ---
 
-# Holiday Entitlement Calculator (UK): Days, Hours & Part-Time | FlexDays
+# UK Holiday Entitlement Calculator: Days & Hours | FlexDays
 
 Source: https://www.flexdays.app/holiday-entitlement-calculator
 Last updated: 2026-12-18

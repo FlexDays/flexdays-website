@@ -210,6 +210,8 @@ def build_tool(p):
     if p.get("js"):
         after = after.replace("</body>", f"<script>\n{p['js']}\n</script>\n</body>")
     out = head_tool(p["slug"], p["title"], p["desc"], p["crumb"], p["faq"]) + rest + main + after
+    if p.get("lang"):
+        out = out.replace('<html lang="en">', f'<html lang="{p["lang"]}">', 1)
     assert "—" not in out[out.index("<body"):], p["slug"] + ": em dash"
     (ROOT / f'{p["slug"]}.html').write_text(out, encoding="utf-8")
     return p["slug"] + ".html"
@@ -226,7 +228,7 @@ def accr_rows():
 
 PTO = {
     "slug": "pto-accrual-calculator",
-    "title": "PTO Accrual Calculator: Hours per Pay Period & per Hour Worked | FlexDays",
+    "title": "PTO Accrual Calculator: Per Pay Period & Per Hour | FlexDays",
     "desc": "Free PTO accrual calculator: turn a yearly PTO allowance into hours per pay period, per month or per hour worked, with a cap. Weekly, biweekly, semimonthly and monthly.",
     "crumb": "PTO accrual calculator",
     "tag": "Free calculator",
@@ -321,7 +323,8 @@ PTO = {
 UK_ROWS = [[f"{d} {'day' if d == 1 else 'days'}", f"{min(5.6 * d, 28):g} days", f"{min(5.6 * d, 28) * 8:g} hours"] for d in (1, 2, 3, 4, 5, 6)]
 UK = {
     "slug": "holiday-entitlement-calculator",
-    "title": "Holiday Entitlement Calculator (UK): Days, Hours & Part-Time | FlexDays",
+    "lang": "en-GB",
+    "title": "UK Holiday Entitlement Calculator: Days & Hours | FlexDays",
     "desc": "Free UK holiday entitlement calculator: statutory annual leave in days or hours for full-time and part-time staff, starters part way through the year and irregular hours (12.07%).",
     "crumb": "Holiday entitlement calculator",
     "tag": "Free calculator (UK)",

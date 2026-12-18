@@ -61,7 +61,7 @@ JIBBLE = {"name": "Jibble",
 PAGES = {
 # ─────────────────────────────────────────────────────────────── 1
 "bamboohr-alternatives": {
-    "title": "Best BambooHR Alternatives (2027): Cheaper & Free Options",
+    "title": "Best BambooHR Alternatives (2027): Cheaper & Free",
     "crumb": "BambooHR alternatives",
     "desc": "The best BambooHR alternatives for 2027, free and paid: FlexDays, Zoho People, Gusto, Connecteam and Factorial compared on price, leave, time tracking and payroll.",
     "h1": "The best BambooHR alternatives for 2027",
@@ -124,7 +124,7 @@ PAGES = {
 },
 # ─────────────────────────────────────────────────────────────── 2
 "clockify-alternatives": {
-    "title": "Best Clockify Alternatives (2027): Free & Paid Time Trackers",
+    "title": "Best Clockify Alternatives (2027): Free & Paid",
     "crumb": "Clockify alternatives",
     "desc": "The best Clockify alternatives for 2027: FlexDays, Toggl Track, TimeCamp, Jibble, Hubstaff and Harvest compared on free plans, time off and real monthly cost.",
     "h1": "The best Clockify alternatives for 2027",
@@ -191,7 +191,7 @@ PAGES = {
 },
 # ─────────────────────────────────────────────────────────────── 3
 "connecteam-alternatives": {
-    "title": "Best Connecteam Alternatives (2027) for Shift & Field Teams",
+    "title": "Best Connecteam Alternatives 2027 for Shift Teams",
     "crumb": "Connecteam alternatives",
     "desc": "The best Connecteam alternatives for 2027: FlexDays, Homebase, Deputy, When I Work and Jibble compared on time clock, leave, scheduling and monthly cost.",
     "h1": "The best Connecteam alternatives for 2027",
@@ -254,7 +254,7 @@ PAGES = {
 },
 # ─────────────────────────────────────────────────────────────── 4
 "keka-alternatives": {
-    "title": "Best Keka Alternatives (2027): HR & Attendance Software Compared",
+    "title": "Best Keka Alternatives (2027): HR & Attendance",
     "crumb": "Keka alternatives",
     "desc": "The best Keka alternatives for 2027: FlexDays, greytHR, Zoho People, Zimyo, Darwinbox and Jibble compared on leave, attendance, payroll and published prices.",
     "h1": "The best Keka alternatives for 2027",
@@ -315,7 +315,7 @@ PAGES = {
 },
 # ─────────────────────────────────────────────────────────────── 5
 "harvest-alternatives": {
-    "title": "Best Harvest Alternatives (2027): Time Tracking & Invoicing",
+    "title": "Best Harvest Alternatives (2027) for Time Tracking",
     "crumb": "Harvest alternatives",
     "desc": "The best Harvest alternatives for 2027: FlexDays, Clockify, Toggl Track, TimeCamp and Hubstaff compared on billable time, invoicing, approvals and cost.",
     "h1": "The best Harvest alternatives for 2027",
@@ -381,7 +381,7 @@ PAGES = {
 },
 # ─────────────────────────────────────────────────────────────── 6
 "toggl-alternatives": {
-    "title": "Best Toggl Track Alternatives (2027): Free & Cheaper Options",
+    "title": "Best Toggl Track Alternatives (2027): Free Options",
     "crumb": "Toggl Track alternatives",
     "desc": "The best Toggl Track alternatives for 2027: FlexDays, Clockify, TimeCamp, Harvest, Hubstaff and Jibble compared on free users, approvals and price per seat.",
     "h1": "The best Toggl Track alternatives for 2027",
@@ -447,7 +447,7 @@ PAGES = {
 },
 # ─────────────────────────────────────────────────────────────── 7
 "homebase-alternatives": {
-    "title": "Best Homebase Alternatives (2027) for Hourly & Multi-Location Teams",
+    "title": "Best Homebase Alternatives (2027) for Hourly Teams",
     "crumb": "Homebase alternatives",
     "desc": "The best Homebase alternatives for 2027: FlexDays, Connecteam, Deputy, When I Work and Jibble compared on time clock, PTO, locations and monthly cost.",
     "h1": "The best Homebase alternatives for 2027",
@@ -510,7 +510,7 @@ PAGES = {
 },
 # ─────────────────────────────────────────────────────────────── 8
 "when-i-work-alternatives": {
-    "title": "Best When I Work Alternatives (2027): Free & Low-Cost Options",
+    "title": "Best When I Work Alternatives (2027): Free Options",
     "crumb": "When I Work alternatives",
     "desc": "The best When I Work alternatives for 2027: FlexDays, Homebase, Connecteam, Deputy and Jibble compared on free plans, PTO, time clock and price per user.",
     "h1": "The best When I Work alternatives for 2027",
@@ -638,7 +638,7 @@ PAGES = {
 },
 # ─────────────────────────────────────────────────────────────── 10
 "bayzat-alternatives": {
-    "title": "Best Bayzat Alternatives (2027) for the UAE, Saudi Arabia and Beyond",
+    "title": "Best Bayzat Alternatives (2027) for UAE & Saudi",
     "crumb": "Bayzat alternatives",
     "desc": "The best Bayzat alternatives for 2027: FlexDays, ZenHR, Jisr, Zoho People and Darwinbox compared on published prices, setup time, payroll and leave.",
     "h1": "The best Bayzat alternatives for 2027",
@@ -699,7 +699,7 @@ PAGES = {
 },
 # ─────────────────────────────────────────────────────────────── 11
 "jisr-alternatives": {
-    "title": "Best Jisr Alternatives (2027) for Saudi Arabia and Beyond",
+    "title": "Best Jisr Alternatives (2027) for Saudi Arabia",
     "crumb": "Jisr alternatives",
     "desc": "The best Jisr alternatives for 2027: FlexDays, ZenHR, Bayzat, Daftra, Zoho People and Darwinbox compared on published prices, company size, payroll and leave.",
     "h1": "The best Jisr alternatives for 2027",
@@ -764,7 +764,7 @@ PAGES = {
 },
 # ─────────────────────────────────────────────────────────────── 12
 "gusto-alternatives": {
-    "title": "Best Gusto Alternatives (2027): Payroll, PTO & Time Tracking",
+    "title": "Best Gusto Alternatives (2027) for PTO & Payroll",
     "crumb": "Gusto alternatives",
     "desc": "The best Gusto alternatives for 2027: QuickBooks Payroll, Justworks, Rippling and FlexDays compared on payroll, PTO, time tracking and monthly cost.",
     "h1": "The best Gusto alternatives for 2027",
