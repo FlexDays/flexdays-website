@@ -18,7 +18,8 @@ def wrap(m):
 
 
 VENDORS = re.compile(r'Gusto|BambooHR|Zoho|Connecteam|Factorial|Toggl|Clockify|Harvest|Hubstaff|TimeCamp|Jibble|Homebase|'
-                     r'QuickBooks|Deputy|LeaveBoard|Timetastic|Vacation Tracker|Daftra|Bayzat|Jisr|ZenHR|دفترة|بيزات|جسر')
+                     r'QuickBooks|Deputy|LeaveBoard|Timetastic|Vacation Tracker|Daftra|Bayzat|Jisr|ZenHR|When I Work|Keka|greytHR|'
+                     r'Darwinbox|Zimyo|Justworks|Rippling|دفترة|بيزات|جسر')
 BLOCK = re.compile(r'<(?:/?p|/?li|/?td|/?th|/?tr|/?h\d|/?div|summary|/summary|details)\b[^>]*>|(?<=[.!?؟])\s')
 
 
