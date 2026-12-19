@@ -1346,7 +1346,9 @@
   .hero-news .icon { width: 16px; height: 16px; }
   [dir="rtl"] .hero-news .icon { transform: scaleX(-1); }
   .hero-v2 h1 { font-size: clamp(40px, 6.4vw, 76px); line-height: 1.04; letter-spacing: -.035em; max-width: 920px; margin: 0 auto 22px; }
-  [dir="rtl"] .hero-v2 h1 { letter-spacing: 0; line-height: 1.2; }
+  [dir="rtl"] .hero-v2 h1 { letter-spacing: 0; line-height: 1.2; max-width: 1000px; }
+  /* Arabic: keep "أخيرًا في تطبيق موارد بشرية واحد." together on its own line */
+  [dir="rtl"] .hero-v2 .hero-accent { display: block; }
   .hero-v2 .hero-accent { color: var(--blue); }
   .hero-v2 p.hero-lede { font-size: clamp(17px, 2vw, 20px); line-height: 1.6; max-width: 660px; margin: 0 auto 32px; color: #55555f; }
   .hero-v2 .hero-actions { justify-content: center; }
@@ -1503,7 +1505,7 @@
   <div class="blob blob-1"></div>
   <div class="blob blob-2"></div>
   <div class="container hero-center">
-    <h1>الإجازات والجداول الزمنية وتتبّع الوقت. <span class="hero-accent">أخيرًا في <span class="one-app">تطبيق موارد بشرية واحد.<svg class="oa-swoosh" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="oa-grad" x1="0" x2="1"><stop offset="0" stop-color="#1679d7"/><stop offset=".55" stop-color="#09bccc"/><stop offset="1" stop-color="#06bbae"/></linearGradient></defs><path d="M6 14 C 70 4, 170 2, 294 11"/></svg></span></span></h1>
+    <h1>الإجازات والحضور والانصراف والجداول الزمنية وتتبّع الوقت. <span class="hero-accent">أخيرًا في <span class="one-app">تطبيق موارد بشرية واحد.<svg class="oa-swoosh" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="oa-grad" x1="0" x2="1"><stop offset="0" stop-color="#1679d7"/><stop offset=".55" stop-color="#09bccc"/><stop offset="1" stop-color="#06bbae"/></linearGradient></defs><path d="M6 14 C 70 4, 170 2, 294 11"/></svg></span></span></h1>
     <p class="hero-for" aria-label="مصمَّم من أجل مديري الموارد البشرية وقادة الفرق والموظفين والشركات بكل أحجامها"><span aria-hidden="true">مصمَّم من أجل <span class="hx-type" data-words="مديري الموارد البشرية|قادة الفرق|الموظفين|الشركات بكل أحجامها">مديري الموارد البشرية</span></span></p>
     <p class="hero-lede">طلبات وموافقات وأرصدة وساعات عمل متطابقة دائمًا، لأنها كلها تعمل على جدول واحد. الإعداد في خمس دقائق، ومجاني لأول 10 موظفين.</p>
     <div class="hero-actions">
@@ -1656,7 +1658,7 @@
   <div class="container mods-inner">
     <header class="mods-head reveal">
       <span class="mods-tag">منصة واحدة</span>
-      <h2>أربع وحدات أساسية. وكل ما تحتاجه مدمج فيها.</h2>
+      <h2>خمس وحدات أساسية. وكل ما تحتاجه مدمج فيها.</h2>
       <p>الإجازات والحضور والجداول الزمنية وتتبّع الوقت وأخبار الشركة تتشارك نفس الموظفين وجداول العمل والتقويم، فلا يُدخَل أي شيء مرتين.</p>
     </header>
     <div class="mods-grid" data-reveal="stagger">
@@ -1669,6 +1671,16 @@
           <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>تتبّع تلقائي للأرصدة</span></li>
         </ul>
         <a class="mod-more" href="/ar/leave-management-software">استكشف الإجازات <span aria-hidden="true">←</span></a>
+      </article>
+      <article class="mod mod--violet">
+        <div class="mod-icon"><svg class="icon" aria-hidden="true"><use href="#i-fingerprint"/></svg></div>
+        <h3>الحضور والانصراف</h3>
+        <p>يضغط الموظف «وصول» و«مغادرة» من هاتفه. يُطابَق كل تسجيل مع موقع المكتب ويُوثَّق ببصمة الوجه أو الإصبع.</p>
+        <ul class="mod-list">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>التحقق من موقع المكتب ورصد المواقع المزيّفة</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>التأخير والخروج المبكر والغياب في نظرة واحدة</span></li>
+        </ul>
+        <a class="mod-more" href="/ar/attendance-tracking-software">استكشف الحضور والانصراف <span aria-hidden="true">←</span></a>
       </article>
       <article class="mod mod--cyan">
         <div class="mod-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></div>
