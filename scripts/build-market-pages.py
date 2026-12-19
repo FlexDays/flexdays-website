@@ -1,0 +1,486 @@
+#!/usr/bin/env python3
+"""Builds the country pages for leave and attendance:
+
+  hr-software-uae.html, ar/hr-software-uae.html                    (UAE: "hr software uae", "attendance system uae")
+  attendance-system-egypt.html, ar/attendance-system-egypt.html    (Egypt: "نظام حضور وانصراف", "برنامج حضور وانصراف")
+
+The shell (head, CSS, nav, get started, footer, scripts) comes from leave-management-software-saudi-arabia.html and
+its Arabic twin. Facts were checked on 19 December 2026:
+  UAE: u.ae Types of leaves (updated 14 Oct 2026) and the MOHRE workers' rights page on working hours.
+  Spain and Germany: the Workers' Statute, the BAG decision and law firm summaries (fines and draft status are flagged as such).
+  Egypt: EY's summary of Labour Law No. 14 of 2025 (the law text itself was not checked; hours and overtime are left out).
+Rules: no em dashes, professional tone, guide not legal advice, sources linked, FlexDays prices only as $2 amounts
+(the Worker shows EGP to visitors in Egypt; never write another country's price into a page).
+Run: python3 scripts/build-market-pages.py
+"""
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE = "https://www.flexdays.app"
+TODAY = "2026-12-19"
+TPL_SLUG = "leave-management-software-saudi-arabia"
+
+
+def ext(url, text):
+    return f'<a href="{url}" rel="nofollow noopener" target="_blank">{text}</a>'
+
+
+UAE_SRC = [("https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/Types-of-leaves", "Types of leave in the private sector (u.ae)"),
+           ("https://mohre.gov.ae/en/media-center/awareness-and-guidance/workers-rights.aspx", "Working hours and workers' rights (mohre.gov.ae)")]
+UAE_SRC_AR = [(u, t) for u, t in [(UAE_SRC[0][0], "أنواع الإجازات في القطاع الخاص (u.ae)"), (UAE_SRC[1][0], "ساعات العمل وحقوق العمال (mohre.gov.ae)")]]
+EG_SRC = [("https://www.ey.com/en_gl/technical/tax-alerts/egypt-enacts-new-labor-law-with-changes-affecting-employers-beginning-1-september-2025", "Egypt enacts new labor law (EY)")]
+EG_SRC_AR = [(EG_SRC[0][0], "مصر تصدر قانون عمل جديدًا (EY)")]
+
+ES_SRC = [("https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430", "Workers' Statute, Article 34.9 (boe.es)"),
+          ("https://www.cuatrecasas.com/es/spain/laboral/art/registro-jornada-laboral-espana-rd", "The proposed Royal Decree on working time registration (Cuatrecasas)"),
+          ("https://delaguialuzon.com/en/blog/working-time-register-spain/", "Working time register in Spain, status in November 2026 (De la Guía Luzón)"),
+          ("https://curia.europa.eu/juris/liste.jsf?num=C-55/18", "Case C-55/18, CCOO v Deutsche Bank (curia.europa.eu)")]
+DE_SRC = [("https://www.bundesarbeitsgericht.de/entscheidung/1-abr-22-21/", "BAG, 13 September 2022, 1 ABR 22/21 (bundesarbeitsgericht.de)"),
+          ("https://www.gesetze-im-internet.de/arbzg/__16.html", "Working Time Act, section 16 (gesetze-im-internet.de)"),
+          ("https://www.haufe.de/oeffentlicher-dienst/personal-tarifrecht/gesetz-zur-erfassung-der-arbeitszeit_144_592420.html", "Ministry draft on recording working time (Haufe)"),
+          ("https://curia.europa.eu/juris/liste.jsf?num=C-55/18", "Case C-55/18, CCOO v Deutsche Bank (curia.europa.eu)")]
+
+FD_RECORD = [
+    "<strong>A daily record for every employee.</strong> Each arrival and departure is saved with the date, time and matched location, from the phone or from clock in and out with breaks.",
+    "<strong>Proof of who recorded it.</strong> Records are signed by the employee's registered phone after a Face ID or fingerprint check. FlexDays never receives the biometric data itself.",
+    "<strong>Employees see their own records.</strong> Each person sees their attendance days in the app, and worked hours on their own timesheet.",
+    "<strong>Ready to hand over.</strong> Export daily, summary and audit reports to Excel or CSV whenever HR, a works council or an inspector asks.",
+    "<strong>Private by design.</strong> Only the matched location is stored, never the exact position, and FlexDays is hosted in the European Union (the Netherlands).",
+]
+FD_WORTH = [
+    "HR corrections are flagged on the record, and a voided record keeps who voided it and why. Earlier versions of an edited record are kept in FlexDays' audit log, but the portal does not show that history yet.",
+    "FlexDays does not run payroll. Export hours and leave to Excel or CSV for your payroll provider.",
+    "Whether a system meets your country's rules depends on how you set it up and on local agreements. Check with your adviser.",
+]
+
+PAGES = [
+    # ───────────────────────────────────────────── UAE, English
+    dict(lang="en", slug="hr-software-uae", tag="United Arab Emirates",
+         title="HR Software for the UAE: Leave &amp; Attendance | FlexDays",
+         name="HR software for the UAE: leave and attendance",
+         desc="Leave and attendance software for UAE companies: UAE Labour Law leave types, phone-verified attendance for every branch, English and Arabic. 10 employees free.",
+         crumb="HR software for the UAE",
+         h1="HR software for the UAE: leave and attendance",
+         lede="The leave every UAE private-sector employee is entitled to, the working hours rules that matter for attendance, and how to run both in FlexDays in English or Arabic.",
+         meta="Updated 19 December 2026. Rules checked against the UAE Government portal (u.ae) and the Ministry of Human Resources and Emiratisation (MOHRE). This page is a guide, not legal advice.",
+         short="Under the UAE Labour Law (Federal Decree-Law No. 33 of 2021), private-sector employees get <strong>30 days of paid annual leave</strong> after a year of service, up to <strong>90 days of sick leave</strong> a year after probation, and work at most <strong>8 hours a day or 48 a week</strong>, with <strong>2 hours less a day in Ramadan</strong>. <strong>FlexDays</strong> runs each leave type with automatic balances and approvals, and tracks attendance on employees' own phones with Face ID or fingerprint proof at every branch. It is free for your first 10 employees, in English or Arabic.",
+         law_tag="The law", law_h2="UAE leave entitlements at a glance", law_cols=["Leave type", "What the law gives"],
+         law=[("Annual leave", "30 days of fully paid leave a year after one year of service. Between 6 months and 1 year of service, 2 days for each month worked."),
+              ("Sick leave", "Up to 90 days a year after probation: the first 15 days at full pay, the next 30 at half pay, the remaining 45 unpaid."),
+              ("Maternity leave", "60 days: 45 at full pay and 15 at half pay, which can start up to 30 days before the expected delivery date."),
+              ("Parental leave", "5 working days, paid, for the mother or the father, taken within 6 months of the birth."),
+              ("Bereavement", "5 days for a spouse; 3 days for a parent, child, brother or sister, grandchild or grandparent."),
+              ("Study leave", "10 working days a year to sit exams, after 2 years of service, for study at an institution accredited in the UAE."),
+              ("Weekly rest", "At least one paid rest day a week.")],
+         law_foot="Source: UAE Government portal, Types of leave in the private sector, under Federal Decree-Law No. 33 of 2021 on the regulation of labour relations.",
+         rules_tag="Attendance rules", rules_h2="Working hours rules that shape attendance",
+         rules=["<strong>8 hours a day, 48 a week.</strong> That is the normal maximum for private-sector employees, according to MOHRE.",
+                "<strong>2 hours less a day in Ramadan.</strong> Normal working time is reduced by two hours during the holy month, so update work schedules before Ramadan starts.",
+                "<strong>Overtime is capped.</strong> No more than 2 hours of overtime a day, and total working hours must not pass 144 every 3 weeks.",
+                "<strong>Work on a rest day or leave day costs more.</strong> The employee gets another rest day, or pay plus at least 50% of the basic wage.",
+                "<strong>Weekends differ by company.</strong> Many private companies follow Saturday and Sunday, others keep Friday. Set the work week per location so days off never show as absences."],
+         att_tag="Attendance", att_h2="Attendance for UAE teams, without fingerprint machines",
+         att_us_h="What you get",
+         att_us=["<strong>Arrivals proven by the phone.</strong> Employees tap Arrive and Leave in the app. Each record is signed by their registered phone after a Face ID or fingerprint check, so no one can record attendance for a colleague without it showing.",
+                 "<strong>Every emirate and site on the map.</strong> Give each office, branch, store or site a pin with a radius. Arrivals match any of your locations, or show as outside for field staff.",
+                 "<strong>Late arrivals against the schedule.</strong> Late arrivals, early leavers and missing departures are measured against each employee's work schedule, after the grace period you choose.",
+                 "<strong>Leave and holidays understood.</strong> Approved leave, UAE public holidays and weekly rest days show as such, never as absences.",
+                 "<strong>One app for a mixed team.</strong> Every employee picks English or Arabic, on iOS, Android and the web."],
+         att_other_h="Worth knowing",
+         att_other=["It doesn't connect to wall-mounted fingerprint devices. Attendance runs on your employees' phones.",
+                    "It doesn't run payroll or WPS. Export attendance, timesheets and leave to Excel or CSV for whoever runs payroll.",
+                    "Arrivals are never blocked. A record from a new phone, from outside every location or with fake GPS is saved and flagged for HR to review.",
+                    "Only the matched location is stored, never the exact position, and face or fingerprint data never leaves the phone."],
+         att_link=("/attendance-tracking-software", "How FlexDays attendance works"),
+         fd_tag="In FlexDays", fd_h2="How to set up UAE leave in FlexDays",
+         fd=["<strong>One leave type per entitlement.</strong> Create Annual, Sick, Maternity, Parental, Bereavement and Study leave, each with its own balance and approval chain.",
+             "<strong>Balances that stay right.</strong> Balances update the moment a request is approved, cancelled or changed, and carry-over moves unused days into the next year.",
+             "<strong>UAE public holidays built in.</strong> Holidays are applied automatically by location, so they are never deducted from annual leave.",
+             "<strong>Start mid-year.</strong> Import employees and their remaining balances from one Excel sheet on any day of the year."],
+         price_tag="Pricing", price_h2="What it costs a UAE company",
+         price_foot="Only employees beyond 10 are charged, at $2 each per month, charged in US dollars. Every company gets its first 30 days free at any size, with no setup fees and an optional free 15-minute setup call in English or Arabic.",
+         price_rows=[("Up to 10 employees", "Free, no time limit"), ("25 employees", "$30"), ("50 employees", "$80"), ("100 employees", "$180")],
+         price_cols=["Team size", "FlexDays per month"], start="Start free",
+         sources=UAE_SRC,
+         faq=[("How many days of annual leave do employees get in the UAE?", "Private-sector employees get 30 days of fully paid annual leave a year once they complete one year of service. Between 6 months and 1 year of service they get 2 days for each month worked."),
+              ("How does sick leave work in the UAE?", "After probation, an employee can take up to 90 days of sick leave a year: the first 15 days at full pay, the next 30 at half pay and the remaining 45 unpaid."),
+              ("What are working hours during Ramadan in the UAE?", "MOHRE says normal working time is reduced by two hours a day during Ramadan, against the usual maximum of 8 hours a day or 48 a week."),
+              ("Can FlexDays replace a fingerprint attendance machine?", "Yes, for most offices, stores and sites. Employees record arrivals on their own phones with Face ID or fingerprint, matched to each location, so there is no device to buy or maintain. FlexDays does not connect to existing fingerprint machines."),
+              ("Does FlexDays run payroll or WPS?", "No. FlexDays handles leave, attendance, timesheets and time tracking, and exports them to Excel or CSV for your payroll provider or WPS agent."),
+              ("Is FlexDays free for UAE companies, and is it in Arabic?", "Yes. FlexDays is free for your first 10 employees with no time limit, then $2 per employee per month only for employees beyond 10. The whole app works in Arabic with a right-to-left layout, and in English.")],
+         related=[("/attendance-tracking-software", "Attendance tracking software"), ("/blog/uae-public-holidays-2027", "UAE public holidays 2027"), ("/flexdays-vs-bayzat", "FlexDays vs Bayzat"), ("/bayzat-alternatives", "Bayzat alternatives"), ("/hr-software-mena", "HR software for the Middle East")]),
+    # ───────────────────────────────────────────── UAE, Arabic
+    dict(lang="ar", slug="hr-software-uae", tag="الإمارات العربية المتحدة",
+         title="برنامج موارد بشرية في الإمارات: الإجازات والحضور | FlexDays",
+         name="برنامج موارد بشرية في الإمارات: الإجازات والحضور والانصراف",
+         desc="برنامج إجازات وحضور وانصراف للشركات في الإمارات: أنواع الإجازات حسب قانون العمل، وحضور مُثبَت بالهاتف لكل فرع، بالعربية والإنجليزية. أول 10 موظفين مجانًا.",
+         crumb="برنامج موارد بشرية في الإمارات",
+         h1="برنامج موارد بشرية في الإمارات: الإجازات والحضور والانصراف",
+         lede="الإجازات التي يستحقها كل موظف في القطاع الخاص الإماراتي، وقواعد ساعات العمل المهمة للحضور، وكيف تديرها كلها في FlexDays بالعربية أو الإنجليزية.",
+         meta="آخر تحديث 19 ديسمبر 2026. راجعنا القواعد على البوابة الرسمية لحكومة الإمارات (u.ae) ووزارة الموارد البشرية والتوطين. هذه الصفحة دليل، وليست استشارة قانونية.",
+         short="وفق قانون العمل الإماراتي (المرسوم بقانون اتحادي رقم 33 لسنة 2021)، يحصل موظف القطاع الخاص على <strong>30 يومًا إجازة سنوية مدفوعة</strong> بعد سنة خدمة، وحتى <strong>90 يومًا إجازة مرضية</strong> في السنة بعد فترة التجربة، ويعمل بحد أقصى <strong>8 ساعات يوميًا أو 48 ساعة أسبوعيًا</strong>، مع <strong>ساعتين أقل يوميًا في رمضان</strong>. يدير <strong>FlexDays</strong> كل نوع إجازة بأرصدة وموافقات تلقائية، ويسجّل الحضور من هواتف الموظفين بإثبات بصمة الوجه أو الإصبع في كل فرع. مجاني لأول 10 موظفين، بالعربية أو الإنجليزية.",
+         law_tag="القانون", law_h2="الإجازات في قانون العمل الإماراتي في لمحة", law_cols=["نوع الإجازة", "ما يمنحه القانون"],
+         law=[("الإجازة السنوية", "30 يومًا مدفوعة بالكامل في السنة بعد سنة خدمة. وبين 6 أشهر وسنة خدمة، يومان عن كل شهر عمل."),
+              ("الإجازة المرضية", "حتى 90 يومًا في السنة بعد فترة التجربة: أول 15 يومًا بأجر كامل، ثم 30 يومًا بنصف الأجر، والـ45 الباقية دون أجر."),
+              ("إجازة الوضع", "60 يومًا: 45 بأجر كامل و15 بنصف الأجر، ويمكن أن تبدأ قبل الموعد المتوقع للولادة بـ30 يومًا."),
+              ("إجازة الوالدين", "5 أيام عمل مدفوعة للأم أو الأب، تُؤخذ خلال 6 أشهر من الولادة."),
+              ("إجازة الحداد", "5 أيام لوفاة الزوج أو الزوجة، و3 أيام لوفاة الأب أو الأم أو الابن أو الأخ أو الأخت أو الحفيد أو الجد."),
+              ("إجازة الدراسة", "10 أيام عمل في السنة لأداء الامتحانات، بعد سنتين من الخدمة، للدراسة في مؤسسة معتمدة في الدولة."),
+              ("الراحة الأسبوعية", "يوم راحة مدفوع واحد على الأقل في الأسبوع.")],
+         law_foot="المصدر: البوابة الرسمية لحكومة الإمارات، أنواع الإجازات في القطاع الخاص، وفق المرسوم بقانون اتحادي رقم 33 لسنة 2021 بشأن تنظيم علاقات العمل.",
+         rules_tag="قواعد الحضور", rules_h2="قواعد ساعات العمل التي تحدد الحضور",
+         rules=["<strong>8 ساعات يوميًا، 48 أسبوعيًا.</strong> هذا هو الحد الأقصى المعتاد لموظفي القطاع الخاص بحسب وزارة الموارد البشرية والتوطين.",
+                "<strong>ساعتان أقل يوميًا في رمضان.</strong> تُخفَّض ساعات العمل المعتادة ساعتين خلال الشهر الكريم، فحدّث جداول العمل قبل بداية رمضان.",
+                "<strong>للعمل الإضافي حد أقصى.</strong> لا يزيد على ساعتين يوميًا، ولا يتجاوز مجموع ساعات العمل 144 ساعة كل 3 أسابيع.",
+                "<strong>العمل في يوم الراحة أو الإجازة له مقابل.</strong> يحصل الموظف على يوم راحة بديل، أو على أجره مع 50% على الأقل من الأجر الأساسي.",
+                "<strong>عطلة نهاية الأسبوع تختلف بين الشركات.</strong> كثير من الشركات الخاصة تعتمد السبت والأحد، وبعضها يبقي الجمعة. حدّد أسبوع العمل لكل موقع حتى لا تظهر أيام الراحة كغياب."],
+         att_tag="الحضور", att_h2="الحضور والانصراف لفرق الإمارات، دون أجهزة بصمة",
+         att_us_h="ما تحصل عليه",
+         att_us=["<strong>وصول مُثبَت بالهاتف.</strong> يضغط الموظفون «وصول» و«مغادرة» في التطبيق، ويُوقَّع كل سجل بهاتف الموظف المسجّل بعد التحقق ببصمة الوجه أو الإصبع، فلا يستطيع أحد التسجيل نيابةً عن زميله دون أن يظهر ذلك.",
+                 "<strong>كل إمارة وموقع على الخريطة.</strong> ضع نقطة بنطاق محدد لكل مكتب أو فرع أو متجر أو موقع عمل. يُطابَق الوصول مع أي موقع من مواقعك، أو يظهر خارج النطاق للموظفين الميدانيين.",
+                 "<strong>التأخير حسب جدول العمل.</strong> يُقاس التأخير والانصراف المبكر وعدم تسجيل المغادرة حسب جدول عمل كل موظف، بعد فترة السماح التي تحددها.",
+                 "<strong>يعرف الإجازات والعطلات.</strong> الإجازات المعتمدة والعطلات الرسمية في الإمارات وأيام الراحة الأسبوعية تظهر كما هي، لا كغياب.",
+                 "<strong>تطبيق واحد لفريق متنوع.</strong> يختار كل موظف العربية أو الإنجليزية، على iOS وAndroid والويب."],
+         att_other_h="من المفيد أن تعرف",
+         att_other=["لا يتصل بأجهزة البصمة المثبتة على الحائط. الحضور يعمل من هواتف موظفيك.",
+                    "لا يدير الرواتب ولا نظام حماية الأجور (WPS). صدّر الحضور والجداول الزمنية والإجازات إلى Excel أو CSV لمن يدير الرواتب.",
+                    "لا يُمنع أي تسجيل. السجل من هاتف جديد، أو من خارج كل المواقع، أو بموقع مزيف، يُحفظ ويُعلَّم لمراجعة الموارد البشرية.",
+                    "نحفظ الموقع المطابق فقط، لا الموقع الدقيق، وبيانات الوجه والبصمة لا تغادر الهاتف."],
+         att_link=("/ar/attendance-tracking-software", "كيف يعمل الحضور في FlexDays"),
+         fd_tag="في FlexDays", fd_h2="كيف تُعدّ إجازات الإمارات في FlexDays",
+         fd=["<strong>نوع إجازة لكل استحقاق.</strong> أنشئ الإجازة السنوية والمرضية والوضع والوالدين والحداد والدراسة، ولكل منها رصيدها وسلسلة موافقاتها.",
+             "<strong>أرصدة صحيحة دائمًا.</strong> تتحدث الأرصدة لحظة اعتماد الطلب أو إلغائه أو تعديله، وينقل الترحيل الأيام غير المستخدمة إلى السنة التالية.",
+             "<strong>عطلات الإمارات الرسمية مدمجة.</strong> تُطبَّق العطلات تلقائيًا حسب الموقع، فلا تُخصم من الإجازة السنوية أبدًا.",
+             "<strong>ابدأ في منتصف السنة.</strong> استورد الموظفين وأرصدتهم المتبقية من ملف Excel واحد في أي يوم من السنة."],
+         price_tag="الأسعار", price_h2="التكلفة على شركة في الإمارات",
+         price_foot="لا تدفع إلا عن الموظفين بعد العشرة الأوائل، بسعر $2 لكل موظف شهريًا، ويُحصَّل بالدولار الأمريكي. كل شركة تحصل على أول 30 يومًا مجانًا مهما كان حجمها، دون رسوم إعداد، مع مكالمة إعداد مجانية اختيارية مدتها 15 دقيقة بالعربية أو الإنجليزية.",
+         price_rows=[("حتى 10 موظفين", "مجانًا، دون حد زمني"), ("25 موظفًا", "$30"), ("50 موظفًا", "$80"), ("100 موظف", "$180")],
+         price_cols=["حجم الفريق", "FlexDays شهريًا"], start="ابدأ مجانًا",
+         sources=UAE_SRC_AR,
+         faq=[("كم يومًا إجازة سنوية يحصل عليها الموظف في الإمارات؟", "يحصل موظف القطاع الخاص على 30 يومًا إجازة سنوية مدفوعة بالكامل في السنة بعد إكمال سنة خدمة. وبين 6 أشهر وسنة خدمة يحصل على يومين عن كل شهر عمل."),
+              ("كيف تعمل الإجازة المرضية في الإمارات؟", "بعد فترة التجربة يمكن للموظف أن يأخذ حتى 90 يومًا إجازة مرضية في السنة: أول 15 يومًا بأجر كامل، ثم 30 يومًا بنصف الأجر، والـ45 الباقية دون أجر."),
+              ("كم ساعات العمل في رمضان في الإمارات؟", "بحسب وزارة الموارد البشرية والتوطين تُخفَّض ساعات العمل المعتادة ساعتين يوميًا خلال رمضان، مقابل الحد المعتاد البالغ 8 ساعات يوميًا أو 48 ساعة أسبوعيًا."),
+              ("هل يمكن أن يحل FlexDays محل جهاز البصمة للحضور؟", "نعم، في أغلب المكاتب والمتاجر ومواقع العمل. يسجّل الموظفون وصولهم من هواتفهم ببصمة الوجه أو الإصبع، مطابَقًا مع كل موقع، فلا جهاز تشتريه أو تصونه. ولا يتصل FlexDays بأجهزة البصمة الموجودة لديك."),
+              ("هل يدير FlexDays الرواتب أو نظام حماية الأجور؟", "لا. يدير FlexDays الإجازات والحضور والجداول الزمنية وتتبّع الوقت، ويصدّرها إلى Excel أو CSV لمزوّد الرواتب أو وكيل نظام حماية الأجور."),
+              ("هل FlexDays مجاني للشركات في الإمارات، وهل هو بالعربية؟", "نعم. FlexDays مجاني لأول 10 موظفين دون حد زمني، ثم $2 لكل موظف شهريًا للموظفين بعد العشرة الأوائل فقط. والتطبيق كاملًا متاح بالعربية بواجهة من اليمين إلى اليسار، وبالإنجليزية.")],
+         related=[("/ar/attendance-tracking-software", "نظام الحضور والانصراف"), ("/ar/flexdays-vs-bayzat", "FlexDays مقابل بيزات"), ("/ar/bayzat-alternatives", "بدائل بيزات"), ("/ar/hr-software-mena", "برامج الموارد البشرية للشرق الأوسط")]),
+    # ───────────────────────────────────────────── Egypt, Arabic (the main Egypt page)
+    dict(lang="ar", slug="attendance-system-egypt", tag="مصر",
+         title="نظام حضور وانصراف للشركات في مصر | FlexDays",
+         name="نظام حضور وانصراف للشركات في مصر",
+         desc="نظام حضور وانصراف للشركات في مصر من هاتف الموظف بدل جهاز البصمة، مع الإجازات حسب قانون العمل الجديد 14 لسنة 2025. أول 10 موظفين مجانًا.",
+         crumb="نظام حضور وانصراف في مصر",
+         h1="نظام حضور وانصراف للشركات في مصر، من هاتف الموظف",
+         lede="بديل جهاز البصمة لكل فروعك، والإجازات كما ينظمها قانون العمل الجديد، في تطبيق واحد بالعربية.",
+         meta="آخر تحديث 19 ديسمبر 2026. راجعنا ملخص EY لقانون العمل رقم 14 لسنة 2025. هذه الصفحة دليل، وليست استشارة قانونية.",
+         short="أغلب الشركات في مصر تسجّل الحضور بجهاز بصمة لكل فرع. في <strong>FlexDays</strong> يضغط الموظف «وصول» من هاتفه، فيُوقَّع السجل ببصمة الوجه أو الإصبع ويُطابَق مع موقع الفرع، <strong>دون أي جهاز تشتريه أو تصونه</strong>. ومع قانون العمل الجديد <strong>(رقم 14 لسنة 2025، المطبَّق منذ 1 سبتمبر 2025)</strong> تبدأ الإجازة السنوية من <strong>15 يوم عمل</strong> في السنة الأولى، ويدير FlexDays أرصدتها وموافقاتها تلقائيًا. مجاني لأول 10 موظفين.",
+         law_tag="القانون", law_h2="الإجازات في قانون العمل الجديد في لمحة", law_cols=["نوع الإجازة", "ما يمنحه القانون"],
+         law=[("الإجازة السنوية", "15 يوم عمل في السنة الأولى، ثم 21 يومًا، و30 يومًا بعد 10 سنوات كاملة من الخدمة."),
+              ("ذوو الإعاقة", "45 يومًا إجازة سنوية من بداية الخدمة."),
+              ("إجازة الوضع", "4 أشهر مدفوعة، حتى 3 مرات طوال مدة الخدمة."),
+              ("إجازة الأبوة", "يوم واحد عند ولادة الطفل، حتى 3 مرات، ولا يُخصم من الإجازة السنوية."),
+              ("إجازة الامتحانات", "بأجر عن أيام الامتحان الفعلية، ولا تُخصم من الإجازة السنوية، مع إخطار صاحب العمل قبلها بـ10 أيام."),
+              ("ملف الموظف", "يحتفظ صاحب العمل بملف كل موظف لمدة 5 سنوات بعد انتهاء خدمته.")],
+         law_foot="المصدر: قانون العمل رقم 14 لسنة 2025، كما لخّصته EY. يحل محل القانون رقم 12 لسنة 2003. راجع نص القانون واللائحة التنفيذية قبل اتخاذ قرار.",
+         rules_tag="جهاز البصمة", rules_h2="لماذا تنتقل الشركات من جهاز البصمة إلى الهاتف",
+         rules=["<strong>جهاز لكل فرع.</strong> كل فرع جديد يعني جهازًا جديدًا وتركيبًا وصيانة، وملف تصدير منفصلًا يُدمج يدويًا في Excel.",
+                "<strong>الموظفون الميدانيون خارج الحساب.</strong> المندوبون وفرق الصيانة والمواقع لا يصلون إلى الجهاز، فيُسجَّل حضورهم على الورق أو عبر واتساب.",
+                "<strong>الجهاز لا يعرف الإجازات.</strong> من كان في إجازة معتمدة أو عطلة رسمية يظهر غائبًا حتى يراجعه أحد.",
+                "<strong>الأعطال توقف التسجيل.</strong> إذا تعطّل الجهاز أو انقطعت الكهرباء ضاع يوم من السجلات.",
+                "<strong>FlexDays لا يمنع أحدًا.</strong> كل سجل يُحفظ، وما لم يُثبَت يُعلَّم لمراجعة الموارد البشرية، فلا يخسر موظف يومه بسبب مشكلة في الهاتف."],
+         att_tag="الحضور", att_h2="كيف يعمل الحضور والانصراف في FlexDays",
+         att_us_h="ما تحصل عليه",
+         att_us=["<strong>وصول مُثبَت بالهاتف.</strong> يُوقَّع كل سجل بهاتف الموظف المسجّل بعد التحقق ببصمة الوجه أو الإصبع، فلا يستطيع أحد التسجيل نيابةً عن زميله دون أن يظهر ذلك.",
+                 "<strong>كل فرع على الخريطة.</strong> ضع نقطة بنطاق محدد لكل فرع أو مخزن أو موقع عمل، في القاهرة أو الإسكندرية أو أي محافظة. ويظهر الموظف الميداني خارج النطاق بدل أن يُمنع.",
+                 "<strong>التأخير حسب جدول العمل.</strong> يُقاس التأخير والانصراف المبكر وعدم تسجيل المغادرة حسب جدول عمل كل موظف، بعد فترة السماح التي تحددها.",
+                 "<strong>يعرف الإجازات والعطلات.</strong> الإجازات المعتمدة والعطلات الرسمية في مصر وأيام الراحة الأسبوعية تظهر كما هي، لا كغياب.",
+                 "<strong>تقارير جاهزة.</strong> تقارير يومية وملخص والعدد في كل فرع ومراجعة الإثبات، بصيغة Excel أو CSV."],
+         att_other_h="من المفيد أن تعرف",
+         att_other=["لا يتصل بأجهزة البصمة الموجودة. الحضور يعمل من هواتف موظفيك على iOS وAndroid.",
+                    "لا يدير الرواتب أو التأمينات. صدّر الحضور والإجازات إلى Excel أو CSV لمن يدير الرواتب.",
+                    "نحفظ الموقع المطابق فقط، لا الموقع الدقيق، وبيانات الوجه والبصمة لا تغادر الهاتف.",
+                    "يمكن إعفاء الموظف الذي لا يدعم هاتفه البصمة من التحقق بالهاتف، ويظل وصوله مطابَقًا مع المواقع."],
+         att_link=("/ar/attendance-tracking-software", "كل تفاصيل نظام الحضور والانصراف"),
+         fd_tag="في FlexDays", fd_h2="كيف تُعدّ الإجازات حسب القانون الجديد",
+         fd=["<strong>نوع إجازة لكل استحقاق.</strong> أنشئ الإجازة السنوية والوضع والأبوة والامتحانات وغيرها، ولكل منها رصيدها وسلسلة موافقاتها.",
+             "<strong>رفع الرصيد مع الأقدمية.</strong> عندما يكمل الموظف سنته الأولى أو 10 سنوات، حدّث رصيده من صفحته أو دفعة واحدة من ملف Excel.",
+             "<strong>عطلات مصر الرسمية مدمجة.</strong> تُطبَّق تلقائيًا، فلا تُخصم من الإجازة السنوية أبدًا.",
+             "<strong>ابدأ في أي يوم.</strong> استورد الموظفين وأرصدتهم المتبقية من ملف Excel واحد في أي يوم من السنة."],
+         price_tag="الأسعار", price_h2="التكلفة على شركة في مصر",
+         price_foot="لا تدفع إلا عن الموظفين بعد العشرة الأوائل، ويُحصَّل بالدولار الأمريكي. كل شركة تحصل على أول 30 يومًا مجانًا مهما كان حجمها، دون رسوم إعداد، مع مكالمة إعداد مجانية اختيارية مدتها 15 دقيقة بالعربية.",
+         price_rows=[("حتى 10 موظفين", "مجانًا، دون حد زمني"), ("25 موظفًا", "$30"), ("50 موظفًا", "$80"), ("100 موظف", "$180")],
+         price_cols=["حجم الفريق", "FlexDays شهريًا"], start="ابدأ مجانًا",
+         sources=EG_SRC_AR,
+         faq=[("ما أفضل بديل لجهاز البصمة في مصر؟", "تطبيق حضور وانصراف على هاتف الموظف. في FlexDays يُوقَّع كل وصول بهاتف الموظف المسجّل بعد التحقق ببصمة الوجه أو الإصبع، ويُطابَق مع موقع الفرع، فلا جهاز تشتريه أو تصونه، ويُغطّي الموظفين الميدانيين أيضًا."),
+              ("هل يحفظ التطبيق بصمة الموظف أو موقعه؟", "لا. التحقق بالوجه أو البصمة يتم على الهاتف نفسه، ولا يستلم FlexDays أي بيانات بيومترية. ونحفظ الموقع المطابق فقط، مثل الفرع الرئيسي أو خارج النطاق، لا الموقع الدقيق."),
+              ("كم يومًا إجازة سنوية في قانون العمل الجديد؟", "بحسب ملخص EY لقانون العمل رقم 14 لسنة 2025، يحصل الموظف على 15 يوم عمل في السنة الأولى، ثم 21 يومًا، و30 يومًا بعد 10 سنوات كاملة من الخدمة، و45 يومًا لذوي الإعاقة من بداية الخدمة."),
+              ("متى بدأ تطبيق قانون العمل الجديد؟", "بدأ تطبيق قانون العمل رقم 14 لسنة 2025 في 1 سبتمبر 2025، وحل محل القانون رقم 12 لسنة 2003."),
+              ("هل يعمل التطبيق مع الموظفين الميدانيين والمندوبين؟", "نعم. يُطابَق الوصول مع أي موقع من مواقعك، أو يظهر خارج النطاق، فترى الموارد البشرية الزيارات الميدانية دون أن يُمنع أحد من التسجيل."),
+              ("كم يكلف FlexDays لشركة في مصر؟", "مجاني لأول 10 موظفين دون حد زمني، ولا تدفع إلا عن الموظفين بعد العشرة الأوائل. يعرض الموقع السعر بالجنيه المصري للزوار من مصر، ويُحصَّل بالدولار الأمريكي.")],
+         related=[("/ar/attendance-tracking-software", "نظام الحضور والانصراف"), ("/ar/leave-management-software", "برنامج إدارة الإجازات"), ("/ar/hr-software-mena", "برامج الموارد البشرية للشرق الأوسط"), ("/ar/free-hr-software-for-small-teams", "برنامج موارد بشرية مجاني")]),
+    # ───────────────────────────────────────────── Egypt, English
+    dict(lang="en", slug="attendance-system-egypt", tag="Egypt",
+         title="Attendance System for Companies in Egypt | FlexDays",
+         name="Attendance system for companies in Egypt",
+         desc="Attendance tracking for companies in Egypt from each employee's phone instead of a fingerprint machine, plus leave under the 2025 Labour Law. 10 employees free.",
+         crumb="Attendance system in Egypt",
+         h1="Attendance system for companies in Egypt, from the employee's phone",
+         lede="A replacement for the fingerprint machine at every branch, and leave as the new Labour Law sets it out, in one app in Arabic or English.",
+         meta="Updated 19 December 2026. Rules checked against EY's summary of Labour Law No. 14 of 2025. This page is a guide, not legal advice.",
+         short="Most companies in Egypt record attendance with a fingerprint machine at each branch. In <strong>FlexDays</strong> employees tap Arrive on their own phone, each record is signed with Face ID or fingerprint and matched to the branch location, with <strong>no device to buy or maintain</strong>. Under the new Labour Law <strong>(No. 14 of 2025, in force since 1 September 2025)</strong>, annual leave starts at <strong>15 working days</strong> in the first year, and FlexDays runs the balances and approvals automatically. It is free for your first 10 employees.",
+         law_tag="The law", law_h2="Leave under the new Labour Law at a glance", law_cols=["Leave type", "What the law gives"],
+         law=[("Annual leave", "15 working days in the first year, then 21 days, and 30 days after 10 full years of service."),
+              ("Employees with disabilities", "45 days of annual leave from the start of employment."),
+              ("Maternity leave", "4 months, paid, up to 3 times during employment."),
+              ("Paternity leave", "1 day on the birth of a child, up to 3 times, not taken from annual leave."),
+              ("Exam leave", "Paid for the actual exam days, not taken from annual leave, with 10 days' notice to the employer."),
+              ("Employee file", "Employers keep each employee's file for 5 years after the employment ends.")],
+         law_foot="Source: Labour Law No. 14 of 2025, as summarised by EY. It replaces Law No. 12 of 2003. Check the law and its executive regulations before relying on a rule.",
+         rules_tag="Fingerprint machines", rules_h2="Why companies move from the fingerprint machine to the phone",
+         rules=["<strong>A machine per branch.</strong> Every new branch means a new device, installation and maintenance, and one more export to merge by hand in Excel.",
+                "<strong>Field staff are left out.</strong> Sales reps, maintenance crews and site teams can't reach the machine, so their attendance ends up on paper or in a chat group.",
+                "<strong>The machine doesn't know about leave.</strong> Someone on approved leave or a public holiday shows as absent until a person checks.",
+                "<strong>Breakdowns stop the record.</strong> If the device fails or the power goes out, a day of records is lost.",
+                "<strong>FlexDays never locks anyone out.</strong> Every record is saved, and anything unproven is flagged for HR, so no one loses a day to a phone problem."],
+         att_tag="Attendance", att_h2="How attendance works in FlexDays",
+         att_us_h="What you get",
+         att_us=["<strong>Arrivals proven by the phone.</strong> Each record is signed by the employee's registered phone after a Face ID or fingerprint check, so no one can record attendance for a colleague without it showing.",
+                 "<strong>Every branch on the map.</strong> Give each branch, warehouse or site a pin with a radius, in Cairo, Alexandria or any governorate. Field staff show as outside instead of being blocked.",
+                 "<strong>Late arrivals against the schedule.</strong> Late arrivals, early leavers and missing departures are measured against each employee's work schedule, after the grace period you choose.",
+                 "<strong>Leave and holidays understood.</strong> Approved leave, Egyptian public holidays and weekly rest days show as such, never as absences.",
+                 "<strong>Reports ready to go.</strong> Daily, summary, location headcount and verification audit reports, in Excel or CSV."],
+         att_other_h="Worth knowing",
+         att_other=["It doesn't connect to existing fingerprint machines. Attendance runs on your employees' phones, on iOS and Android.",
+                    "It doesn't run payroll or social insurance. Export attendance and leave to Excel or CSV for whoever runs payroll.",
+                    "Only the matched location is stored, never the exact position, and face or fingerprint data never leaves the phone.",
+                    "HR can exempt an employee whose phone has no biometrics from the phone check; their arrivals are still matched to your locations."],
+         att_link=("/attendance-tracking-software", "Everything about FlexDays attendance"),
+         fd_tag="In FlexDays", fd_h2="How to set up leave under the new law",
+         fd=["<strong>One leave type per entitlement.</strong> Create Annual, Maternity, Paternity, Exam leave and more, each with its own balance and approval chain.",
+             "<strong>Raise balances with seniority.</strong> When an employee completes their first year or 10 years, update their balance from their page, or for many people at once from Excel.",
+             "<strong>Egyptian public holidays built in.</strong> They are applied automatically, so they are never deducted from annual leave.",
+             "<strong>Start any day.</strong> Import employees and their remaining balances from one Excel sheet on any day of the year."],
+         price_tag="Pricing", price_h2="What it costs a company in Egypt",
+         price_foot="Only employees beyond 10 are charged, in US dollars. Every company gets its first 30 days free at any size, with no setup fees and an optional free 15-minute setup call in Arabic or English.",
+         price_rows=[("Up to 10 employees", "Free, no time limit"), ("25 employees", "$30"), ("50 employees", "$80"), ("100 employees", "$180")],
+         price_cols=["Team size", "FlexDays per month"], start="Start free",
+         sources=EG_SRC,
+         faq=[("What is the best alternative to a fingerprint machine in Egypt?", "An attendance app on the employee's own phone. In FlexDays each arrival is signed with the employee's registered phone after a Face ID or fingerprint check and matched to the branch location, so there is no device to buy or maintain, and field staff are covered too."),
+              ("Does the app store employees' fingerprints or location?", "No. The face or fingerprint check happens on the phone itself, and FlexDays never receives biometric data. Only the matched location is stored, such as Main branch or Outside, never the exact position."),
+              ("How many days of annual leave does the new Labour Law give?", "According to EY's summary of Labour Law No. 14 of 2025, employees get 15 working days in the first year, then 21 days, 30 days after 10 full years of service, and 45 days from the start for employees with disabilities."),
+              ("When did Egypt's new Labour Law come into force?", "Labour Law No. 14 of 2025 came into force on 1 September 2025 and replaced Law No. 12 of 2003."),
+              ("Does it work for field staff and sales reps?", "Yes. An arrival is matched to any of your locations, or shown as outside, so HR sees field visits without anyone being locked out."),
+              ("What does FlexDays cost a company in Egypt?", "It is free for your first 10 employees with no time limit, and you only pay for employees beyond 10. Visitors in Egypt see the price in Egyptian pounds on this site, charged in US dollars.")],
+         related=[("/attendance-tracking-software", "Attendance tracking software"), ("/blog/egypt-public-holidays-2027", "Egypt public holidays 2027"), ("/leave-management-software", "Leave management software"), ("/hr-software-mena", "HR software for the Middle East")]),
+    dict(lang="en", has_ar=False, slug="spain-working-time-register", tag="Spain",
+         order=["law", "rules", "att", "price"],
+         title="Spain Working Time Register (Registro de Jornada) Guide | FlexDays",
+         name="Spain's working time register: what employers must record",
+         desc="Spain's registro de jornada explained: what Article 34.9 requires, the 4-year retention rule, fines and the pending digital decree, and how to keep records.",
+         crumb="Spain working time register",
+         h1="Spain's working time register: what employers must record",
+         lede="What the registro de jornada asks of every employer in Spain today, what the pending digital decree would change, and how to keep the daily record without paper.",
+         meta="Updated 19 December 2026. Written by the FlexDays team from the Workers' Statute and law firm summaries linked below. This page is a guide, not legal advice.",
+         short="Since <strong>12 May 2019</strong>, every employer in Spain must keep a <strong>daily record of when each worker starts and finishes</strong> (Article 34.9 of the Workers' Statute), keep it for <strong>4 years</strong>, and make it available to workers, their representatives and the Labour Inspectorate. Missing or poor records are a serious infringement, with fines of <strong>€751 to €7,500</strong> cited by law firms. A draft decree from October 2025 would require the record to be <strong>digital</strong>; as of mid-November 2026 it had not been published, so it is not yet in force. <strong>FlexDays</strong> keeps the daily record on each employee's phone, signed with Face ID or fingerprint.",
+         law_tag="The rules", law_h2="What Spanish law requires today", law_cols=["Rule", "What it says"],
+         law=[("Daily record", "The employer must guarantee a daily record of each worker's working day, including the specific start and end time (Article 34.9 of the Workers' Statute, added by Royal Decree-Law 8/2019)."),
+              ("Who it covers", "Every employer and every worker, whatever the company size, including part-time and remote workers."),
+              ("How it is organised", "Through collective bargaining or a company agreement, or by the employer after consulting the workers' legal representatives."),
+              ("How long to keep it", "4 years, available to the workers, their legal representatives and the Labour and Social Security Inspectorate."),
+              ("Fines", "Failing to keep the record is a serious infringement under Article 7.5 of the LISOS. Law firms cite fines of €751 to €7,500."),
+              ("Pending decree", "A draft Royal Decree published for comment in October 2025 would require a digital, objective, reliable and accessible record. It had not been published in the BOE as of mid-November 2026.")],
+         law_foot="Sources are listed under Pricing below. The fine range and the decree's status come from law firm and press summaries, not the official text.",
+         rules_tag="In practice", rules_h2="What this means for HR in Spain",
+         rules=["<strong>Paper and spreadsheets still count today, but they are fragile.</strong> A sheet filled in at the end of the week rarely shows real start and end times, which is what inspectors look for.",
+                "<strong>Plan for digital now.</strong> If the decree is published, it takes effect 20 days later according to commentators, which leaves little time to change systems.",
+                "<strong>Remote and field staff need a record too.</strong> The duty covers everyone, so a machine at the office door is not enough on its own.",
+                "<strong>Workers must be able to see it.</strong> Give each person access to their own records, not only HR.",
+                "<strong>Agree the method with representatives.</strong> Document how time is recorded and consult worker representatives before you switch."],
+         att_tag="In FlexDays", att_h2="How FlexDays keeps the daily record",
+         att_us_h="What you get", att_us=FD_RECORD, att_other_h="Worth knowing", att_other=FD_WORTH,
+         att_link=("/attendance-tracking-software", "How FlexDays attendance works"),
+         price_tag="Pricing", price_h2="What it costs",
+         price_foot="Only employees beyond 10 are charged, at $2 each per month. Every company gets its first 30 days free at any size, with no setup fees.",
+         price_rows=[("Up to 10 employees", "Free, no time limit"), ("25 employees", "$30"), ("50 employees", "$80"), ("100 employees", "$180")],
+         price_cols=["Team size", "FlexDays per month"], start="Start free", sources=ES_SRC,
+         faq=[("Is time recording mandatory in Spain?", "Yes. Since 12 May 2019, Article 34.9 of the Workers' Statute requires every employer to keep a daily record of each worker's start and end time, whatever the size of the company."),
+              ("How long must the working time register be kept in Spain?", "For 4 years, and it must be available to the workers, their legal representatives and the Labour and Social Security Inspectorate."),
+              ("What is the fine for not keeping a working time register in Spain?", "Not keeping the record is a serious infringement under Article 7.5 of the LISOS. Law firms cite fines of €751 to €7,500. Check the current official text for the exact amounts."),
+              ("Is the digital registro de jornada already in force?", "Not as of mid-November 2026. A draft Royal Decree from October 2025 would require a digital record, but it had not been published in the BOE, so the 2019 rules still apply."),
+              ("Can employees record their hours from their phone?", "Yes. In FlexDays employees tap Arrive and Leave in the app, or clock in and out with breaks. Each record is signed with their registered phone and Face ID or fingerprint, and matched to your work locations.")],
+         related=[("/germany-working-time-recording", "Germany working time recording"), ("/hr-software-europe", "HR software for Europe"), ("/attendance-tracking-software", "Attendance tracking software"), ("/time-tracking-software", "Time tracking software")]),
+    dict(lang="en", has_ar=False, slug="germany-working-time-recording", tag="Germany",
+         order=["law", "rules", "att", "price"],
+         title="Working Time Recording in Germany (Arbeitszeiterfassung) | FlexDays",
+         name="Working time recording in Germany: what employers must do",
+         desc="Germany's working time recording duty explained: the 2022 Federal Labour Court ruling, the 2026 draft law for electronic records, and how to keep records.",
+         crumb="Germany working time recording",
+         h1="Working time recording in Germany: what employers must do",
+         lede="Why German employers already have to record working time, what the 2026 draft law would add, and how to keep the record electronically.",
+         meta="Updated 19 December 2026. Written by the FlexDays team from the court decision, the Working Time Act and the summaries linked below. This page is a guide, not legal advice.",
+         short="Since the <strong>Federal Labour Court's ruling of 13 September 2022</strong> (1 ABR 22/21), employers in Germany must record their employees' working time, based on the Occupational Safety and Health Act. The law does not yet say how; paper is still accepted. A <strong>draft law from the Labour Ministry (June 2026)</strong> would require <strong>electronic records of start, end and duration on the same day</strong>, but it is not in force yet. <strong>FlexDays</strong> records each arrival and departure on the employee's phone, signed with Face ID or fingerprint, hosted in the EU.",
+         law_tag="The rules", law_h2="What German law requires today", law_cols=["Rule", "What it says"],
+         law=[("EU baseline", "In case C-55/18 (May 2019), the Court of Justice of the EU said member states must require employers to set up an objective, reliable and accessible system that measures each worker's daily working time."),
+              ("Duty to record", "The Federal Labour Court ruled on 13 September 2022 (1 ABR 22/21) that employers must record their employees' working time, based on section 3(2) no. 1 of the Occupational Safety and Health Act."),
+              ("Form", "No form is set yet. Commentators note paper records are accepted and the recording can be delegated to employees."),
+              ("Overtime records", "Section 16(2) of the Working Time Act already requires employers to record hours worked beyond 8 a day and keep those records for at least 2 years."),
+              ("Draft law", "A Labour Ministry draft from June 2026 would require electronic records of start, end and duration of daily working time on the day it is worked, with paper as an exception. It still has to pass cabinet and parliament.")],
+         law_foot="Sources are listed under Pricing below. The draft law's status changes; check the Bundestag and BMAS websites for the latest stage.",
+         rules_tag="In practice", rules_h2="What this means for HR in Germany",
+         rules=["<strong>Recording is required now.</strong> The duty comes from the 2022 ruling, so waiting for the new law is not a safe plan.",
+                "<strong>Trust-based working time still needs a record.</strong> Flexible hours are fine, but the hours themselves must be recorded.",
+                "<strong>Involve the works council.</strong> If you have one, it usually has a say in how a recording system is set up and used.",
+                "<strong>Electronic is likely coming.</strong> Choosing an electronic system now saves a second switch when the law passes.",
+                "<strong>Mind data protection.</strong> Record what the law needs and no more. Location and biometric data deserve extra care under the GDPR."],
+         att_tag="In FlexDays", att_h2="How FlexDays keeps the working time record",
+         att_us_h="What you get", att_us=FD_RECORD, att_other_h="Worth knowing", att_other=FD_WORTH,
+         att_link=("/attendance-tracking-software", "How FlexDays attendance works"),
+         price_tag="Pricing", price_h2="What it costs",
+         price_foot="Only employees beyond 10 are charged, at $2 each per month. Every company gets its first 30 days free at any size, with no setup fees.",
+         price_rows=[("Up to 10 employees", "Free, no time limit"), ("25 employees", "$30"), ("50 employees", "$80"), ("100 employees", "$180")],
+         price_cols=["Team size", "FlexDays per month"], start="Start free", sources=DE_SRC,
+         faq=[("Is working time recording mandatory in Germany?", "Yes. The Federal Labour Court ruled on 13 September 2022 (1 ABR 22/21) that employers must record their employees' working time, based on the Occupational Safety and Health Act."),
+              ("Does working time in Germany have to be recorded electronically?", "Not yet. Paper is still accepted. A Labour Ministry draft from June 2026 would require electronic records on the day the work is done, but it is not in force."),
+              ("When will the new German working time recording law apply?", "There is no fixed date. The June 2026 draft still has to pass cabinet and parliament; commentators expect the end of 2026 at the earliest, and many say spring 2027."),
+              ("How long must working time records be kept in Germany?", "Section 16(2) of the Working Time Act already requires records of hours beyond 8 a day to be kept for at least 2 years."),
+              ("Does FlexDays store location or biometric data?", "Only the matched location is stored, such as Office or Outside, never the exact position. Face ID and fingerprint checks happen on the phone, and FlexDays never receives the biometric data. FlexDays is hosted in the European Union.")],
+         related=[("/spain-working-time-register", "Spain working time register"), ("/hr-software-europe", "HR software for Europe"), ("/attendance-tracking-software", "Attendance tracking software"), ("/blog/germany-public-holidays-2027", "Germany public holidays 2027")])
+]
+
+
+def ul(items):
+    return "<ul>\n" + "\n".join(f"        <li>{i}</li>" for i in items) + "</ul>"
+
+
+def body(p):
+    """Hero, then the content sections in p["order"] (alternating backgrounds), then the FAQ."""
+    en = p["lang"] == "en"
+    law = "\n".join(f"          <tr><td>{a}</td><td>{b}</td></tr>" for a, b in p["law"])
+    price = "\n".join(f'          <tr><td>{a}</td><td class="cmp-good">{b}</td></tr>' for a, b in p["price_rows"])
+    sources = "".join(f"<li>{ext(u, t)}</li>" for u, t in p["sources"])
+    faq = "\n".join(f'      <details{" open" if i == 0 else ""}><summary>{q}</summary><p>{a}</p></details>' for i, (q, a) in enumerate(p["faq"]))
+    related = "".join(f'<a href="{h}">{t}</a>' for h, t in p["related"])
+    faq_label, faq_h2 = ("FAQ", "Questions, answered.") if en else ("الأسئلة الشائعة", "أسئلة وإجابات.")
+    short_h = "Short answer" if en else "الإجابة المختصرة"
+    head = lambda tag, h2: f'    <div class="reveal"><span class="tag tag-blue">{tag}</span><h2 class="section-title">{h2}</h2></div>\n'
+    parts = {
+        "att": head(p["att_tag"], p["att_h2"]) + f'''    <div class="cp-verdict">
+      <div class="is-us reveal"><h3>{p["att_us_h"]}</h3>{ul(p["att_us"])}</div>
+      <div class="reveal"><h3>{p["att_other_h"]}</h3>{ul(p["att_other"])}</div>
+    </div>
+    <p class="cp-foot"><a href="{p["att_link"][0]}">{p["att_link"][1]}</a></p>
+''',
+        "rules": head(p["rules_tag"], p["rules_h2"]) + f'''    <div class="cp-verdict">
+      <div class="reveal" style="grid-column:1/-1">{ul(p["rules"])}</div>
+    </div>
+''',
+        "law": head(p["law_tag"], p["law_h2"]) + f'''    <div class="cmp-wrap reveal">
+      <table class="cmp-table">
+        <thead><tr><th>{p["law_cols"][0]}</th><th>{p["law_cols"][1]}</th></tr></thead>
+        <tbody>
+{law}
+        </tbody>
+      </table>
+    </div>
+    <p class="cp-foot">{p["law_foot"]}</p>
+''',
+        "fd": (head(p["fd_tag"], p["fd_h2"]) + f'''    <div class="cp-verdict">
+      <div class="is-us reveal" style="grid-column:1/-1">{ul(p["fd"])}</div>
+    </div>
+''') if p.get("fd") else "",
+        "price": head(p["price_tag"], p["price_h2"]) + f'''    <div class="cmp-wrap reveal">
+      <table class="cmp-table">
+        <thead><tr><th>{p["price_cols"][0]}</th><th class="cmp-good">{p["price_cols"][1]}</th></tr></thead>
+        <tbody>
+{price}
+        </tbody>
+      </table>
+    </div>
+    <p class="cp-foot">{p["price_foot"]}</p>
+    <p class="text-center" style="margin-top:24px"><a class="btn btn-primary" href="https://portal.flexdays.app/register">{p["start"]}</a></p>
+    <ul class="cp-sources">{sources}</ul>
+''',
+    }
+    order = [k for k in p.get("order", ["att", "rules", "law", "fd", "price"]) if parts[k]]
+    sections = "".join(f'<section class="cp-section{" alt" if i % 2 else ""}">\n  <div class="container">\n{parts[k]}  </div>\n</section>\n'
+                       for i, k in enumerate(order))
+    return f'''<!-- ── Hero ── -->
+<section class="cp-hero">
+  <div class="container">
+    <span class="tag tag-blue">{p["tag"]}</span>
+    <h1>{p["h1"]}</h1>
+    <p class="cp-lede">{p["lede"]}</p>
+    <p class="cp-meta">{p["meta"]}</p>
+    <div class="cp-answer">
+      <h2>{short_h}</h2>
+      <p>{p["short"]}</p>
+    </div>
+  </div>
+</section>
+{sections}<!-- ── FAQ ── -->
+<section class="lp-faq">
+  <div class="container">
+    <div class="text-center reveal"><span class="tag tag-blue">{faq_label}</span><h2 class="section-title mt-sm">{faq_h2}</h2></div>
+    <div class="faqwrap" data-stagger>
+{faq}
+    </div>
+    <div class="cp-related" style="justify-content:center">{related}</div>
+  </div>
+</section>
+
+'''
+
+
+def strip_tags(s):
+    return re.sub(r"<[^>]+>", "", s).replace("&amp;", "&")
+
+
+def build(p):
+    ar = p["lang"] == "ar"
+    tpl = (ROOT / ("ar/" if ar else "") / f"{TPL_SLUG}.html").read_text(encoding="utf-8")
+    head = tpl[:tpl.index("<!-- ── Hero ── -->")]
+    tail = tpl[tpl.index("<!-- ── Get started ── -->"):]
+    head, tail = head.replace(TPL_SLUG, p["slug"]), tail.replace(TPL_SLUG, p["slug"])
+    url = f"{SITE}{'/ar' if ar else ''}/{p['slug']}"
+    head = re.sub(r"<title>.*?</title>", f"<title>{p['title']}</title>", head, count=1)
+    for prop in ('name="description"', 'property="og:description"', 'name="twitter:description"'):
+        head = re.sub(rf'<meta {prop} content="[^"]*" />', f'<meta {prop} content="{p["desc"]}" />', head, count=1)
+    for prop in ('property="og:title"', 'name="twitter:title"'):
+        head = re.sub(rf'<meta {prop} content="[^"]*" />', f'<meta {prop} content="{p["title"]}" />', head, count=1)
+    head = re.sub(r'<meta property="article:modified_time" content="[^"]*" />', f'<meta property="article:modified_time" content="{TODAY}" />', head)
+
+    def ld(m):
+        d = json.loads(m.group(2))
+        for it in d.get("@graph", [d]):
+            t = it.get("@type")
+            if t == "WebPage":
+                it.update({"@id": f"{url}#webpage", "url": url, "name": strip_tags(p["name"]), "description": p["desc"], "datePublished": TODAY, "dateModified": TODAY})
+            elif t == "BreadcrumbList":
+                it["itemListElement"][-1].update({"name": p["crumb"], "item": url})
+            elif t == "FAQPage":
+                it["mainEntity"] = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip_tags(a)}} for q, a in p["faq"]]
+            if isinstance(it.get("breadcrumb"), dict):
+                it["breadcrumb"]["itemListElement"][-1].update({"name": p["crumb"], "item": url})
+        compact = "\n" not in m.group(2).strip()
+        txt = json.dumps(d, ensure_ascii=False, separators=(",", ":")) if compact else json.dumps(d, ensure_ascii=False, indent=2)
+        return m.group(1) + txt + m.group(3)
+
+    head = re.sub(r'(<script type="application/ld\+json">\s*)(.*?)(\s*</script>)', ld, head, flags=re.S)
+    if not p.get("has_ar", True):
+        head = re.sub(rf'\n  <link rel="alternate" hreflang="ar" href="{SITE}/ar/{p["slug"]}" />', "", head)
+        head, tail = head.replace(f'href="/ar/{p["slug"]}"', 'href="/ar/"'), tail.replace(f'href="/ar/{p["slug"]}"', 'href="/ar/"')
+    out = head + body(p) + tail
+    main = out[out.index("<main"):out.index("</main>")]
+    assert "—" not in main, f"em dash in {p['slug']}"
+    for m in re.finditer(r'<script type="application/ld\+json">\s*(.*?)\s*</script>', out, re.S):
+        json.loads(m.group(1))
+    dest = ROOT / ("ar" if ar else "") / f"{p['slug']}.html"
+    dest.write_text(out, encoding="utf-8")
+    return dest
+
+
+if __name__ == "__main__":
+    for p in PAGES:
+        print("wrote", build(p).relative_to(ROOT))

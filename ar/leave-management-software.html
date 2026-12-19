@@ -55,7 +55,7 @@
           "width": 512,
           "height": 512
         },
-        "description": "FlexDays is the HR super app for leave management, timesheets, time tracking and company announcements, on iOS, Android and the web.",
+        "description": "FlexDays is the HR super app for leave management, attendance, timesheets, time tracking and company announcements, on iOS, Android and the web.",
         "email": "hello@beanvoid.com",
         "contactPoint": [
           {
@@ -1229,7 +1229,8 @@
     .modules .container { position: relative; z-index: 1; }
     .modules .section-title { color: #fff; }
     .modules .section-sub { color: rgba(255,255,255,.64); }
-    .mod-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 52px; }
+    .mod-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; margin-top: 52px; }
+    @media (max-width: 1100px) { .mod-grid { grid-template-columns: repeat(3, 1fr); } }
     .mod-card {
       --c: #09bccc;
       position: relative; overflow: hidden;
@@ -1279,6 +1280,7 @@
     .mod-teal  { --c: #09bccc; }
     .mod-green { --c: #06bbae; }
     .mod-amber { --c: #f59e0b; }
+.mod-violet { --c: #8b5cf6; }
     @media (max-width: 960px) { .mod-grid { grid-template-columns: 1fr 1fr; } }
     @media (max-width: 560px) { .mod-grid { grid-template-columns: 1fr; } .modules { padding: 72px 0; } }
 
@@ -1650,6 +1652,7 @@
       <a class="hook-item" href="/ar/leave-management-software" aria-current="page"><div class="hook-dot blue" aria-hidden="true"><svg class="icon"><use href="#i-calendar"/></svg></div>إدارة الإجازات</a>
       <a class="hook-item" href="/ar/timesheet-software"><div class="hook-dot teal" aria-hidden="true"><svg class="icon"><use href="#i-clock"/></svg></div>الجداول الزمنية</a>
       <a class="hook-item" href="/ar/time-tracking-software"><div class="hook-dot green" aria-hidden="true"><svg class="icon"><use href="#i-timer"/></svg></div>متتبّع الوقت</a>
+      <a class="hook-item" href="/ar/attendance-tracking-software"><div class="hook-dot blue" aria-hidden="true"><svg class="icon"><use href="#i-fingerprint"/></svg></div>الحضور</a>
       <a class="hook-item" href="/ar/announcements-and-events"><div class="hook-dot amber" aria-hidden="true"><svg class="icon"><use href="#i-megaphone"/></svg></div>الإعلانات</a>
       <div class="hook-item"><div class="hook-dot green" aria-hidden="true"><svg class="icon"><use href="#i-clipboard"/></svg></div>جداول العمل</div>
       <div class="hook-item"><div class="hook-dot blue" aria-hidden="true"><svg class="icon"><use href="#i-users"/></svg></div>الموافقات</div>
@@ -1929,6 +1932,7 @@
           <li>إدارة الإجازات والأرصدة</li>
           <li>الجداول الزمنية</li>
           <li>متتبّع الوقت بلمسة واحدة</li>
+          <li>الحضور والانصراف بإثبات الهاتف والبصمة</li>
           <li>المشاريع وتقارير الوقت</li>
           <li>ضبط جداول العمل</li>
           <li>دعم العطلات في عدة دول</li>
@@ -2045,7 +2049,7 @@
     <div class="text-center reveal">
       <span class="tag tag-vision tag--lead">متاح اليوم</span>
       <h2 class="section-title">تطبيق واحد. وكل الوحدات مترابطة.</h2>
-      <p class="section-sub mt-sm">الإجازات والجداول الزمنية وتتبّع الوقت وأخبار الشركة تتشارك الأشخاص وجداول العمل والتقويم نفسها، فلا يُدخَل شيء مرتين.</p>
+      <p class="section-sub mt-sm">الإجازات والحضور والجداول الزمنية وتتبّع الوقت وأخبار الشركة تتشارك الأشخاص وجداول العمل والتقويم نفسها، فلا يُدخَل شيء مرتين.</p>
     </div>
     <div class="mod-grid" data-stagger>
       <a class="mod-card mod-blue" href="/ar/leave-management-software" aria-current="page"><span class="mod-here">أنت هنا</span>
@@ -2065,6 +2069,12 @@
         <h3>متتبّع الوقت</h3>
         <p>مؤقت بلمسة واحدة على المشاريع، أو حضور وانصراف مع الاستراحات. والتقارير مشمولة.</p>
         <span class="mod-go">استكشف تتبّع الوقت <span aria-hidden="true">←</span></span>
+      </a>
+      <a class="mod-card mod-violet" href="/ar/attendance-tracking-software">
+        <div class="mod-ic" aria-hidden="true"><svg class="icon"><use href="#i-fingerprint"/></svg></div>
+        <h3>الحضور والانصراف</h3>
+        <p>إثبات بالهاتف وبصمة الوجه أو الإصبع، مطابَق مع مواقع مكاتبك.</p>
+        <span class="mod-go">استكشف الحضور <span aria-hidden="true">←</span></span>
       </a>
       <a class="mod-card mod-amber" href="/ar/announcements-and-events">
         <div class="mod-ic" aria-hidden="true"><svg class="icon"><use href="#i-megaphone"/></svg></div>
@@ -2123,10 +2133,11 @@
           <li><a href="/ar/leave-management-software">برنامج إدارة الإجازات</a></li>
           <li><a href="/ar/timesheet-software">الجداول الزمنية</a></li>
           <li><a href="/ar/time-tracking-software">متتبّع الوقت</a></li>
+          <li><a href="/ar/attendance-tracking-software">الحضور والانصراف</a></li>
           <li><a href="/ar/announcements-and-events">الإعلانات والفعاليات</a></li>
           <li><a href="/ar/free-hr-software-for-small-teams">برنامج موارد بشرية مجاني</a></li>
           <li><a href="/ar/hr-software-growing-companies">الشركات النامية</a></li>
-          <li><a href="/ar/hr-software-mena">الشرق الأوسط</a></li>
+          <li><a href="/ar/hr-software-mena">الشرق الأوسط</a></li><li><a href="/ar/hr-software-uae">الإمارات</a></li><li><a href="/ar/attendance-system-egypt">مصر</a></li>
         </ul>
       </div>
       <div class="footer-col">

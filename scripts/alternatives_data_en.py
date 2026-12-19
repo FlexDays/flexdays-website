@@ -249,8 +249,9 @@ PAGES = {
         ("What does Connecteam cost for 25 users?", "With the Operations hub (time clock) and HR &amp; Skills Advanced (leave balances), billed yearly, 25 users cost about $78 a month. FlexDays costs $30 a month for 25 employees with both included."),
         ("Which Connecteam alternative is best for shift scheduling?", "Deputy is built around rostering, with auto-scheduling on Core. When I Work and Homebase include scheduling on every plan. FlexDays has work schedules per location but no shift rotas."),
         ("Can employees clock in from their phone?", "Yes. FlexDays employees tap Arrive and Leave in the iOS or Android app, matched to your office locations and signed with Face ID or fingerprint, or clock in and out with breaks from the app or the web. Deputy, Homebase, When I Work and Jibble also offer mobile clock-in."),
+        ("How do I stop buddy punching?", "Buddy punching is one employee clocking in for another. In FlexDays each arrival is signed with the employee's own registered phone after a Face ID or fingerprint check, and matched to your office locations. A record from another phone, from outside every office or with fake GPS is still saved but flagged for HR, so nobody is locked out and nothing slips through. FlexDays never receives the face or fingerprint itself, only the signature from the phone."),
     ],
-    "extra_related": [("/flexdays-vs-connecteam", "FlexDays vs Connecteam"), ("/best-time-and-attendance-software", "Best time and attendance software")],
+    "extra_related": [("/attendance-tracking-software", "FlexDays attendance tracking"), ("/flexdays-vs-connecteam", "FlexDays vs Connecteam"), ("/best-time-and-attendance-software", "Best time and attendance software")],
 },
 # ─────────────────────────────────────────────────────────────── 4
 "keka-alternatives": {
@@ -496,7 +497,7 @@ PAGES = {
         ["PTO balances included?", "Yes", "Yes", "Yes", "Yes", "Not stated"],
     ],
     "costs_foot": "FlexDays: (employees − 10) × $2, whatever the number of locations. Homebase Plus: $70 per location with unlimited employees. Connecteam, billed yearly: Operations Basic plus HR &amp; Skills Advanced, free up to 10 users. Deputy Lite: $5 per user. When I Work: $2.50 per user for a single location and $5 for multi-location businesses, as its FAQ states; its pricing page does not price the time tracking option. Jibble lists its time clock as free for unlimited users. Taxes are extra where they apply.",
-    "pick_us": ["you have several locations and don't want to pay per location", "you have office staff as well as hourly staff", "you want PTO balances and timesheets for everyone in one price", "your locations are in different countries"],
+    "pick_us": ["you have several locations and don't want to pay per location", "you have office staff as well as hourly staff", "you want PTO balances and timesheets for everyone in one price", "your locations are in different countries", "you want to stop buddy punching without buying a time clock or tablet"],
     "pick_other": [("Homebase", "you run one location with many hourly staff and want a POS time clock"), ("Connecteam", "a deskless team that also wants chat, forms and training"), ("Deputy", "shift rostering across sites is your biggest job"), ("When I Work", "you mainly need cheap scheduling and shift swaps"), ("Jibble", "you need a free time clock for a large team")],
     "sources": [("https://joinhomebase.com/pricing/", "joinhomebase.com/pricing"), ("https://connecteam.com/pricing/", "connecteam.com/pricing"), ("https://www.deputy.com/pricing", "deputy.com/pricing"), ("https://wheniwork.com/pricing", "wheniwork.com/pricing"), ("https://www.jibble.io/", "jibble.io")],
     "faq": [
@@ -505,8 +506,9 @@ PAGES = {
         ("Which Homebase alternative includes PTO balances?", "FlexDays includes PTO balances on every plan, and Deputy includes leave from Lite. Connecteam includes balances on HR &amp; Skills Advanced. Homebase includes PTO controls on Plus at $70 per location."),
         ("What does Homebase cost for 3 locations?", "Homebase prices per location: Plus, with PTO controls, is $70 per location, so 3 locations cost $210 a month. FlexDays costs $80 a month for 50 employees across any number of locations."),
         ("Can I set different public holidays for each location?", "Yes. In FlexDays each location has its own work week and public holidays, set automatically by country, so shops in different cities or countries each get the right days off."),
+        ("How do I stop buddy punching?", "Buddy punching is one employee clocking in for another. In FlexDays each arrival is signed with the employee's own registered phone after a Face ID or fingerprint check, and matched to your office locations. A record from another phone, from outside every office or with fake GPS is still saved but flagged for HR, so nobody is locked out and nothing slips through. FlexDays never receives the face or fingerprint itself, only the signature from the phone."),
     ],
-    "extra_related": [("/best-free-time-tracking-apps", "Best free time clock apps"), ("/best-time-and-attendance-software", "Best time and attendance software")],
+    "extra_related": [("/attendance-tracking-software", "FlexDays attendance tracking"), ("/best-free-time-tracking-apps", "Best free time clock apps"), ("/best-time-and-attendance-software", "Best time and attendance software")],
 },
 # ─────────────────────────────────────────────────────────────── 8
 "when-i-work-alternatives": {
@@ -559,7 +561,7 @@ PAGES = {
         ["PTO balances included?", "Yes", "Not stated", "Yes", "Yes", "Yes"],
     ],
     "costs_foot": "FlexDays: (employees − 10) × $2. When I Work Essentials: $2.50 per user for a single location, before the time tracking option, whose price its pricing page does not state. Homebase Plus: $70 per location with unlimited employees. Connecteam, billed yearly: Operations Basic plus HR &amp; Skills Advanced, free up to 10 users. Deputy Lite: $5 per user. Jibble lists its time clock as free for unlimited users. Taxes are extra where they apply.",
-    "pick_us": ["leave, the time clock and timesheets matter more to you than shift rotas", "you want a free plan for up to 10 people", "you want PTO balances and approvals included", "your team works in several countries or needs Arabic"],
+    "pick_us": ["leave, the time clock and timesheets matter more to you than shift rotas", "you want a free plan for up to 10 people", "you want PTO balances and approvals included", "your team works in several countries or needs Arabic", "you want to stop buddy punching without buying a time clock or tablet"],
     "pick_other": [("Homebase", "you run one shop or restaurant and want a free scheduler"), ("Connecteam", "a deskless team of up to 10 that wants chat and forms"), ("Deputy", "you need advanced rostering and auto-scheduling"), ("Jibble", "you need a free time clock for a large team"), ("When I Work", "cheap scheduling and shift swaps are what you need most")],
     "sources": [("https://wheniwork.com/pricing", "wheniwork.com/pricing"), ("https://joinhomebase.com/pricing/", "joinhomebase.com/pricing"), ("https://connecteam.com/pricing/", "connecteam.com/pricing"), ("https://www.deputy.com/pricing", "deputy.com/pricing"), ("https://www.jibble.io/", "jibble.io")],
     "faq": [
@@ -568,8 +570,9 @@ PAGES = {
         ("Does When I Work track PTO balances?", "Its pricing page does not mention PTO balances. FlexDays includes PTO balances, approvals and carry-over on every plan, and Deputy includes leave management from Lite."),
         ("Which alternative includes timesheet approvals?", "FlexDays includes multi-level approvals on every plan, Deputy includes timesheets from Lite with auto-approval on Core, and Jibble lists approvals as a feature."),
         ("Can I import my team from When I Work?", "Yes. Export your employees to a spreadsheet and import them into FlexDays from Excel, then upload leave balances with the balance template on any day of the year."),
+        ("How do I stop buddy punching?", "Buddy punching is one employee clocking in for another. In FlexDays each arrival is signed with the employee's own registered phone after a Face ID or fingerprint check, and matched to your office locations. A record from another phone, from outside every office or with fake GPS is still saved but flagged for HR, so nobody is locked out and nothing slips through. FlexDays never receives the face or fingerprint itself, only the signature from the phone."),
     ],
-    "extra_related": [("/best-time-and-attendance-software", "Best time and attendance software"), ("/best-free-pto-tracker", "Best free PTO trackers")],
+    "extra_related": [("/attendance-tracking-software", "FlexDays attendance tracking"), ("/best-time-and-attendance-software", "Best time and attendance software"), ("/best-free-pto-tracker", "Best free PTO trackers")],
 },
 # ─────────────────────────────────────────────────────────────── 9
 "zenhr-alternatives": {
@@ -695,7 +698,7 @@ PAGES = {
         ("Does FlexDays handle Gulf leave rules?", "FlexDays supports custom leave types with their own rules and balances, half days, carry-over and multi-level approvals, so you can set up annual, sick, Hajj or unpaid leave the way your policy works."),
         ("Can I switch from Bayzat to FlexDays?", "Yes. Export your employees, import them into FlexDays from Excel, then upload remaining leave balances with the balance template. FlexDays previews every change before applying it."),
     ],
-    "extra_related": [("/flexdays-vs-bayzat", "FlexDays vs Bayzat"), ("/hr-software-mena", "HR software for MENA"), ("/blog/uae-public-holidays-2027", "UAE public holidays 2027")],
+    "extra_related": [("/flexdays-vs-bayzat", "FlexDays vs Bayzat"), ("/hr-software-uae", "HR software for the UAE"), ("/hr-software-mena", "HR software for MENA"), ("/blog/uae-public-holidays-2027", "UAE public holidays 2027")],
 },
 # ─────────────────────────────────────────────────────────────── 11
 "jisr-alternatives": {

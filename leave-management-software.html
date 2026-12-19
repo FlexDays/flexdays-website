@@ -54,7 +54,7 @@
           "width": 512,
           "height": 512
         },
-        "description": "FlexDays is the HR super app for leave management, timesheets, time tracking and company announcements, on iOS, Android and the web.",
+        "description": "FlexDays is the HR super app for leave management, attendance, timesheets, time tracking and company announcements, on iOS, Android and the web.",
         "email": "hello@beanvoid.com",
         "contactPoint": [
           {
@@ -1137,7 +1137,8 @@
     .modules .container { position: relative; z-index: 1; }
     .modules .section-title { color: #fff; }
     .modules .section-sub { color: rgba(255,255,255,.64); }
-    .mod-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 52px; }
+    .mod-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; margin-top: 52px; }
+    @media (max-width: 1100px) { .mod-grid { grid-template-columns: repeat(3, 1fr); } }
     .mod-card {
       --c: #09bccc;
       position: relative; overflow: hidden;
@@ -1187,6 +1188,7 @@
     .mod-teal  { --c: #09bccc; }
     .mod-green { --c: #06bbae; }
     .mod-amber { --c: #f59e0b; }
+.mod-violet { --c: #8b5cf6; }
     @media (max-width: 960px) { .mod-grid { grid-template-columns: 1fr 1fr; } }
     @media (max-width: 560px) { .mod-grid { grid-template-columns: 1fr; } .modules { padding: 72px 0; } }
 
@@ -1525,6 +1527,7 @@
       <a class="hook-item" href="/leave-management-software" aria-current="page"><div class="hook-dot blue" aria-hidden="true"><svg class="icon"><use href="#i-calendar"/></svg></div> Leave Management</a>
       <a class="hook-item" href="/timesheet-software"><div class="hook-dot teal" aria-hidden="true"><svg class="icon"><use href="#i-clock"/></svg></div> Timesheets</a>
       <a class="hook-item" href="/time-tracking-software"><div class="hook-dot green" aria-hidden="true"><svg class="icon"><use href="#i-timer"/></svg></div> Time Tracker</a>
+      <a class="hook-item" href="/attendance-tracking-software"><div class="hook-dot blue" aria-hidden="true"><svg class="icon"><use href="#i-fingerprint"/></svg></div> Attendance</a>
       <a class="hook-item" href="/announcements-and-events"><div class="hook-dot amber" aria-hidden="true"><svg class="icon"><use href="#i-megaphone"/></svg></div> Announcements</a>
       <div class="hook-item"><div class="hook-dot green" aria-hidden="true"><svg class="icon"><use href="#i-clipboard"/></svg></div> Schedules</div>
       <div class="hook-item"><div class="hook-dot blue" aria-hidden="true"><svg class="icon"><use href="#i-users"/></svg></div> Approvals</div>
@@ -1823,6 +1826,7 @@
           <li>Leave management &amp; balances</li>
           <li>Timesheet tracking</li>
           <li>One-tap time tracker</li>
+          <li>Attendance with phone and biometric proof</li>
           <li>Projects &amp; time reports</li>
           <li>Working schedule configuration</li>
           <li>Multi-country holiday support</li>
@@ -1941,7 +1945,7 @@
     <div class="text-center reveal">
       <span class="tag tag-vision tag--lead">Live today</span>
       <h2 class="section-title">One app. Every module connected.</h2>
-      <p class="section-sub mt-sm">Leave, timesheets, time tracking and company news share the same people, schedules and calendar, so nothing has to be entered twice.</p>
+      <p class="section-sub mt-sm">Leave, attendance, timesheets, time tracking and company news share the same people, schedules and calendar, so nothing has to be entered twice.</p>
     </div>
     <div class="mod-grid" data-stagger>
       <a class="mod-card mod-blue" href="/leave-management-software" aria-current="page"><span class="mod-here">You are here</span>
@@ -1961,6 +1965,12 @@
         <h3>Time tracker</h3>
         <p>A one-tap timer on projects, or clock in and out with breaks. Reports included.</p>
         <span class="mod-go">Explore time tracking <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="mod-card mod-violet" href="/attendance-tracking-software">
+        <div class="mod-ic" aria-hidden="true"><svg class="icon"><use href="#i-fingerprint"/></svg></div>
+        <h3>Attendance</h3>
+        <p>Phone and Face ID or fingerprint proof, matched to your office locations.</p>
+        <span class="mod-go">Explore attendance <span aria-hidden="true">→</span></span>
       </a>
       <a class="mod-card mod-amber" href="/announcements-and-events">
         <div class="mod-ic" aria-hidden="true"><svg class="icon"><use href="#i-megaphone"/></svg></div>
@@ -2019,11 +2029,12 @@
           <li><a href="/leave-management-software">Leave management software</a></li>
           <li><a href="/timesheet-software">Timesheet software</a></li>
           <li><a href="/time-tracking-software">Time tracking software</a></li>
+          <li><a href="/attendance-tracking-software">Attendance tracking software</a></li>
           <li><a href="/announcements-and-events">Announcements &amp; events</a></li>
           <li><a href="/free-hr-software-for-small-teams">HR software for small teams</a></li>
           <li><a href="/hr-software-growing-companies">Growing companies</a></li>
           <li><a href="/hr-software-southeast-asia">Southeast Asia</a></li>
-          <li><a href="/hr-software-mena">MENA</a></li><li><a href="/hr-software-europe">Europe</a></li>
+          <li><a href="/hr-software-mena">MENA</a></li><li><a href="/hr-software-europe">Europe</a></li><li><a href="/hr-software-uae">UAE</a></li><li><a href="/attendance-system-egypt">Egypt</a></li>
         </ul>
       </div>
       <div class="footer-col">

@@ -54,7 +54,7 @@
           "width": 512,
           "height": 512
         },
-        "description": "FlexDays is the HR super app for leave management, timesheets, time tracking and company announcements, on iOS, Android and the web.",
+        "description": "FlexDays is the HR super app for leave management, attendance, timesheets, time tracking and company announcements, on iOS, Android and the web.",
         "email": "hello@beanvoid.com",
         "contactPoint": [
           {
@@ -1073,7 +1073,8 @@
     .modules .container { position: relative; z-index: 1; }
     .modules .section-title { color: #fff; }
     .modules .section-sub { color: rgba(255,255,255,.64); }
-    .mod-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 52px; }
+    .mod-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; margin-top: 52px; }
+    @media (max-width: 1100px) { .mod-grid { grid-template-columns: repeat(3, 1fr); } }
     .mod-card {
       --c: #09bccc;
       position: relative; overflow: hidden;
@@ -1123,6 +1124,7 @@
     .mod-teal  { --c: #09bccc; }
     .mod-green { --c: #06bbae; }
     .mod-amber { --c: #f59e0b; }
+.mod-violet { --c: #8b5cf6; }
     @media (max-width: 960px) { .mod-grid { grid-template-columns: 1fr 1fr; } }
     @media (max-width: 560px) { .mod-grid { grid-template-columns: 1fr; } .modules { padding: 72px 0; } }
 
@@ -1597,6 +1599,7 @@
     <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
     <symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></symbol>
     <symbol id="i-smartphone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
+    <symbol id="i-fingerprint" viewBox="0 0 24 24"><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4"/><path d="M14 13.12c0 2.38 0 6.38-1 8.88"/><path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/><path d="M2 12a10 10 0 0 1 18-6"/><path d="M2 16h.01"/><path d="M21.8 16c.2-2 .13-5.35 0-6"/><path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2"/><path d="M8.65 22c.21-.66.45-1.32.57-2"/><path d="M9 6.8a6 6 0 0 1 9 5.2v2"/></symbol>
   </defs>
 </svg>
 
@@ -1670,6 +1673,7 @@
       <a href="/leave-management-software"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>Leave</a>
       <a href="/timesheet-software"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Timesheets</a>
       <a href="/time-tracking-software"><svg class="icon" aria-hidden="true"><use href="#i-timer"/></svg>Time tracker</a>
+      <a href="/attendance-tracking-software"><svg class="icon" aria-hidden="true"><use href="#i-fingerprint"/></svg>Attendance</a>
       <a href="/announcements-and-events" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-megaphone"/></svg>Announcements &amp; events</a>
     </div>
   </div>
@@ -1942,6 +1946,7 @@
           <li>Leave management &amp; balances</li>
           <li>Timesheet tracking</li>
           <li>One-tap time tracker</li>
+          <li>Attendance with phone and biometric proof</li>
           <li>Projects &amp; time reports</li>
           <li>Working schedule configuration</li>
           <li>Multi-country holiday support</li>
@@ -2015,7 +2020,7 @@
     <div class="text-center reveal">
       <span class="tag tag-vision tag--lead">Live today</span>
       <h2 class="section-title">One app. Every module connected.</h2>
-      <p class="section-sub mt-sm">Leave, timesheets, time tracking and company news share the same people, schedules and calendar, so nothing has to be entered twice.</p>
+      <p class="section-sub mt-sm">Leave, attendance, timesheets, time tracking and company news share the same people, schedules and calendar, so nothing has to be entered twice.</p>
     </div>
     <div class="mod-grid" data-stagger>
       <a class="mod-card mod-blue" href="/leave-management-software">
@@ -2035,6 +2040,12 @@
         <h3>Time tracker</h3>
         <p>A one-tap timer on projects, or clock in and out with breaks. Reports included.</p>
         <span class="mod-go">Explore time tracking <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="mod-card mod-violet" href="/attendance-tracking-software">
+        <div class="mod-ic" aria-hidden="true"><svg class="icon"><use href="#i-fingerprint"/></svg></div>
+        <h3>Attendance</h3>
+        <p>Phone and Face ID or fingerprint proof, matched to your office locations.</p>
+        <span class="mod-go">Explore attendance <span aria-hidden="true">→</span></span>
       </a>
       <a class="mod-card mod-amber" href="/announcements-and-events" aria-current="page"><span class="mod-here">You are here</span>
         <div class="mod-ic" aria-hidden="true"><svg class="icon"><use href="#i-megaphone"/></svg></div>
@@ -2094,11 +2105,12 @@
           <li><a href="/leave-management-software">Leave management software</a></li>
           <li><a href="/timesheet-software">Timesheet software</a></li>
           <li><a href="/time-tracking-software">Time tracking software</a></li>
+          <li><a href="/attendance-tracking-software">Attendance tracking software</a></li>
           <li><a href="/announcements-and-events">Announcements &amp; events</a></li>
           <li><a href="/free-hr-software-for-small-teams">HR software for small teams</a></li>
           <li><a href="/hr-software-growing-companies">Growing companies</a></li>
           <li><a href="/hr-software-southeast-asia">Southeast Asia</a></li>
-          <li><a href="/hr-software-mena">MENA</a></li><li><a href="/hr-software-europe">Europe</a></li>
+          <li><a href="/hr-software-mena">MENA</a></li><li><a href="/hr-software-europe">Europe</a></li><li><a href="/hr-software-uae">UAE</a></li><li><a href="/attendance-system-egypt">Egypt</a></li>
         </ul>
       </div>
       <div class="footer-col">

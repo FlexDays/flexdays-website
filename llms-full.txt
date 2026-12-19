@@ -74,7 +74,7 @@ This file holds the full text of the main FlexDays pages (English). The short in
 
 ---
 
-# FlexDays (Flex Days) | HR App for Leave, PTO & Timesheets
+# FlexDays (Flex Days) | Leave, PTO, Attendance & Timesheets
 
 Source: https://www.flexdays.app/
 Last updated: 2026-12-09
@@ -174,7 +174,7 @@ One platform
 
 ### Four core modules. Everything they need, built in.
 
-Leave, timesheets, time tracking and company news share the same people, schedules and calendar, so nothing is entered twice.
+Leave, attendance, timesheets, time tracking and company news share the same people, schedules and calendar, so nothing is entered twice.
 
 #### Leave management
 
@@ -270,7 +270,7 @@ Only the matched location is stored. Off until Admin or HR turns it on.
 Summaries, absences, headcount per location and more, in Excel or CSV.
 
 Start free today
-Included in every plan, the free plan too.
+Included in every plan, the free plan too. See how attendance works
 
 Timesheets × Leave × Schedule
 
@@ -391,6 +391,7 @@ Core features
 - Leave management & balances
 - Timesheet tracking
 - One-tap time tracker
+- Attendance with phone and biometric proof
 - Projects & time reports
 - Working schedule configuration
 - Multi-level approval chains
@@ -549,6 +550,7 @@ No demo or sales call
 Leave Management
 Timesheets
 Time Tracker
+Attendance
 Announcements
 Schedules
 
@@ -759,6 +761,7 @@ For small teams. Always free, no time limit.
 - Leave management & balances
 - Timesheet tracking
 - One-tap time tracker
+- Attendance with phone and biometric proof
 - Projects & time reports
 - Working schedule configuration
 - Multi-country holiday support
@@ -889,7 +892,7 @@ Live today
 
 ### One app. Every module connected.
 
-Leave, timesheets, time tracking and company news share the same people, schedules and calendar, so nothing has to be entered twice.
+Leave, attendance, timesheets, time tracking and company news share the same people, schedules and calendar, so nothing has to be entered twice.
 
 You are here
 
@@ -910,6 +913,12 @@ Explore timesheets
 A one-tap timer on projects, or clock in and out with breaks. Reports included.
 
 Explore time tracking
+
+#### Attendance
+
+Phone and Face ID or fingerprint proof, matched to your office locations.
+
+Explore attendance
 
 #### Announcements & events
 
@@ -958,6 +967,7 @@ Excel and CSV export
 Leave
 Timesheets
 Time tracker
+Attendance
 Announcements & events
 
 Employee timesheets
@@ -1186,6 +1196,7 @@ For small teams. Always free, no time limit.
 - Leave management & balances
 - Timesheet tracking
 - One-tap time tracker
+- Attendance with phone and biometric proof
 - Projects & time reports
 - Working schedule configuration
 - Multi-country holiday support
@@ -1249,7 +1260,7 @@ Live today
 
 ### One app. Every module connected.
 
-Leave, timesheets, time tracking and company news share the same people, schedules and calendar, so nothing has to be entered twice.
+Leave, attendance, timesheets, time tracking and company news share the same people, schedules and calendar, so nothing has to be entered twice.
 
 #### Leave management
 
@@ -1270,6 +1281,12 @@ Explore timesheets
 A one-tap timer on projects, or clock in and out with breaks. Reports included.
 
 Explore time tracking
+
+#### Attendance
+
+Phone and Face ID or fingerprint proof, matched to your office locations.
+
+Explore attendance
 
 #### Announcements & events
 
@@ -1318,6 +1335,7 @@ Five built-in reports
 Leave
 Timesheets
 Time tracker
+Attendance
 Announcements & events
 
 Employee time tracking
@@ -1521,6 +1539,7 @@ For small teams. Always free, no time limit.
 - Leave management & balances
 - Timesheet tracking
 - One-tap time tracker
+- Attendance with phone and biometric proof
 - Projects & time reports
 - Working schedule configuration
 - Multi-country holiday support
@@ -1584,7 +1603,7 @@ Live today
 
 ### One app. Every module connected.
 
-Leave, timesheets, time tracking and company news share the same people, schedules and calendar, so nothing has to be entered twice.
+Leave, attendance, timesheets, time tracking and company news share the same people, schedules and calendar, so nothing has to be entered twice.
 
 #### Leave management
 
@@ -1605,6 +1624,12 @@ You are here
 A one-tap timer on projects, or clock in and out with breaks. Reports included.
 
 Explore time tracking
+
+#### Attendance
+
+Phone and Face ID or fingerprint proof, matched to your office locations.
+
+Explore attendance
 
 #### Announcements & events
 
@@ -1651,6 +1676,7 @@ On the team calendar
 Leave
 Timesheets
 Time tracker
+Attendance
 Announcements & events
 
 Internal communication
@@ -1874,6 +1900,7 @@ For small teams. Always free, no time limit.
 - Leave management & balances
 - Timesheet tracking
 - One-tap time tracker
+- Attendance with phone and biometric proof
 - Projects & time reports
 - Working schedule configuration
 - Multi-country holiday support
@@ -1937,7 +1964,7 @@ Live today
 
 ### One app. Every module connected.
 
-Leave, timesheets, time tracking and company news share the same people, schedules and calendar, so nothing has to be entered twice.
+Leave, attendance, timesheets, time tracking and company news share the same people, schedules and calendar, so nothing has to be entered twice.
 
 #### Leave management
 
@@ -1956,6 +1983,12 @@ Explore timesheets
 A one-tap timer on projects, or clock in and out with breaks. Reports included.
 
 Explore time tracking
+
+#### Attendance
+
+Phone and Face ID or fingerprint proof, matched to your office locations.
+
+Explore attendance
 
 You are here
 
@@ -2211,6 +2244,7 @@ For small teams. Always free, no time limit.
 - Leave management & balances
 - Timesheet tracking
 - One-tap time tracker
+- Attendance with phone and biometric proof
 - Projects & time reports
 - Working schedule configuration
 - Multi-country holiday support
@@ -2605,6 +2639,7 @@ For small teams. Always free, no time limit.
 - Leave management & balances
 - Timesheet tracking
 - One-tap time tracker
+- Attendance with phone and biometric proof
 - Projects & time reports
 - Working schedule configuration
 - Multi-country holiday support
@@ -2934,6 +2969,7 @@ For small teams. Always free, no time limit.
 - Leave management & balances
 - Timesheet tracking
 - One-tap time tracker
+- Attendance with phone and biometric proof
 - Projects & time reports
 - Working schedule configuration
 - Multi-country holiday support
@@ -3269,6 +3305,7 @@ For small teams. Always free, no time limit.
 - Leave management & balances
 - Timesheet tracking
 - One-tap time tracker
+- Attendance with phone and biometric proof
 - Projects & time reports
 - Working schedule configuration
 - Multi-country holiday support
@@ -3371,7 +3408,7 @@ Already have an account? Sign in
 # Leave Management Software for Saudi Arabia (2026 Labor Law)
 
 Source: https://www.flexdays.app/leave-management-software-saudi-arabia
-Last updated: 2026-12-12
+Last updated: 2026-12-19
 
 Saudi Arabia
 
@@ -3384,6 +3421,8 @@ Updated 12 December 2026. Leave rules checked against the Saudi Labor Law as pub
 ### Short answer
 
 Under the Saudi Labor Law, employees get at least **21 days of paid annual leave** a year, rising to **30 days after 5 continuous years**, plus sick, maternity (**12 weeks at full pay**), paternity (3 days), marriage, bereavement, Hajj and exam leave. **FlexDays** lets you set up each of these as its own leave type with automatic balances, approvals and Saudi public holidays built in. It is free for your first 10 employees and in Arabic or English.
+
+FlexDays also includes **attendance**: staff tap Arrive on their own phone, each record is signed with Face ID or fingerprint and matched to the branch, so there is no fingerprint machine to buy or maintain.
 
 The law
 
@@ -3436,6 +3475,26 @@ In FlexDays
 - It doesn't raise annual leave from 21 to 30 days by itself after 5 years. Update that employee's balance when they reach 5 years, for example with the balance template.
 - It doesn't connect to Qiwa or Muqeem. If you need those, see our comparisons with Saudi HR suites below.
 
+Attendance
+
+### Attendance for Saudi teams, without fingerprint machines
+
+#### What you get
+
+- **Arrivals proven by the phone.** Employees tap Arrive and Leave in the app. Each record is signed by their registered phone after a Face ID or fingerprint check, so no one can record attendance for a colleague without it showing.
+- **Every branch and site on the map.** Give each office, branch or site a pin with a radius. Arrivals match any of your locations, or show as outside for field staff.
+- **Late arrivals against the schedule.** Late arrivals, early leavers and missing departures are measured against each employee's work schedule, after the grace period you choose.
+- **Leave and holidays understood.** Approved leave, Eid holidays, Founding Day, National Day and weekly rest days show as such, never as absences.
+- **Private by design.** Only the matched location is stored, never the exact position, and face or fingerprint data never leaves the phone.
+
+#### Worth knowing
+
+- It doesn't connect to wall-mounted fingerprint devices. Attendance runs on your employees' phones, on iOS and Android.
+- Arrivals are never blocked. A record from a new phone, from outside every location or with fake GPS is saved and flagged for HR to review.
+- Attendance is off until an Admin or HR turns it on, and it is included in every plan, the free plan too.
+
+How FlexDays attendance works
+
 Pricing
 
 ### What it costs a Saudi company
@@ -3486,7 +3545,11 @@ Muslim employees work at most 6 hours a day or 36 hours a week during Ramadan, c
 
 Yes. FlexDays is free for your first 10 employees with no time limit, then $2 per employee per month only for employees beyond 10. The whole app is available in Arabic with a right-to-left layout, and in English.
 
-Saudi Arabia holidays 2027 Leave management software FlexDays vs Jisr FlexDays vs ZenHR FlexDays vs Bayzat HR software for the Middle East
+**Can FlexDays replace a fingerprint attendance machine?**
+
+Yes, for most offices and branches. Employees record arrivals on their own phones with Face ID or fingerprint, matched to each branch's location, so there is no device to buy or maintain. FlexDays does not connect to existing fingerprint machines.
+
+Saudi Arabia holidays 2027 Leave management software FlexDays vs Jisr FlexDays vs ZenHR FlexDays vs Bayzat HR software for the Middle East Attendance tracking software
 
 Live now
 
@@ -6876,7 +6939,11 @@ Deputy is built around rostering, with auto-scheduling on Core. When I Work and 
 
 Yes. FlexDays employees tap Arrive and Leave in the iOS or Android app, matched to your office locations and signed with Face ID or fingerprint, or clock in and out with breaks from the app or the web. Deputy, Homebase, When I Work and Jibble also offer mobile clock-in.
 
-BambooHR alternatives Clockify alternatives Keka alternatives Harvest alternatives Toggl alternatives Homebase alternatives When I Work alternatives ZenHR alternatives Bayzat alternatives Jisr alternatives Gusto alternatives FlexDays vs Connecteam Best time and attendance software
+**How do I stop buddy punching?**
+
+Buddy punching is one employee clocking in for another. In FlexDays each arrival is signed with the employee's own registered phone after a Face ID or fingerprint check, and matched to your office locations. A record from another phone, from outside every office or with fake GPS is still saved but flagged for HR, so nobody is locked out and nothing slips through. FlexDays never receives the face or fingerprint itself, only the signature from the phone.
+
+BambooHR alternatives Clockify alternatives Keka alternatives Harvest alternatives Toggl alternatives Homebase alternatives When I Work alternatives ZenHR alternatives Bayzat alternatives Jisr alternatives Gusto alternatives FlexDays attendance tracking FlexDays vs Connecteam Best time and attendance software
 
 Live now
 
@@ -7737,6 +7804,7 @@ How to choose
 - you have office staff as well as hourly staff
 - you want PTO balances and timesheets for everyone in one price
 - your locations are in different countries
+- you want to stop buddy punching without buying a time clock or tablet
 
 #### Pick another app if…
 
@@ -7781,7 +7849,11 @@ Homebase prices per location: Plus, with PTO controls, is $70 per location, so 3
 
 Yes. In FlexDays each location has its own work week and public holidays, set automatically by country, so shops in different cities or countries each get the right days off.
 
-BambooHR alternatives Clockify alternatives Connecteam alternatives Keka alternatives Harvest alternatives Toggl alternatives When I Work alternatives ZenHR alternatives Bayzat alternatives Jisr alternatives Gusto alternatives Best free time clock apps Best time and attendance software
+**How do I stop buddy punching?**
+
+Buddy punching is one employee clocking in for another. In FlexDays each arrival is signed with the employee's own registered phone after a Face ID or fingerprint check, and matched to your office locations. A record from another phone, from outside every office or with fake GPS is still saved but flagged for HR, so nobody is locked out and nothing slips through. FlexDays never receives the face or fingerprint itself, only the signature from the phone.
+
+BambooHR alternatives Clockify alternatives Connecteam alternatives Keka alternatives Harvest alternatives Toggl alternatives When I Work alternatives ZenHR alternatives Bayzat alternatives Jisr alternatives Gusto alternatives FlexDays attendance tracking Best free time clock apps Best time and attendance software
 
 Live now
 
@@ -7955,6 +8027,7 @@ How to choose
 - you want a free plan for up to 10 people
 - you want PTO balances and approvals included
 - your team works in several countries or needs Arabic
+- you want to stop buddy punching without buying a time clock or tablet
 
 #### Pick another app if…
 
@@ -7999,7 +8072,11 @@ FlexDays includes multi-level approvals on every plan, Deputy includes timesheet
 
 Yes. Export your employees to a spreadsheet and import them into FlexDays from Excel, then upload leave balances with the balance template on any day of the year.
 
-BambooHR alternatives Clockify alternatives Connecteam alternatives Keka alternatives Harvest alternatives Toggl alternatives Homebase alternatives ZenHR alternatives Bayzat alternatives Jisr alternatives Gusto alternatives Best time and attendance software Best free PTO trackers
+**How do I stop buddy punching?**
+
+Buddy punching is one employee clocking in for another. In FlexDays each arrival is signed with the employee's own registered phone after a Face ID or fingerprint check, and matched to your office locations. A record from another phone, from outside every office or with fake GPS is still saved but flagged for HR, so nobody is locked out and nothing slips through. FlexDays never receives the face or fingerprint itself, only the signature from the phone.
+
+BambooHR alternatives Clockify alternatives Connecteam alternatives Keka alternatives Harvest alternatives Toggl alternatives Homebase alternatives ZenHR alternatives Bayzat alternatives Jisr alternatives Gusto alternatives FlexDays attendance tracking Best time and attendance software Best free PTO trackers
 
 Live now
 
@@ -8464,7 +8541,7 @@ FlexDays supports custom leave types with their own rules and balances, half day
 
 Yes. Export your employees, import them into FlexDays from Excel, then upload remaining leave balances with the balance template. FlexDays previews every change before applying it.
 
-BambooHR alternatives Clockify alternatives Connecteam alternatives Keka alternatives Harvest alternatives Toggl alternatives Homebase alternatives When I Work alternatives ZenHR alternatives Jisr alternatives Gusto alternatives FlexDays vs Bayzat HR software for MENA UAE public holidays 2027
+BambooHR alternatives Clockify alternatives Connecteam alternatives Keka alternatives Harvest alternatives Toggl alternatives Homebase alternatives When I Work alternatives ZenHR alternatives Jisr alternatives Gusto alternatives FlexDays vs Bayzat HR software for the UAE HR software for MENA UAE public holidays 2027
 
 Live now
 
@@ -9570,7 +9647,7 @@ Why FlexDays
 ### Built for how European companies work
 
 - **Your data stays in the EU.** FlexDays and its database are hosted in the European Union (the Netherlands). Where a transfer is subject to EU or UK data protection law, it relies on safeguards such as the European Commission's standard contractual clauses, and the privacy policy covers your rights under the GDPR and UK GDPR. More on the security page.
-- **Working time records.** The Court of Justice of the EU ruled in 2019 that member states must require employers to set up a system that measures each worker's daily working time (Case C-55/18). FlexDays records attendance, clock in and out and timesheets, with Excel and CSV export.
+- **Working time records.** The Court of Justice of the EU ruled in 2019 that member states must require employers to set up a system that measures each worker's daily working time (Case C-55/18). FlexDays records attendance, clock in and out and timesheets, with Excel and CSV export. Country guides: Spain and Germany.
 - **Public holidays by country and region.** Holidays are applied automatically for each office, so a team in Munich, Paris and Dublin each gets the right days off, left out of leave balances and timesheets.
 - **Several countries in one company.** Each location has its own work week, holidays and approval chain, and HR sees everyone in one calendar.
 - **Attendance with proof, not tracking.** Arrivals are matched to your office locations and signed with the employee's phone and Face ID or fingerprint. Only the matched location is stored, never the exact position, and attendance is off until an Admin or HR turns it on.
@@ -9654,7 +9731,7 @@ Keep reading
 
 ### Related guides
 
-Germany public holidays 2027 France public holidays 2027 Netherlands public holidays 2027 Ireland public holidays 2027 UK bank holidays 2027 UK holiday entitlement calculator Security
+Spain working time register Germany working time recording Attendance tracking software Germany public holidays 2027 France public holidays 2027 Netherlands public holidays 2027 Ireland public holidays 2027 UK bank holidays 2027 UK holiday entitlement calculator Security
 
 Live now
 
