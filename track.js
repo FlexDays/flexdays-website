@@ -3,6 +3,8 @@
 //    (lang=ar or lang=en), to every signup link,
 //    so the portal can save where each company came from.
 // 2. Tells Meta (Lead) and Google Ads (conversion) when someone clicks a signup link.
+// 3. Tells Meta (custom event AppStoreClick) when someone clicks an App Store or Google Play
+//    button, so ad visitors who choose the app instead of the web signup are counted too.
 (function () {
   // Fill this in after creating the Google Ads conversion, e.g. 'AW-123456789/AbC-dEfGhIjK'.
   var GOOGLE_ADS_SEND_TO = 'AW-18601177021/ZnJfCJecpsEdEL3f3aVF';
@@ -75,5 +77,15 @@
     // Same tab: wait a moment so the events leave before the page changes.
     e.preventDefault();
     setTimeout(function () { location.href = a.href; }, 300);
+  });
+
+  // App store buttons open in a new tab, so the page stays open and the event sends normally.
+  var STORE_LINKS = 'a[href*="apps.apple.com"], a[href*="play.google.com"]';
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest(STORE_LINKS) : null;
+    if (!a) return;
+    if (!window.fdConsent || !window.fdConsent.allowed()) return;
+    var store = a.href.indexOf('apps.apple.com') !== -1 ? 'app_store' : 'google_play';
+    if (window.fbq) window.fbq('trackCustom', 'AppStoreClick', { store: store, page_lang: PAGE_LANG || 'en' });
   });
 })();
