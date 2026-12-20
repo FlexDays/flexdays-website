@@ -529,7 +529,7 @@ Already have an account? Sign in
 
 ---
 
-# Free Leave Management System & Leave Tracker | FlexDays
+# Free Leave Management System & Software | FlexDays
 
 Source: https://www.flexdays.app/leave-management-software
 Last updated: 2026-11-30
@@ -3587,7 +3587,7 @@ Updated 14 December 2026. Written by the FlexDays team; competitor prices checke
 
 ### Short answer
 
-**FlexDays** is the best free option if you want leave, timesheets and time tracking in one app: it is free for your first 10 employees with no time limit, then $2 per employee per month only for employees beyond 10, with English and Arabic built in. **Connecteam** is also free for up to 10 users and suits shift-based, deskless teams. **LeaveBoard** (free up to 9) is the cheapest pure leave tracker once you pay. **Zoho People** (free up to 5) fits companies already on Zoho. **Jibble** is free for unlimited users if time tracking matters most.
+**FlexDays** is the best free leave management system if you want leave, timesheets and time tracking in one app: it is free for your first 10 employees with no time limit, then $2 per employee per month only for employees beyond 10, with English and Arabic built in. **Connecteam** is also free for up to 10 users and suits shift-based, deskless teams. **LeaveBoard** (free up to 9) is the cheapest pure leave tracker once you pay. **Zoho People** (free up to 5) fits companies already on Zoho. **Jibble** is free for unlimited users if time tracking matters most.
 
 At a glance
 
@@ -9072,10 +9072,10 @@ Yours to keep and share. No watermark, no locked cells, no catch.
 
 ### Or skip the spreadsheet entirely
 
-A tracker is a great start, but spreadsheets break as you grow. FlexDays does all of this automatically: leave requests, approvals, balances, timesheets, and onboarding in one simple app. Moving over is one upload: your team's current balances come with you. Your first 10 employees are free, and it scales with you.
+A tracker is a great start, but spreadsheets break as you grow. FlexDays, a free leave management system, does all of this automatically: leave requests, approvals, balances, timesheets, and onboarding in one simple app. Moving over is one upload: your team's current balances come with you. Your first 10 employees are free, and it scales with you.
 
 Try FlexDays free →
-Tracking PTO for a US team? See the free PTO tracker app for small teams. In the UK? See the free staff holiday tracker.
+Tracking PTO for a US team? See the free PTO tracker app for small teams. In the UK? See the free staff holiday tracker. Comparing apps? See the best free leave management apps.
 
 ### Questions
 
@@ -11822,10 +11822,10 @@ Get started free → See how it works
 
 ---
 
-# Saudi Arabia Public Holidays 2027: Eid and SAMA Bank Dates
+# SAMA Holidays 2027 (Saudi Central Bank) and Saudi Public Holidays
 
 Source: https://www.flexdays.app/blog/saudi-arabia-public-holidays-2027
-Last updated: 2026-11-25
+Last updated: 2026-12-20
 
 Home › Blog › Saudi Arabia public holidays 2027
 
@@ -11836,7 +11836,7 @@ the complete list.
 
 All private-sector public holidays in Saudi Arabia for 2027, with the expected Eid dates, the weekend rules, and what HR teams need to know.
 
-By the FlexDays team · Last updated 25 November 2026
+By the FlexDays team · Last updated 20 December 2026
 
 Planning leave around these dates? FlexDays applies Saudi Arabia public holidays to your team's leave balances and timesheets automatically. See how it works or start free.
 
@@ -12128,10 +12128,10 @@ Get started free → See how it works
 
 ---
 
-# Qatar Public Holidays 2027: Eid al-Fitr and Eid al-Adha Dates
+# Eid 2027 in Qatar: Eid al-Fitr, Eid al-Adha & Public Holidays
 
 Source: https://www.flexdays.app/blog/qatar-public-holidays-2027
-Last updated: 2026-12-13
+Last updated: 2026-12-20
 
 Home › Blog › Qatar public holidays 2027
 
@@ -12142,7 +12142,7 @@ the complete list.
 
 All private-sector public holidays in Qatar for 2027, with the expected Eid dates, the extra days employers choose, and what HR teams need to know.
 
-By the FlexDays team · Last updated 13 December 2026
+By the FlexDays team · Last updated 20 December 2026
 
 Planning leave around these dates? FlexDays applies Qatar public holidays to your team's leave balances and timesheets automatically. See how it works or start free.
 
@@ -12170,6 +12170,21 @@ National Sports Day and National Day are fixed. Eid dates follow the Islamic cal
 Start free
 
 Want these dates applied to your team's leave automatically? Track these holidays for your team with our free leave tracker. اقرأ هذا الدليل بالعربية
+
+### Eid 2027 in Qatar
+
+**Eid al-Fitr 2027 in Qatar is expected from Tuesday 9 to Thursday 11 March, and Eid al-Adha 2027 from Sunday 16 to Tuesday 18 May.** These are the 3-day private-sector holidays. Both depend on the moon sighting, and if the moon is seen a day later, each Eid moves one day.
+
+| Eid 2027 | Expected private-sector holiday | If the moon is seen a day later |
+| --- | --- | --- |
+| Eid al-Fitr | Tue 9 – Thu 11 March | Wed 10 – Fri 12 March |
+| Eid al-Adha | Sun 16 – Tue 18 May | Mon 17 – Wed 19 May |
+
+The Amiri Diwan announces the official Eid holidays shortly before each Eid. Government offices usually close for longer: for Eid al-Fitr, from the last days of Ramadan to the 4th of Shawwal.
+
+### Qatar National Day holiday for the private sector
+
+**Private-sector employees in Qatar get 1 paid day off for National Day, on Saturday 18 December 2027.** It's one of the 11 paid holiday days in Qatar's Labour Law. Because it falls on a Saturday, a weekend day for most companies, watch for an official announcement about a replacement day.
 
 ### Long weekends in Qatar in 2027
 
@@ -12271,7 +12286,7 @@ Get started free → See how it works
 # Kuwait Public Holidays 2027: National Day and Eid Dates
 
 Source: https://www.flexdays.app/blog/kuwait-public-holidays-2027
-Last updated: 2026-11-25
+Last updated: 2026-12-20
 
 Home › Blog › Kuwait public holidays 2027
 
@@ -12282,7 +12297,7 @@ the complete list.
 
 Every public holiday in Kuwait for 2027, with the expected Islamic holiday dates, long weekends and what HR teams need to know.
 
-By the FlexDays team · Last updated 25 November 2026
+By the FlexDays team · Last updated 20 December 2026
 
 Planning leave around these dates? FlexDays applies Kuwait public holidays to your team's leave balances and timesheets automatically. See how it works or start free.
 
@@ -12290,7 +12305,7 @@ Planning leave around these dates? FlexDays applies Kuwait public holidays to yo
 
 **2**Isra & Mi'raj holidays this year
 
-**6**long weekends & breaks
+**8**long weekends & breaks
 
 ### Kuwait public holidays 2027: full list
 
@@ -12298,8 +12313,8 @@ Here's every public holiday in Kuwait in 2027, with the day of the week so you c
 
 | Date | Day | Holiday | Status |
 | --- | --- | --- | --- |
-| 1 Jan | Fri | New Year's Day 1 day Confirmed | Confirmed |
-| 6 Jan | Wed | Isra & Mi'raj (27 Rajab 1448) Depends on the moon sighting Expected | Expected |
+| 1 Jan | Fri | New Year's Day 1 day. It falls on a Friday, so the Cabinet made Sunday 3 January a day off for government staff instead Confirmed | Confirmed |
+| 7 Jan | Thu | Isra & Mi'raj (27 Rajab 1448) Government day off set by the Cabinet, moved from Tuesday 5 January. Back to work Sunday 10 January Confirmed | Confirmed |
 | 25 Feb | Thu | National Day 1 day Confirmed | Confirmed |
 | 26 Feb | Fri | Liberation Day 1 day Confirmed | Confirmed |
 | 9–11 Mar | Tue–Thu | Eid al-Fitr 3 days. Depends on the moon sighting and may start a day later Expected | Expected |
@@ -12317,9 +12332,24 @@ Start free
 
 Want these dates applied to your team's leave automatically? Track these holidays for your team with our free leave tracker. اقرأ هذا الدليل بالعربية
 
+### Kuwait New Year and Isra & Mi'raj holidays 2027: the Cabinet decision
+
+**In Kuwait, the Isra & Mi'raj holiday 2027 is on Thursday 7 January and the New Year holiday is on Sunday 3 January, for government staff.** In December 2026 the Cabinet moved both days to create two long weekends in January. Work resumes on Sunday 10 January.
+
+| Holiday | Days off for government staff |
+| --- | --- |
+| New Year | Friday 1 to Sunday 3 January, back on Monday 4 January. Sunday 3 January replaces Friday 1 January |
+| Isra & Mi'raj | Thursday 7 to Saturday 9 January, back on Sunday 10 January. Thursday 7 January replaces Tuesday 5 January |
+
+The decision covers ministries, government agencies, public authorities and institutions. It doesn't set private-sector dates, so private employers can choose whether to follow it. Some government bodies with special operating needs set their own schedule.
+
 ### Long weekends in Kuwait in 2027
 
 With a Friday & Saturday weekend, these holidays create breaks of three days or more.
+
+**Fri 1 – Sun 3 Jan**3 days New Year (government)
+
+**Thu 7 – Sat 9 Jan**3 days Isra & Mi'raj (government)
 
 **Thu 25 – Sat 27 Feb**3 days National & Liberation Day
 
@@ -12347,11 +12377,11 @@ Kuwait's private-sector Labour Law gives paid days off for each official holiday
 
 #### Isra & Mi'raj twice in 2027
 
-Because the Islamic year is shorter than the Gregorian year, Isra & Mi'raj falls twice in 2027: around 6 January and again around 26 December.
+Because the Islamic year is shorter than the Gregorian year, Isra & Mi'raj falls twice in 2027: in January (the government day off is Thursday 7 January) and again around 26 December.
 
 #### Government vs. private sector
 
-The Cabinet sometimes moves holidays to create longer breaks for government offices. Private employers can choose whether to follow.
+The Cabinet sometimes moves holidays to create longer breaks for government offices, as it did for January 2027. Private employers can choose whether to follow.
 
 #### Ramadan working hours
 
@@ -12362,6 +12392,10 @@ During Ramadan (expected from around 8 February 2027), working hours are usually
 **How many public holidays are there in Kuwait in 2027?**
 
 Kuwait has about 14 public holiday days in 2027: 3 fixed national days and 11 days for Islamic holidays, including two Isra & Mi'raj holidays.
+
+**When is the Isra & Mi'raj holiday in Kuwait in 2027?**
+
+Isra & Mi'raj falls twice in 2027. For the first one, the Cabinet set Thursday 7 January as the government day off instead of Tuesday 5 January, so government staff are off from 7 to 9 January and back on Sunday 10 January. The second is around Sunday 26 December (27 Rajab 1449), depending on the moon sighting.
 
 **When is Kuwait National Day 2027?**
 
