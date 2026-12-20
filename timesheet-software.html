@@ -292,13 +292,13 @@
     .hero-store-label { font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--mid); }
     .hero-store .store-btns { margin-top: 0; }
     /* Sign up on the web first, then the app (the iOS app cannot create companies) */
-    .hero-steps { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 14px; font-size: 14px; font-weight: 600; color: var(--dark); }
-    .hero-steps li { display: inline-flex; align-items: center; gap: 8px; }
-    .hero-steps li + li::before { content: "\2192"; color: var(--mid); font-weight: 700; margin-inline-end: 6px; }
+    .hero-steps { list-style: none; margin: 4px 0 6px; padding: 14px 22px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 18px; font-size: 17px; font-weight: 700; line-height: 1.35; color: var(--dark); background: #fff; border: 2px solid rgba(22,121,215,.18); border-radius: 16px; box-shadow: 0 8px 26px rgba(22,121,215,.12); }
+    .hero-steps li { display: inline-flex; align-items: center; gap: 10px; }
+    .hero-steps li + li::before { content: "\2192"; color: var(--blue); font-size: 22px; font-weight: 800; margin-inline-end: 8px; }
     [dir="rtl"] .hero-steps li + li::before { content: "\2190"; }
-    .hero-steps .hs-num { flex: none; width: 22px; height: 22px; border-radius: 50%; background: linear-gradient(90deg,#1679d7,#09bccc); color: #fff; font-size: 12px; font-weight: 800; line-height: 1; display: inline-flex; align-items: center; justify-content: center; }
-    .hero-steps a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
-    @media (max-width: 560px) { .hero-steps { flex-direction: column; gap: 8px; } .hero-steps li + li::before { display: none; } }
+    .hero-steps .hs-num { flex: none; width: 30px; height: 30px; border-radius: 50%; background: linear-gradient(90deg,#1679d7,#09bccc); color: #fff; font-size: 15px; font-weight: 800; line-height: 1; display: inline-flex; align-items: center; justify-content: center; }
+    .hero-steps a { color: var(--blue); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+    @media (max-width: 560px) { .hero-steps { flex-direction: column; align-items: flex-start; gap: 12px; padding: 14px 18px; font-size: 16px; text-align: start; } .hero-steps li + li::before { display: none; } }
     .store-btn-live { position: relative; overflow: hidden; box-shadow: 0 6px 22px rgba(22,121,215,.35), 0 0 0 3px rgba(9,188,204,.25); animation: store-glow 2.6s ease-in-out infinite; }
     .store-btn-live::after { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 45%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.45), transparent); transform: skewX(-20deg); animation: store-shine 3.2s ease-in-out infinite; pointer-events: none; }
     .store-btn-live:hover { transform: translateY(-2px); opacity: 1; }

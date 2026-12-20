@@ -118,9 +118,10 @@
     '.fd-gate{position:fixed;inset:0;z-index:10000;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(20,22,30,.55)}' +
     '.fd-gate-card{position:relative;width:100%;max-width:420px;background:#fff;border-radius:18px;padding:28px 24px 22px;box-shadow:0 20px 60px rgba(0,0,0,.25);text-align:center;font-family:inherit}' +
     '.fd-gate-card h2{margin:0 0 10px;font-size:21px;line-height:1.3;color:#1E1E24}' +
-    '.fd-gate-card p{margin:0 0 20px;font-size:15px;line-height:1.55;color:#4a4a55}' +
-    '.fd-gate-card .btn{display:flex;width:100%;box-sizing:border-box;justify-content:center;text-align:center}' +
-    '.fd-gate-store{display:block;margin-top:14px;font-size:14px;font-weight:600;color:#1679d7;text-decoration:underline;text-underline-offset:3px}' +
+    '.fd-gate-card p{margin:0 0 20px;font-size:16px;line-height:1.55;color:#4a4a55}' +
+    '.fd-gate-card .btn{display:flex;width:100%;box-sizing:border-box;justify-content:center;text-align:center;white-space:normal}' +
+    '.fd-gate-card .fd-gate-store{margin-top:12px;font-size:16px;line-height:1.35;padding:12px 16px}' +
+    '.fd-gate-card .btn-primary{font-size:18px}' +
     '.fd-gate-x{position:absolute;top:10px;inset-inline-end:10px;width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:#6B6B76;font-size:24px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}' +
     '.fd-gate-x:hover{background:#f1f3f6}' +
     '@media (max-width:560px){.fd-gate{align-items:flex-end;padding:0}.fd-gate-card{max-width:none;border-radius:18px 18px 0 0;padding-bottom:calc(22px + env(safe-area-inset-bottom))}}';
@@ -162,7 +163,7 @@
         '<button type="button" class="fd-gate-x"></button>' +
         '<h2 id="fd-gate-title"></h2><p></p>' +
         '<a class="btn btn-primary fd-gate-signup"></a>' +
-        '<a class="fd-gate-store" target="_blank" rel="noopener"></a>' +
+        '<a class="btn btn-outline fd-gate-store" target="_blank" rel="noopener"></a>' +
       '</div>';
     var x = gate.querySelector('.fd-gate-x');
     x.setAttribute('aria-label', TEXT.close);
