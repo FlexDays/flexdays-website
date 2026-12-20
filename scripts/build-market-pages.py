@@ -4,6 +4,7 @@
   hr-software-uae.html, ar/hr-software-uae.html                    (UAE: "hr software uae", "attendance system uae")
   attendance-system-egypt.html, ar/attendance-system-egypt.html    (Egypt: "نظام حضور وانصراف", "برنامج حضور وانصراف")
   attendance-system-saudi-arabia.html, ar/...                      (Saudi: "نظام الحضور والانصراف", "تطبيق حضور وانصراف")
+  gratuity-calculator-uae.html, ar/...                             (UAE: "gratuity calculator uae", "حساب نهاية الخدمة الامارات")
 
 The shell (head, CSS, nav, get started, footer, scripts) comes from leave-management-software-saudi-arabia.html and
 its Arabic twin. Facts were checked on 19 December 2026:
@@ -115,7 +116,7 @@ PAGES = [
               ("Can FlexDays replace a fingerprint attendance machine?", "Yes, for most offices, stores and sites. Employees record arrivals on their own phones with Face ID or fingerprint, matched to each location, so there is no device to buy or maintain. FlexDays does not connect to existing fingerprint machines."),
               ("Does FlexDays run payroll or WPS?", "No. FlexDays handles leave, attendance, timesheets and time tracking, and exports them to Excel or CSV for your payroll provider or WPS agent."),
               ("Is FlexDays free for UAE companies, and is it in Arabic?", "Yes. FlexDays is free for your first 10 employees with no time limit, then $2 per employee per month only for employees beyond 10. The whole app works in Arabic with a right-to-left layout, and in English.")],
-         related=[("/attendance-tracking-software", "Attendance tracking software"), ("/blog/uae-public-holidays-2027", "UAE public holidays 2027"), ("/flexdays-vs-bayzat", "FlexDays vs Bayzat"), ("/bayzat-alternatives", "Bayzat alternatives"), ("/hr-software-mena", "HR software for the Middle East")]),
+         related=[("/gratuity-calculator-uae", "UAE gratuity calculator"), ("/attendance-tracking-software", "Attendance tracking software"), ("/blog/uae-public-holidays-2027", "UAE public holidays 2027"), ("/flexdays-vs-bayzat", "FlexDays vs Bayzat"), ("/bayzat-alternatives", "Bayzat alternatives"), ("/hr-software-mena", "HR software for the Middle East")]),
     # ───────────────────────────────────────────── UAE, Arabic
     dict(lang="ar", slug="hr-software-uae", tag="الإمارات العربية المتحدة", date="2026-12-20", published="2026-12-19",
          title="نظام موارد بشرية في الإمارات ودبي: الإجازات والحضور",
@@ -170,7 +171,7 @@ PAGES = [
               ("هل يمكن أن يحل FlexDays محل جهاز البصمة للحضور؟", "نعم، في أغلب المكاتب والمتاجر ومواقع العمل. يسجّل الموظفون وصولهم من هواتفهم ببصمة الوجه أو الإصبع، مطابَقًا مع كل موقع، فلا جهاز تشتريه أو تصونه. ولا يتصل FlexDays بأجهزة البصمة الموجودة لديك."),
               ("هل يدير FlexDays الرواتب أو نظام حماية الأجور؟", "لا. يدير FlexDays الإجازات والحضور والجداول الزمنية وتتبّع الوقت، ويصدّرها إلى Excel أو CSV لمزوّد الرواتب أو وكيل نظام حماية الأجور."),
               ("هل FlexDays مجاني للشركات في الإمارات، وهل هو بالعربية؟", "نعم. FlexDays مجاني لأول 10 موظفين دون حد زمني، ثم $2 لكل موظف شهريًا للموظفين بعد العشرة الأوائل فقط. والتطبيق كاملًا متاح بالعربية بواجهة من اليمين إلى اليسار، وبالإنجليزية.")],
-         related=[("/ar/attendance-tracking-software", "نظام الحضور والانصراف"), ("/ar/flexdays-vs-bayzat", "FlexDays مقابل بيزات"), ("/ar/bayzat-alternatives", "بدائل بيزات"), ("/ar/hr-software-mena", "برامج الموارد البشرية للشرق الأوسط")]),
+         related=[("/ar/gratuity-calculator-uae", "حاسبة مكافأة نهاية الخدمة"), ("/ar/attendance-tracking-software", "نظام الحضور والانصراف"), ("/ar/flexdays-vs-bayzat", "FlexDays مقابل بيزات"), ("/ar/bayzat-alternatives", "بدائل بيزات"), ("/ar/hr-software-mena", "برامج الموارد البشرية للشرق الأوسط")]),
     # ───────────────────────────────────────────── Saudi Arabia attendance, Arabic (the main Saudi attendance page)
     dict(lang="ar", slug="attendance-system-saudi-arabia", tag="السعودية", date="2026-12-20",
          title="نظام حضور وانصراف للشركات في السعودية | FlexDays",
@@ -463,15 +464,237 @@ PAGES = [
 ]
 
 
+# ───────────────────────────────────────────── UAE gratuity calculator (EN + AR)
+# Rules: u.ae "End of service benefits for workers in the private sector" (updated 15 Oct 2026), Article 51 of
+# Federal Decree-Law No. 33 of 2021 and Article 30 of Cabinet Resolution No. 1 of 2022. Daily wage = basic / 30,
+# as in the Dubai Development Authority's official calculator (checked in its script on 20 December 2026).
+GR_SRC = [("https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector", "End of service benefits for workers in the private sector (u.ae)"),
+          ("https://dda.gov.ae/en/gratuity-calculator/gratuity-calculator", "Gratuity calculator (Dubai Development Authority)")]
+GR_SRC_AR = [("https://u.ae/ar/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector", "مكافأة نهاية الخدمة للعاملين في القطاع الخاص (u.ae)"),
+             ("https://dda.gov.ae/ar/gratuity-calculator/gratuity-calculator", "حاسبة مكافأة نهاية الخدمة (سلطة دبي للتطوير)")]
+
+
+def gr_days(y):
+    return min(21 * min(y, 5) + 30 * max(y - 5, 0), 720)
+
+
+def gr_rows(lang):
+    rows = []
+    for y in (1, 2, 3, 4, 5, 6, 7, 8, 10, 15, 20, 25.5):
+        d = gr_days(y)
+        if lang == "en":
+            label = "25.5 or more (cap)" if y == 25.5 else f"{y} {'year' if y == 1 else 'years'}"
+            rows.append((label, f"{d:g} days", f"{d / 30:g} months", f"AED {d * 10000 / 30:,.0f}"))
+        else:
+            label = "25.5 أو أكثر (الحد الأقصى)" if y == 25.5 else f"{y:g}"
+            rows.append((label, f"{d:g} يومًا", f"{d / 30:g}", f"{d * 10000 / 30:,.0f} درهم"))
+    return rows
+
+
+GR_CSS = """<style id="calc-css">
+  .calc { background: var(--white); border: 1px solid var(--border); border-radius: 18px; padding: 26px 28px; margin-top: 30px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 28px; text-align: start; }
+  .calc-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-content: start; }
+  .calc-fields .wide { grid-column: 1 / -1; }
+  .calc label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: var(--dark); }
+  .calc input { font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--white); color: var(--dark); width: 100%; min-width: 0; }
+  .calc input:focus { outline: 2px solid rgba(22,121,215,.35); border-color: var(--blue); }
+  .calc .hint { font-weight: 400; color: var(--mid); font-size: 12.5px; line-height: 1.5; }
+  .calc-out { background: var(--bg); border-radius: 14px; padding: 20px 22px; display: grid; gap: 12px; align-content: start; }
+  .calc-out .lbl { font-size: 13.5px; color: var(--mid); }
+  .calc-out .big { font-family: var(--font-display); font-size: 34px; font-weight: 700; color: var(--blue); line-height: 1.1; }
+  .calc-out .row { display: flex; justify-content: space-between; gap: 12px; font-size: 15px; color: #3a3a44; border-top: 1px solid var(--border); padding-top: 10px; }
+  .calc-out .row b { color: var(--dark); white-space: nowrap; }
+  .calc-out .note { font-size: 13px; color: var(--mid); line-height: 1.6; }
+  @media (max-width: 760px) { .calc { grid-template-columns: 1fr; padding: 22px; } .calc-fields { grid-template-columns: 1fr; } }
+</style>
+"""
+
+GR_JS = r"""(function(){
+  var ar = document.documentElement.lang === 'ar', $ = function(i){ return document.getElementById(i); };
+  var T = ar ? {cur: ' درهم', svc: function(y,m,d){ return y+' سنة، '+m+' شهر، '+d+' يوم'; },
+      base: 'لموظفي القطاع الخاص بدوام كامل. يجوز لصاحب العمل خصم أي مبالغ مستحقة له على الموظف.',
+      none: 'لا تُستحق مكافأة قبل إكمال سنة خدمة متصلة.', cap: 'وصلت المكافأة إلى الحد الأقصى: أجر سنتين (24 شهرًا من الراتب الأساسي).',
+      bad: 'أدخل تاريخ أول يوم عمل قبل تاريخ آخر يوم عمل.'}
+    : {cur: '', svc: function(y,m,d){ return y+(y==1?' year, ':' years, ')+m+(m==1?' month, ':' months, ')+d+(d==1?' day':' days'); },
+      base: 'For full-time private-sector employees. The employer may deduct amounts the employee owes.',
+      none: 'No gratuity is due before 1 year of continuous service.', cap: 'The gratuity has reached the cap of 2 years\u2019 wage (24 months of basic salary).',
+      bad: 'Enter a first working day before the last working day.'};
+  function money(n){ var s = (Math.round(n*100)/100).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}); return ar ? s + T.cur : 'AED ' + s; }
+  function parse(v){ var p = (v||'').split('-'); return p.length === 3 ? new Date(Date.UTC(+p[0], +p[1]-1, +p[2])) : null; }
+  function run(){
+    var basic = Math.max(parseFloat($('g-basic').value) || 0, 0), unpaid = Math.max(parseFloat($('g-unpaid').value) || 0, 0);
+    var a = parse($('g-start').value), b = parse($('g-end').value), note = $('o-note');
+    var set = function(t, svc, yrs, daily, f, x, n){ $('o-total').textContent = t; $('o-service').textContent = svc; $('o-years').textContent = yrs; $('o-daily').textContent = daily; $('o-first').textContent = f; $('o-after').textContent = x; note.textContent = n; };
+    if (!a || !b || b < a) { set(money(0), '-', '-', money(basic/30), money(0), money(0), T.bad); return; }
+    var e = new Date(b.getTime() + 864e5);                       // the last working day counts
+    var y = e.getUTCFullYear() - a.getUTCFullYear(), m = e.getUTCMonth() - a.getUTCMonth(), d = e.getUTCDate() - a.getUTCDate();
+    if (d < 0) { m--; d += new Date(Date.UTC(e.getUTCFullYear(), e.getUTCMonth(), 0)).getUTCDate(); }
+    if (m < 0) { y--; m += 12; }
+    var yrs = Math.max(y + m/12 + d/365 - unpaid/365, 0), daily = basic/30;
+    if (yrs < 1) { set(money(0), T.svc(y, m, d), yrs.toFixed(2), money(daily), money(0), money(0), T.none); return; }
+    var first = Math.min(yrs, 5) * 21 * daily, after = Math.max(yrs - 5, 0) * 30 * daily, total = first + after, cap = 24 * basic, msg = T.base;
+    if (total > cap) { total = cap; msg = T.cap + ' ' + T.base; }
+    set(money(total), T.svc(y, m, d), yrs.toFixed(2), money(daily), money(first), money(after), msg);
+  }
+  ['g-basic','g-start','g-end','g-unpaid'].forEach(function(i){ var el = $(i); el.addEventListener('input', run); el.addEventListener('change', run); });
+  run();
+})();"""
+
+
+def gr_calc(lang):
+    en = lang == "en"
+    L = (lambda e, a: e if en else a)
+    return f"""    <div class="calc reveal" id="calc">
+      <div class="calc-fields">
+        <label class="wide">{L("Basic monthly salary (AED)", "الراتب الأساسي الشهري (درهم)")}<input id="g-basic" type="number" min="0" step="100" value="10000" inputmode="decimal" /><span class="hint">{L("Basic salary only, without housing, transport or other allowances", "الراتب الأساسي فقط، دون بدل السكن أو المواصلات أو أي بدلات أخرى")}</span></label>
+        <label>{L("First working day", "أول يوم عمل")}<input id="g-start" type="date" value="2021-01-01" /></label>
+        <label>{L("Last working day", "آخر يوم عمل")}<input id="g-end" type="date" value="2026-12-31" /></label>
+        <label class="wide">{L("Days of unpaid absence", "أيام الغياب دون أجر")}<input id="g-unpaid" type="number" min="0" step="1" value="0" inputmode="numeric" /><span class="hint">{L("Unpaid leave and unpaid absence don't count as service", "الإجازات والغياب دون أجر لا تُحسب من مدة الخدمة")}</span></label>
+      </div>
+      <div class="calc-out" aria-live="polite">
+        <span class="lbl">{L("Estimated gratuity", "مكافأة نهاية الخدمة التقديرية")}</span>
+        <span class="big" id="o-total">{L("AED 45,000.00", "45,000.00 درهم")}</span>
+        <div class="row"><span>{L("Service", "مدة الخدمة")}</span><b id="o-service">{L("6 years, 0 months, 0 days", "6 سنة، 0 شهر، 0 يوم")}</b></div>
+        <div class="row"><span>{L("Years counted", "السنوات المحتسبة")}</span><b id="o-years">6.00</b></div>
+        <div class="row"><span>{L("Daily basic wage (÷&nbsp;30)", "الأجر الأساسي اليومي (÷&nbsp;30)")}</span><b id="o-daily">{L("AED 333.33", "333.33 درهم")}</b></div>
+        <div class="row"><span>{L("First 5 years (21 days a year)", "أول 5 سنوات (21 يومًا عن كل سنة)")}</span><b id="o-first">{L("AED 35,000.00", "35,000.00 درهم")}</b></div>
+        <div class="row"><span>{L("After 5 years (30 days a year)", "بعد 5 سنوات (30 يومًا عن كل سنة)")}</span><b id="o-after">{L("AED 10,000.00", "10,000.00 درهم")}</b></div>
+        <p class="note" id="o-note">{L("For full-time private-sector employees. The employer may deduct amounts the employee owes.", "لموظفي القطاع الخاص بدوام كامل. يجوز لصاحب العمل خصم أي مبالغ مستحقة له على الموظف.")}</p>
+      </div>
+    </div>"""
+
+
+GR_PRICE = [("Up to 10 employees", "Free, no time limit"), ("25 employees", "$30"), ("50 employees", "$80"), ("100 employees", "$180")]
+GR_PRICE_AR = [("حتى 10 موظفين", "مجانًا، دون حد زمني"), ("25 موظفًا", "$30"), ("50 موظفًا", "$80"), ("100 موظف", "$180")]
+
+PAGES += [
+    dict(lang="en", slug="gratuity-calculator-uae", tag="Free calculator (UAE)", date="2026-12-20",
+         order=["ref", "law", "rules", "fd", "price"], css=GR_CSS, js=GR_JS, calc=gr_calc("en"),
+         title="UAE Gratuity Calculator 2027: End of Service Benefits | FlexDays",
+         name="UAE gratuity calculator: end of service benefits",
+         desc="Free UAE gratuity calculator under Article 51 of the Labour Law: 21 days of basic salary a year for the first 5 years, then 30 days. For Dubai and every emirate.",
+         crumb="UAE gratuity calculator",
+         h1="UAE gratuity calculator: end of service benefits",
+         lede="Estimate the end of service gratuity for a full-time private-sector employee in Dubai or any emirate, from the basic salary and the first and last working day.",
+         meta="Updated 20 December 2026. Rules checked against the UAE Government portal (u.ae) and Article 51 of Federal Decree-Law No. 33 of 2021. The daily wage is the basic salary ÷ 30, as in the Dubai Development Authority's official calculator. This is an estimate, not legal advice.",
+         short="Under Article 51 of the UAE Labour Law, a full-time private-sector employee with at least <strong>1 year of continuous service</strong> gets <strong>21 days of basic salary for each of the first 5 years</strong> and <strong>30 days for each year after that</strong>, with part years paid pro rata. The total is capped at <strong>2 years' wage</strong>, and allowances such as housing and transport are left out. Example: a basic salary of AED 10,000 is a daily wage of AED 333.33 (÷ 30), so 6 years of service gives (5 × 21 + 30) × 333.33 = <strong>AED 45,000</strong>.",
+         ref_tag="Quick reference", ref_h2="Gratuity by years of service",
+         ref_intro="Gratuity for full years of continuous service, in days and months of basic salary, and in dirhams for a basic salary of AED 10,000.",
+         ref_cols=["Years of service", "Gratuity in days of basic salary", "In months of basic salary", "On AED 10,000 basic"], ref_rows=gr_rows("en"), ref_good=3,
+         ref_foot="Days = 21 × years up to 5, plus 30 × each year after 5, capped at 720 days (24 months). Amount = days × basic salary ÷ 30.",
+         law_tag="The law", law_h2="UAE gratuity rules at a glance", law_cols=["Rule", "What the law says"],
+         law=[("Who qualifies", "Full-time workers with at least 1 year of continuous service. Under 1 year, no gratuity is due."),
+              ("First 5 years", "21 days of basic salary for each year of service."),
+              ("After 5 years", "30 days of basic salary for each year after the first 5."),
+              ("Part of a year", "Paid in proportion to the time served, once 1 year of continuous service is completed."),
+              ("Unpaid absence", "Days of absence without pay are not counted as service."),
+              ("Salary used", "The last basic salary. Allowances such as housing, transport, utilities and furniture are not included."),
+              ("Maximum", "The total gratuity can't exceed 2 years' wage."),
+              ("Payment", "Within 14 days of the end of the contract, together with all outstanding wages and entitlements."),
+              ("Deductions", "The employer may deduct amounts the worker owes from the gratuity.")],
+         law_foot="Source: UAE Government portal, End of service benefits for workers in the private sector, under Article 51 of Federal Decree-Law No. 33 of 2021.",
+         rules_tag="Who it covers", rules_h2="Who this calculator is for",
+         rules=["<strong>Expatriate employees in the private sector.</strong> The calculator follows Article 51 for full-time contracts, in the mainland and in free zones that apply the federal Labour Law.",
+                "<strong>Resignation or termination.</strong> The rules on the UAE Government portal apply the same formula whether the employee resigns or the employer ends the contract. The reductions for resignation came from the previous Labour Law of 1980.",
+                "<strong>UAE nationals.</strong> End of service benefits for Emiratis in the private sector follow the pensions and social security legislation instead.",
+                "<strong>Part-time and other work models.</strong> Article 30 of Cabinet Resolution No. 1 of 2022 scales the full-time gratuity by the contract's yearly working hours divided by full-time yearly hours. No gratuity is due for temporary work of less than 1 year.",
+                "<strong>Employees in the Savings Scheme.</strong> Under the voluntary alternative system (Cabinet Resolution No. 96 of 2023), the employer pays 5.83% of the monthly basic salary into an approved fund in the first 5 years and 8.33% after, instead of the traditional gratuity. Gratuity earned before enrolment is still settled under the law.",
+                "<strong>DIFC and ADGM.</strong> These financial free zones have their own employment laws and end of service rules, so this calculator doesn't cover them."],
+         fd_tag="In FlexDays", fd_h2="Keep the records a gratuity depends on",
+         fd=["<strong>Hire dates in one place.</strong> Each employee's hire date is kept on their profile, so the start of service is never a guess.",
+             "<strong>Unpaid leave on record.</strong> Create an Unpaid leave type, so every unpaid day is requested, approved and recorded before you work out service.",
+             "<strong>Annual leave balances at exit.</strong> Balances update with every approved request, so the remaining annual leave is ready when someone leaves.",
+             "<strong>Attendance and timesheets.</strong> Arrivals are recorded on each employee's phone with Face ID or fingerprint, next to approved leave and UAE public holidays.",
+             "<strong>Export for the final settlement.</strong> Export leave, attendance and timesheets to Excel or CSV. FlexDays doesn't calculate gratuity or run payroll or WPS."],
+         price_tag="Pricing", price_h2="What FlexDays costs a UAE company",
+         price_foot="Only employees beyond 10 are charged, at $2 each per month, charged in US dollars. Every company gets its first 30 days free at any size, with no setup fees and an optional free 15-minute setup call in English or Arabic.",
+         price_rows=GR_PRICE, price_cols=["Team size", "FlexDays per month"], start="Start free", sources=GR_SRC,
+         faq=[("How is gratuity calculated in the UAE?", "Divide the basic monthly salary by 30 to get the daily wage. Multiply it by 21 for each of the first 5 years of service and by 30 for each year after, with part years paid pro rata. The total can't exceed 2 years' wage. For a basic salary of AED 10,000 and 6 years of service, that is (105 + 30) × 333.33 = AED 45,000."),
+              ("How much gratuity do I get for 4 years in the UAE?", "84 days of basic salary: 21 days for each of the 4 years. That is 2.8 months of basic salary, or AED 28,000 on a basic salary of AED 10,000. After 5 years it is 105 days, or 3.5 months of basic salary."),
+              ("Do I get gratuity if I resign in the UAE?", "Yes, once you have completed 1 year of continuous service. The rules on the UAE Government portal apply the same formula whether the employee resigns or the employer ends the contract. The reductions for resignation were part of the old Labour Law of 1980."),
+              ("Is gratuity calculated on basic or total salary?", "On the last basic salary. Allowances such as housing, transport, utilities and furniture are not included."),
+              ("Do I get gratuity if I worked less than 1 year?", "No. Gratuity is due only after at least 1 year of continuous service. Once you pass 1 year, part years are paid in proportion to the time served."),
+              ("Is there a maximum gratuity in the UAE?", "Yes. The total gratuity can't exceed 2 years' wage. At 21 days a year for the first 5 years and 30 days after, the cap of 24 months of basic salary is reached after about 25.5 years of service."),
+              ("When must the employer pay gratuity?", "Within 14 days of the end of the contract, together with all outstanding wages and entitlements. The employer may deduct amounts the employee owes."),
+              ("Do UAE nationals get gratuity?", "End of service benefits for Emiratis in the private sector follow the pensions and social security legislation, not the Labour Law gratuity formula."),
+              ("Does FlexDays calculate gratuity?", "No. FlexDays runs leave, attendance, timesheets and time tracking, and keeps hire dates and unpaid leave on record, which a gratuity calculation depends on. Use this calculator for the estimate and export the records to Excel or CSV for the final settlement. FlexDays is free for your first 10 employees.")],
+         related=[("/hr-software-uae", "HR software for the UAE"), ("/blog/uae-public-holidays-2027", "UAE public holidays 2027"), ("/leave-management-software", "Leave management software"), ("/attendance-tracking-software", "Attendance tracking software"), ("/hr-software-mena", "HR software for the Middle East")]),
+    dict(lang="ar", slug="gratuity-calculator-uae", tag="حاسبة مجانية (الإمارات)", date="2026-12-20",
+         order=["ref", "law", "rules", "fd", "price"], css=GR_CSS, js=GR_JS, calc=gr_calc("ar"),
+         title="حاسبة مكافأة نهاية الخدمة في الإمارات 2027 | FlexDays",
+         name="حاسبة مكافأة نهاية الخدمة في الإمارات",
+         desc="حاسبة مجانية لمكافأة نهاية الخدمة في الإمارات حسب المادة 51 من قانون العمل: أجر 21 يومًا عن كل سنة من أول 5 سنوات، ثم 30 يومًا. لدبي وكل الإمارات.",
+         crumb="حاسبة مكافأة نهاية الخدمة في الإمارات",
+         h1="حاسبة مكافأة نهاية الخدمة في الإمارات",
+         lede="احسب مكافأة نهاية الخدمة التقديرية لموظف بدوام كامل في القطاع الخاص في دبي أو أي إمارة، من الراتب الأساسي وتاريخ أول وآخر يوم عمل.",
+         meta="آخر تحديث 20 ديسمبر 2026. راجعنا القواعد على البوابة الرسمية لحكومة الإمارات (u.ae) والمادة 51 من المرسوم بقانون اتحادي رقم 33 لسنة 2021. الأجر اليومي هو الراتب الأساسي ÷ 30، كما في الحاسبة الرسمية لسلطة دبي للتطوير. النتيجة تقديرية، وليست استشارة قانونية.",
+         short="وفق المادة 51 من قانون العمل الإماراتي، يستحق موظف القطاع الخاص بدوام كامل الذي أكمل <strong>سنة خدمة متصلة على الأقل</strong> أجر <strong>21 يومًا من الراتب الأساسي عن كل سنة من أول 5 سنوات</strong>، وأجر <strong>30 يومًا عن كل سنة بعدها</strong>، ويُحسب جزء السنة بنسبة المدة. ولا تزيد المكافأة على <strong>أجر سنتين</strong>، ولا تدخل فيها البدلات مثل السكن والمواصلات. مثال: الراتب الأساسي 10,000 درهم يعني أجرًا يوميًا قدره 333.33 درهم (÷ 30)، فتكون مكافأة 6 سنوات خدمة <span dir='ltr'>(5 × 21 + 30) × 333.33</span> = <strong>45,000 درهم</strong>.",
+         ref_tag="مرجع سريع", ref_h2="مكافأة نهاية الخدمة حسب سنوات الخدمة",
+         ref_intro="المكافأة عن سنوات خدمة متصلة كاملة، بالأيام والأشهر من الراتب الأساسي، وبالدرهم لراتب أساسي قدره 10,000 درهم.",
+         ref_cols=["سنوات الخدمة", "المكافأة بأيام الراتب الأساسي", "بأشهر الراتب الأساسي", "على راتب أساسي 10,000 درهم"], ref_rows=gr_rows("ar"), ref_good=3,
+         ref_foot="الأيام = 21 × عدد السنوات حتى 5، مضافًا إليها 30 عن كل سنة بعد الخامسة، بحد أقصى 720 يومًا (24 شهرًا). المبلغ = الأيام × الراتب الأساسي ÷ 30.",
+         law_tag="القانون", law_h2="قواعد مكافأة نهاية الخدمة في الإمارات في لمحة", law_cols=["الحكم", "ما ينص عليه القانون"],
+         law=[("من يستحقها", "العامل بدوام كامل الذي أكمل سنة خدمة متصلة على الأقل. ولا تُستحق مكافأة قبل إكمال السنة."),
+              ("أول 5 سنوات", "أجر 21 يومًا من الراتب الأساسي عن كل سنة خدمة."),
+              ("بعد 5 سنوات", "أجر 30 يومًا من الراتب الأساسي عن كل سنة بعد السنوات الخمس الأولى."),
+              ("جزء السنة", "يُستحق بنسبة المدة التي قضاها العامل، بشرط إكمال سنة خدمة متصلة."),
+              ("الغياب دون أجر", "لا تُحسب أيام الغياب عن العمل دون أجر من مدة الخدمة."),
+              ("الأجر المعتمد", "آخر راتب أساسي. ولا تدخل البدلات مثل السكن والمواصلات والمرافق والأثاث."),
+              ("الحد الأقصى", "لا يزيد مجموع المكافأة على أجر سنتين."),
+              ("موعد الدفع", "خلال 14 يومًا من انتهاء العقد، مع كل الأجور والمستحقات الأخرى."),
+              ("الخصم", "يجوز لصاحب العمل أن يخصم من المكافأة أي مبالغ مستحقة له على العامل.")],
+         law_foot="المصدر: البوابة الرسمية لحكومة الإمارات، مكافأة نهاية الخدمة للعاملين في القطاع الخاص، وفق المادة 51 من المرسوم بقانون اتحادي رقم 33 لسنة 2021.",
+         rules_tag="لمن الحاسبة", rules_h2="لمن تصلح هذه الحاسبة",
+         rules=["<strong>الموظفون الوافدون في القطاع الخاص.</strong> تتبع الحاسبة المادة 51 لعقود الدوام الكامل، في البر الرئيسي وفي المناطق الحرة التي تطبّق قانون العمل الاتحادي.",
+                "<strong>الاستقالة أو إنهاء العقد.</strong> تطبّق القواعد المنشورة على البوابة الرسمية المعادلة نفسها سواء استقال الموظف أو أنهى صاحب العمل العقد. أما تخفيض المكافأة عند الاستقالة فكان في قانون العمل السابق لسنة 1980.",
+                "<strong>المواطنون الإماراتيون.</strong> تخضع مستحقات نهاية الخدمة للمواطنين في القطاع الخاص لتشريعات المعاشات والتأمينات الاجتماعية.",
+                "<strong>الدوام الجزئي وأنماط العمل الأخرى.</strong> تحسب المادة 30 من قرار مجلس الوزراء رقم 1 لسنة 2022 المكافأة بنسبة ساعات العمل السنوية في العقد إلى ساعات الدوام الكامل السنوية، مضروبة في مكافأة الدوام الكامل. ولا تُستحق مكافأة للعمل المؤقت إذا قلّت مدته عن سنة.",
+                "<strong>المشتركون في نظام الادخار.</strong> في النظام البديل الاختياري (قرار مجلس الوزراء رقم 96 لسنة 2023) يدفع صاحب العمل 5.83% من الراتب الأساسي الشهري إلى صندوق معتمد في أول 5 سنوات، و8.33% بعدها، بدل المكافأة التقليدية. وتُسوّى المكافأة المستحقة قبل الاشتراك وفق القانون.",
+                "<strong>مركز دبي المالي العالمي وسوق أبوظبي العالمي.</strong> لهاتين المنطقتين الحرتين الماليتين قوانين عمل وقواعد نهاية خدمة خاصة، فلا تغطيهما هذه الحاسبة."],
+         fd_tag="في FlexDays", fd_h2="احفظ السجلات التي تعتمد عليها المكافأة",
+         fd=["<strong>تواريخ التعيين في مكان واحد.</strong> يُحفظ تاريخ تعيين كل موظف في ملفه، فلا يكون بدء الخدمة تخمينًا.",
+             "<strong>الإجازات دون أجر مسجّلة.</strong> أنشئ نوع إجازة «دون أجر»، فيُطلب كل يوم دون أجر ويُعتمد ويُسجَّل قبل أن تحسب مدة الخدمة.",
+             "<strong>رصيد الإجازة السنوية عند المغادرة.</strong> تتحدث الأرصدة مع كل طلب معتمد، فيكون رصيد الإجازة المتبقي جاهزًا عند انتهاء الخدمة.",
+             "<strong>الحضور والجداول الزمنية.</strong> يُسجَّل الوصول من هاتف كل موظف ببصمة الوجه أو الإصبع، إلى جانب الإجازات المعتمدة والعطلات الرسمية في الإمارات.",
+             "<strong>تصدير للتسوية النهائية.</strong> صدّر الإجازات والحضور والجداول الزمنية إلى Excel أو CSV. ولا يحسب FlexDays مكافأة نهاية الخدمة ولا يدير الرواتب أو نظام حماية الأجور."],
+         price_tag="الأسعار", price_h2="تكلفة FlexDays على شركة في الإمارات",
+         price_foot="لا تدفع إلا عن الموظفين بعد العشرة الأوائل، بسعر $2 لكل موظف شهريًا، ويُحصَّل بالدولار الأمريكي. كل شركة تحصل على أول 30 يومًا مجانًا مهما كان حجمها، دون رسوم إعداد، مع مكالمة إعداد مجانية اختيارية مدتها 15 دقيقة بالعربية أو الإنجليزية.",
+         price_rows=GR_PRICE_AR, price_cols=["حجم الفريق", "FlexDays شهريًا"], start="ابدأ مجانًا", sources=GR_SRC_AR,
+         faq=[("كيف تُحسب مكافأة نهاية الخدمة في الإمارات؟", "اقسم الراتب الأساسي الشهري على 30 لتحصل على الأجر اليومي، ثم اضربه في 21 عن كل سنة من أول 5 سنوات، وفي 30 عن كل سنة بعدها، ويُحسب جزء السنة بنسبة المدة. ولا يزيد المجموع على أجر سنتين. لراتب أساسي 10,000 درهم و6 سنوات خدمة: <span dir='ltr'>(105 + 30) × 333.33</span> = 45,000 درهم."),
+              ("كم مكافأة نهاية الخدمة عن 4 سنوات في الإمارات؟", "أجر 84 يومًا من الراتب الأساسي: 21 يومًا عن كل سنة من السنوات الأربع، أي 2.8 شهر من الراتب الأساسي، أو 28,000 درهم لراتب أساسي 10,000 درهم. وبعد 5 سنوات تصبح 105 أيام، أي 3.5 شهر من الراتب الأساسي."),
+              ("هل أستحق مكافأة نهاية الخدمة إذا استقلت؟", "نعم، بعد إكمال سنة خدمة متصلة. تطبّق القواعد المنشورة على البوابة الرسمية لحكومة الإمارات المعادلة نفسها سواء استقال الموظف أو أنهى صاحب العمل العقد. أما تخفيض المكافأة عند الاستقالة فكان في قانون العمل القديم لسنة 1980."),
+              ("هل تُحسب المكافأة على الراتب الأساسي أم الإجمالي؟", "على آخر راتب أساسي. ولا تدخل البدلات مثل السكن والمواصلات والمرافق والأثاث."),
+              ("هل أستحق مكافأة إذا عملت أقل من سنة؟", "لا. تُستحق المكافأة بعد سنة خدمة متصلة على الأقل. وبعد إكمال السنة يُحسب جزء السنة بنسبة المدة التي قضيتها."),
+              ("هل لمكافأة نهاية الخدمة حد أقصى في الإمارات؟", "نعم. لا يزيد مجموع المكافأة على أجر سنتين. وبمعدل 21 يومًا عن كل سنة من أول 5 سنوات و30 يومًا بعدها، يُبلغ الحد الأقصى (24 شهرًا من الراتب الأساسي) بعد نحو 25.5 سنة خدمة."),
+              ("متى يجب أن يدفع صاحب العمل المكافأة؟", "خلال 14 يومًا من انتهاء العقد، مع كل الأجور والمستحقات الأخرى. ويجوز لصاحب العمل خصم أي مبالغ مستحقة له على الموظف."),
+              ("هل يستحق المواطنون الإماراتيون مكافأة نهاية الخدمة؟", "تخضع مستحقات نهاية الخدمة للمواطنين في القطاع الخاص لتشريعات المعاشات والتأمينات الاجتماعية، لا لمعادلة المكافأة في قانون العمل."),
+              ("هل يحسب FlexDays مكافأة نهاية الخدمة؟", "لا. يدير FlexDays الإجازات والحضور والجداول الزمنية وتتبّع الوقت، ويحفظ تواريخ التعيين والإجازات دون أجر، وهي ما يعتمد عليه حساب المكافأة. استخدم هذه الحاسبة للتقدير، وصدّر السجلات إلى Excel أو CSV للتسوية النهائية. FlexDays مجاني لأول 10 موظفين.")],
+         related=[("/ar/hr-software-uae", "نظام موارد بشرية في الإمارات"), ("/ar/blog/uae-public-holidays-2027", "العطلات الرسمية في الإمارات 2027"), ("/ar/leave-management-software", "برنامج إدارة الإجازات"), ("/ar/attendance-tracking-software", "نظام الحضور والانصراف"), ("/ar/hr-software-mena", "برامج الموارد البشرية للشرق الأوسط")]),
+]
+
+
 def ul(items):
     return "<ul>\n" + "\n".join(f"        <li>{i}</li>" for i in items) + "</ul>"
 
 
+def table_html(cols, rows, good_col=None):
+    g = ' class="cmp-good"'
+    th = "".join(f"<th{g if i == good_col else ''}>{c}</th>" for i, c in enumerate(cols))
+    trs = "\n".join("          <tr>" + "".join(f"<td{g if i == good_col else ''}>{c}</td>" for i, c in enumerate(r)) + "</tr>" for r in rows)
+    return f'''    <div class="cmp-wrap reveal">
+      <table class="cmp-table">
+        <thead><tr>{th}</tr></thead>
+        <tbody>
+{trs}
+        </tbody>
+      </table>
+    </div>
+'''
+
+
 def body(p):
-    """Hero, then the content sections in p["order"] (alternating backgrounds), then the FAQ."""
+    """Hero (with an optional calculator), then the content sections in p["order"] (alternating backgrounds), then the FAQ."""
     en = p["lang"] == "en"
-    law = "\n".join(f"          <tr><td>{a}</td><td>{b}</td></tr>" for a, b in p["law"])
-    price = "\n".join(f'          <tr><td>{a}</td><td class="cmp-good">{b}</td></tr>' for a, b in p["price_rows"])
     sources = "".join(f"<li>{ext(u, t)}</li>" for u, t in p["sources"])
     faq = "\n".join(f'      <details{" open" if i == 0 else ""}><summary>{q}</summary><p>{a}</p></details>' for i, (q, a) in enumerate(p["faq"]))
     related = "".join(f'<a href="{h}">{t}</a>' for h, t in p["related"])
@@ -479,46 +702,33 @@ def body(p):
     short_h = "Short answer" if en else "الإجابة المختصرة"
     head = lambda tag, h2: f'    <div class="reveal"><span class="tag tag-blue">{tag}</span><h2 class="section-title">{h2}</h2></div>\n'
     parts = {
-        "att": head(p["att_tag"], p["att_h2"]) + f'''    <div class="cp-verdict">
+        "att": lambda: head(p["att_tag"], p["att_h2"]) + f'''    <div class="cp-verdict">
       <div class="is-us reveal"><h3>{p["att_us_h"]}</h3>{ul(p["att_us"])}</div>
       <div class="reveal"><h3>{p["att_other_h"]}</h3>{ul(p["att_other"])}</div>
     </div>
     <p class="cp-foot"><a href="{p["att_link"][0]}">{p["att_link"][1]}</a></p>
 ''',
-        "rules": head(p["rules_tag"], p["rules_h2"]) + f'''    <div class="cp-verdict">
+        "rules": lambda: head(p["rules_tag"], p["rules_h2"]) + f'''    <div class="cp-verdict">
       <div class="reveal" style="grid-column:1/-1">{ul(p["rules"])}</div>
     </div>
 ''',
-        "law": head(p["law_tag"], p["law_h2"]) + f'''    <div class="cmp-wrap reveal">
-      <table class="cmp-table">
-        <thead><tr><th>{p["law_cols"][0]}</th><th>{p["law_cols"][1]}</th></tr></thead>
-        <tbody>
-{law}
-        </tbody>
-      </table>
-    </div>
-    <p class="cp-foot">{p["law_foot"]}</p>
-''',
-        "fd": (head(p["fd_tag"], p["fd_h2"]) + f'''    <div class="cp-verdict">
+        "ref": lambda: head(p["ref_tag"], p["ref_h2"]) + (f'    <p class="cp-intro reveal">{p["ref_intro"]}</p>\n' if p.get("ref_intro") else "")
+                       + table_html(p["ref_cols"], p["ref_rows"], p.get("ref_good")) + f'    <p class="cp-foot">{p["ref_foot"]}</p>\n',
+        "law": lambda: head(p["law_tag"], p["law_h2"]) + table_html(p["law_cols"], p["law"]) + f'    <p class="cp-foot">{p["law_foot"]}</p>\n',
+        "fd": lambda: (head(p["fd_tag"], p["fd_h2"]) + f'''    <div class="cp-verdict">
       <div class="is-us reveal" style="grid-column:1/-1">{ul(p["fd"])}</div>
     </div>
 ''') if p.get("fd") else "",
-        "price": head(p["price_tag"], p["price_h2"]) + f'''    <div class="cmp-wrap reveal">
-      <table class="cmp-table">
-        <thead><tr><th>{p["price_cols"][0]}</th><th class="cmp-good">{p["price_cols"][1]}</th></tr></thead>
-        <tbody>
-{price}
-        </tbody>
-      </table>
-    </div>
-    <p class="cp-foot">{p["price_foot"]}</p>
+        "price": lambda: head(p["price_tag"], p["price_h2"]) + table_html(p["price_cols"], p["price_rows"], 1) + f'''    <p class="cp-foot">{p["price_foot"]}</p>
     <p class="text-center" style="margin-top:24px"><a class="btn btn-primary" href="https://portal.flexdays.app/register">{p["start"]}</a></p>
     <ul class="cp-sources">{sources}</ul>
 ''',
     }
-    order = [k for k in p.get("order", ["att", "rules", "law", "fd", "price"]) if parts[k]]
-    sections = "".join(f'<section class="cp-section{" alt" if i % 2 else ""}">\n  <div class="container">\n{parts[k]}  </div>\n</section>\n'
-                       for i, k in enumerate(order))
+    built = [(k, parts[k]()) for k in p.get("order", ["att", "rules", "law", "fd", "price"])]
+    built = [(k, v) for k, v in built if v]
+    sections = "".join(f'<section class="cp-section{" alt" if i % 2 else ""}">\n  <div class="container">\n{v}  </div>\n</section>\n'
+                       for i, (k, v) in enumerate(built))
+    calc = f"{p['calc']}\n" if p.get("calc") else ""
     return f'''<!-- ── Hero ── -->
 <section class="cp-hero">
   <div class="container">
@@ -530,7 +740,7 @@ def body(p):
       <h2>{short_h}</h2>
       <p>{p["short"]}</p>
     </div>
-  </div>
+{calc}  </div>
 </section>
 {sections}<!-- ── FAQ ── -->
 <section class="lp-faq">
@@ -587,6 +797,11 @@ def build(p):
     if not p.get("has_ar", True):
         head = re.sub(rf'\n  <link rel="alternate" hreflang="ar" href="{SITE}/ar/{p["slug"]}" />', "", head)
         head, tail = head.replace(f'href="/ar/{p["slug"]}"', 'href="/ar/"'), tail.replace(f'href="/ar/{p["slug"]}"', 'href="/ar/"')
+    if p.get("css"):
+        assert head.count("</head>") == 1
+        head = head.replace("</head>", p["css"] + "</head>", 1)
+    if p.get("js"):
+        tail = tail.replace("</body>", f"<script>\n{p['js']}\n</script>\n</body>", 1)
     out = head + body(p) + tail
     main = out[out.index("<main"):out.index("</main>")]
     assert "—" not in main, f"em dash in {p['slug']}"

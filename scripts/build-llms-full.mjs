@@ -16,7 +16,7 @@ const pages = [
   'bamboohr-alternatives', 'clockify-alternatives', 'connecteam-alternatives', 'keka-alternatives', 'harvest-alternatives',
   'toggl-alternatives', 'homebase-alternatives', 'when-i-work-alternatives', 'zenhr-alternatives', 'bayzat-alternatives', 'jisr-alternatives', 'gusto-alternatives',
   'free-leave-tracker', 'pto-tracker', 'staff-holiday-tracker', 'pto-accrual-calculator', 'holiday-entitlement-calculator', 'hr-software-europe',
-  'attendance-tracking-software', 'hr-software-uae', 'attendance-system-egypt', 'attendance-system-saudi-arabia', 'germany-working-time-recording', 'spain-working-time-register', 'security', 'refund-policy',
+  'attendance-tracking-software', 'hr-software-uae', 'attendance-system-egypt', 'attendance-system-saudi-arabia', 'gratuity-calculator-uae', 'germany-working-time-recording', 'spain-working-time-register', 'security', 'refund-policy',
   'blog/us-federal-holidays-2027', 'blog/uk-bank-holidays-2027', 'blog/germany-public-holidays-2027', 'blog/france-public-holidays-2027', 'blog/netherlands-public-holidays-2027', 'blog/ireland-public-holidays-2027', 'blog/uae-public-holidays-2027', 'blog/saudi-arabia-public-holidays-2027',
   'blog/egypt-public-holidays-2027', 'blog/qatar-public-holidays-2027', 'blog/kuwait-public-holidays-2027',
   'blog/malaysia-public-holidays-2027', 'blog/singapore-public-holidays-2027', 'blog/philippines-holidays-2027',
