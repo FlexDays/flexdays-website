@@ -157,7 +157,7 @@ PAGES = {
         ("Can I track billable hours for clients?", "Yes. FlexDays marks projects, tasks and entries as billable and reports the billable share, with rounding in reports. If you also want to send invoices from the tracker, Harvest, Clockify (Standard) and TimeCamp (Starter) include invoicing."),
         ("Do I need a separate time clock app for shift workers?", "Not with FlexDays. Each team can use a timer on projects or clock in and out with breaks, in the same company, and both feed the same timesheets. Attendance adds arrivals matched to your office locations and signed with Face ID or fingerprint, included in every plan."),
     ],
-    "extra_related": [("/time-tracking-software", "FlexDays time tracking")],
+    "extra_related": [("/time-tracking-software", "FlexDays time tracking"), ("/germany-working-time-recording", "Germany working time recording"), ("/spain-working-time-register", "Spain working time register")],
 },
 # ─────────────────────────────────────────────────────────────── 3
 "best-free-time-tracking-apps": {
@@ -225,7 +225,7 @@ PAGES = {
         ("What happens when my team grows past the free plan?", "With FlexDays you pay $2 per employee per month only for employees beyond the first 10, so 11 people cost $2 a month. Clockify and Toggl Track charge every seat once you upgrade, and Connecteam charges per hub."),
         ("Can employees clock in from their phone?", "Yes. FlexDays employees clock in from the iOS or Android app or the web, and with Attendance each arrival is matched to your office locations and signed with their phone and Face ID or fingerprint. Jibble, Connecteam and Homebase also offer mobile clock-in."),
     ],
-    "extra_related": [("/time-tracking-software", "FlexDays time tracking")],
+    "extra_related": [("/time-tracking-software", "FlexDays time tracking"), ("/germany-working-time-recording", "Germany working time recording"), ("/spain-working-time-register", "Spain working time register")],
 },
 # ─────────────────────────────────────────────────────────────── 4
 "best-timesheet-software": {
@@ -289,7 +289,7 @@ PAGES = {
         ("Can timesheets be exported for payroll?", "Yes. FlexDays exports timesheets for any date range to Excel or CSV, filtered by status, ready for your payroll provider or accountant."),
         ("How do I move from Excel timesheets?", "In FlexDays, each period starts pre-filled from the work schedule, last period's rows copy in one click, and people can type hours as 7:30, 7.5 or 90m, so moving from a spreadsheet is quick."),
     ],
-    "extra_related": [("/timesheet-software", "FlexDays timesheets")],
+    "extra_related": [("/timesheet-software", "FlexDays timesheets"), ("/germany-working-time-recording", "Germany working time recording"), ("/spain-working-time-register", "Spain working time register")],
 },
 # ─────────────────────────────────────────────────────────────── 5
 "best-time-and-attendance-software": {
@@ -353,7 +353,7 @@ PAGES = {
         ("Does attendance software handle leave and holidays?", "FlexDays, Deputy (Lite) and Jibble include leave. In FlexDays, approved leave and local public holidays are already on each person's schedule, so they never show up as absences."),
         ("What is the best attendance app for the Middle East?", "FlexDays works in English and Arabic with a right-to-left layout, applies public holidays automatically for countries such as Saudi Arabia, the UAE, Egypt, Qatar and Kuwait, and supports local work weeks."),
     ],
-    "extra_related": [("/time-tracking-software", "FlexDays time tracking"), ("/hr-software-mena", "HR software for MENA")],
+    "extra_related": [("/time-tracking-software", "FlexDays time tracking"), ("/hr-software-mena", "HR software for MENA"), ("/germany-working-time-recording", "Germany working time recording"), ("/spain-working-time-register", "Spain working time register")],
 },
 # ─────────────────────────────────────────────────────────────── 6
 "best-free-pto-tracker": {

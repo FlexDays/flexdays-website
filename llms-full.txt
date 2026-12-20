@@ -69,7 +69,7 @@ All prices in US dollars, excluding VAT or sales tax. No setup fees, no annual c
 - Does FlexDays have attendance tracking? Yes. The Attendance module has phone and biometric proof, office location matching and late or early reports, included in every plan, the free plan too. The time tracker's clock in and out mode also gives HR a daily attendance report.
 - Who makes FlexDays? beanvoid, a product studio based in Egypt.
 
-This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-19.
+This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-20.
 
 
 ---
@@ -4265,7 +4265,7 @@ Yes. FlexDays marks projects, tasks and entries as billable and reports the bill
 
 Not with FlexDays. Each team can use a timer on projects or clock in and out with breaks, in the same company, and both feed the same timesheets. Attendance adds arrivals matched to your office locations and signed with Face ID or fingerprint, included in every plan.
 
-Best HR software for small businesses Best free time clock apps Best timesheet software Best time and attendance software Best free PTO trackers Best free leave management apps FlexDays time tracking
+Best HR software for small businesses Best free time clock apps Best timesheet software Best time and attendance software Best free PTO trackers Best free leave management apps FlexDays time tracking Germany working time recording Spain working time register
 
 Live now
 
@@ -4500,7 +4500,7 @@ With FlexDays you pay $2 per employee per month only for employees beyond the fi
 
 Yes. FlexDays employees clock in from the iOS or Android app or the web, and with Attendance each arrival is matched to your office locations and signed with their phone and Face ID or fingerprint. Jibble, Connecteam and Homebase also offer mobile clock-in.
 
-Best HR software for small businesses Best time tracking software Best timesheet software Best time and attendance software Best free PTO trackers Best free leave management apps FlexDays time tracking
+Best HR software for small businesses Best time tracking software Best timesheet software Best time and attendance software Best free PTO trackers Best free leave management apps FlexDays time tracking Germany working time recording Spain working time register
 
 Live now
 
@@ -4716,7 +4716,7 @@ Yes. FlexDays exports timesheets for any date range to Excel or CSV, filtered by
 
 In FlexDays, each period starts pre-filled from the work schedule, last period's rows copy in one click, and people can type hours as 7:30, 7.5 or 90m, so moving from a spreadsheet is quick.
 
-Best HR software for small businesses Best time tracking software Best free time clock apps Best time and attendance software Best free PTO trackers Best free leave management apps FlexDays timesheets
+Best HR software for small businesses Best time tracking software Best free time clock apps Best time and attendance software Best free PTO trackers Best free leave management apps FlexDays timesheets Germany working time recording Spain working time register
 
 Live now
 
@@ -4934,7 +4934,7 @@ FlexDays, Deputy (Lite) and Jibble include leave. In FlexDays, approved leave an
 
 FlexDays works in English and Arabic with a right-to-left layout, applies public holidays automatically for countries such as Saudi Arabia, the UAE, Egypt, Qatar and Kuwait, and supports local work weeks.
 
-Best HR software for small businesses Best time tracking software Best free time clock apps Best timesheet software Best free PTO trackers Best free leave management apps FlexDays time tracking HR software for MENA
+Best HR software for small businesses Best time tracking software Best free time clock apps Best timesheet software Best free PTO trackers Best free leave management apps FlexDays time tracking HR software for MENA Germany working time recording Spain working time register
 
 Live now
 
@@ -9754,6 +9754,836 @@ Already have an account? Sign in
 
 ---
 
+# Attendance Tracking Software with Phone Proof | FlexDays
+
+Source: https://www.flexdays.app/attendance-tracking-software
+Last updated: 2026-12-19
+
+Attendance tracking software
+Live now
+
+## Attendance, proven by their own phone.
+
+Staff tap Arrive and Leave. FlexDays checks the office
+and signs it with Face ID or fingerprint.
+
+Get started free
+See how it works
+
+Get the app GET IT ON Google Play Download on the App Store
+
+Phone and biometric proof
+
+Office location matching
+
+Fake GPS flagged
+
+No hardware to buy
+
+Leave
+Timesheets
+Time tracker
+Attendance
+Announcements & events
+
+Employee attendance tracking
+
+### Know who is in, without a fingerprint machine
+
+Most companies track attendance with a paper sign-in sheet, a fingerprint machine on the wall, or a clock-in app anyone can tap for a colleague. Paper gets filled in at the end of the week, machines have to be bought, wired and repaired at every branch, and simple apps can't tell you whether the person who tapped is the person on the record.
+
+FlexDays Attendance uses the phone your staff already carry. Each arrival is matched to your office locations and signed with the employee's own registered phone after a Face ID or fingerprint check. HR gets one daily view of who came, when and where, next to approved leave, public holidays and each person's work schedule.
+
+It works for a team of 5 or 500, in any country, on iOS, Android and the web, and it is included in every plan. Your first 10 employees are free, then a flat **$2 per employee / month** for each one after.
+
+Now live
+Included in every plan
+
+### One tap to arrive. The proof is built in.
+
+Employees tap Arrive and Leave in the app. FlexDays matches each one to your office pins and signs it with their registered phone and Face ID or fingerprint. Buddy punching stops, and nobody is ever locked out.
+
+#### Phone + biometric proof
+
+One registered phone per employee. A new phone waits for HR approval.
+
+#### Office pins with a radius
+
+Each arrival matches any of your locations, or shows as Outside.
+
+#### Fake GPS gets flagged
+
+Spoofed locations and unproven records land in HR's review list.
+
+#### Late, early and missing
+
+One daily view of who came, when and where, with late arrivals and early leavers.
+
+#### Exact position never saved
+
+Only the matched location is stored. Off until Admin or HR turns it on.
+
+#### Reports, ready to export
+
+Daily, summary, location headcount and verification audit, in Excel or CSV.
+
+Start free today
+Included in every plan, the free plan too.
+
+What's inside
+
+### Attendance HR can rely on,
+with no hardware.
+
+Strict about proof, relaxed about phone trouble: every record is saved, and anything unproven is flagged instead of blocked.
+
+#### A phone that proves it
+
+Each employee's first phone is registered on their first arrival. After that, every record is signed by a key inside that phone, unlocked only by their Face ID or fingerprint. A new phone, a reinstall or a new fingerprint waits for HR to approve it, and HR can exempt anyone whose phone has no biometrics.
+
+#### Every office on the map
+
+Drop a pin with a radius for each company location. An arrival matches any of your locations, shows as at another location, or as outside, so head office, branches and field teams all live in one daily view.
+
+#### Fake GPS flagged
+
+Spoofed locations are caught and sent to HR's review list.
+
+#### Nothing is blocked
+
+Unproven records are still saved and flagged, so no one loses a day to a phone problem.
+
+#### Late, early, missing
+
+Late arrivals, early leavers and missing departures, checked against each work schedule.
+
+#### Grace period
+
+Choose how many minutes after the start time still count as on time, from 0 to 120.
+
+#### Leave and holidays aware
+
+Approved leave, public holidays and days off show as such, never as absent.
+
+#### HR corrections
+
+Add a forgotten arrival, fix a record, or void one with a reason. HR changes are flagged.
+
+#### Private by design
+
+Only the matched location is stored. Face and fingerprint data never leave the phone.
+
+#### Reports and export
+
+Daily, summary, location headcount and verification audit, in Excel or CSV.
+
+Where it fits
+
+### Built for how your teams
+actually work.
+
+One attendance setup for every branch and every country you hire in.
+
+#### Replacing a fingerprint machine
+
+No device to buy, wire or repair at each branch. Staff use the phone they already carry, and HR sees every branch in one place.
+
+#### Hourly and shift teams
+
+Stop buddy punching, see who is late without walking the floor, and send hours straight to timesheets for payroll.
+
+#### Daily working time records
+
+A dated record of every arrival and departure for each employee, ready to export whenever you are asked for it.
+
+#### Many branches, many countries
+
+Pins for every location, public holidays by country, and the whole app in English or Arabic.
+
+**Guides by market:** UAE · Egypt · Saudi Arabia · Europe · Germany · Spain
+
+Before and after
+
+### Paper sheets and fingerprint machines vs. FlexDays
+
+Sign-in sheets, wall-mounted machines and basic clock-in apps each leave a gap someone has to close by hand. Here's what changes.
+
+| | Paper or a machine | FlexDays |
+| --- | --- | --- |
+| Proof the right person arrived | A signature, or a machine at one door | Their own phone plus Face ID or fingerprint |
+| Buddy punching | Easy on paper, possible on simple apps | Flagged when another phone is used |
+| Hardware | A machine per entrance, plus repairs | None, the phone they already carry |
+| Several branches | One machine and one export per branch | Every location in one daily view |
+| Field and remote staff | Can't reach the machine | Matched to any pin, or shown as outside |
+| Leave and holidays | Checked by hand | Shown automatically |
+| Reports | Exports merged in Excel | Filtered views, exported in one click |
+
+FAQ
+
+### Questions, answered.
+
+**What is attendance tracking software?**
+
+Attendance tracking software records when each employee arrives and leaves, and where. FlexDays does it from the employee's phone: each arrival is matched to your office locations and signed with their registered phone after a Face ID or fingerprint check, and HR sees late arrivals, early leavers and missing records in one daily view.
+
+**How does FlexDays stop buddy punching?**
+
+Every record is signed by a key inside the employee's own registered phone, which only their Face ID or fingerprint can unlock. A record made from someone else's phone, from outside every office or with fake GPS is still saved but flagged for HR to review, so nobody can quietly clock in for a colleague.
+
+**Does FlexDays store employees' location or fingerprints?**
+
+No. Only the matched location is stored, such as Head office or Outside, never the exact position. Face and fingerprint checks happen on the phone itself; FlexDays never receives, stores or sees biometric data, only the signature the phone makes. Attendance stays off until an Admin or HR turns it on.
+
+**Do we need to buy a fingerprint machine or tablet?**
+
+No. Employees use the FlexDays app on the phone they already have, on iOS or Android. There is nothing to install at the door, and adding a branch is as simple as dropping a pin on the map.
+
+**What if an employee's phone has no Face ID or fingerprint?**
+
+HR can exempt that employee from the phone check on their employee page. Their arrivals are still matched to your locations and appear in the daily view.
+
+**Can staff record attendance away from the office?**
+
+Yes. Nothing is ever blocked. An arrival is matched to any of your locations, shown as at another location, or shown as outside, so HR can see field visits and remote days without anyone being locked out.
+
+**Does attendance work with timesheets and the time clock?**
+
+Yes. When a team uses clock in and out in the time tracker, each clock-in also records an arrival, and worked hours flow into the timesheet next to approved leave and public holidays.
+
+**Is attendance included in the free plan?**
+
+Yes. Attendance is included in every plan, the free plan too. FlexDays is free for your first 10 employees with no time limit, then $2 per employee per month only for employees beyond 10.
+
+Pricing
+
+### Fair pricing.
+No surprises.
+
+Every company gets its first 30 days free, at any size. After that, your first 10 employees stay free. Billing handled securely through Paddle.
+
+Starter
+
+Free
+
+For small teams. Always free, no time limit.
+
+- **Up to 10 employees**
+- Leave management & balances
+- Timesheet tracking
+- One-tap time tracker
+- Attendance with phone and biometric proof
+- Projects & time reports
+- Working schedule configuration
+- Multi-country holiday support
+- Multi-level approval chains
+- Bulk Excel employee import
+- Excel leave balance import, any day of the year
+- Mobile apps for iOS and Android
+
+For larger teams
+
+Pro
+
+$2 / employee / month
+
+Everything in Starter, for teams with more than 10 employees. Prices exclude VAT or sales tax, which is added at checkout where it applies.
+
+- Everything in Starter
+- **Scales with your headcount**
+- No setup fees, cancel anytime
+- First 30 days free, whatever your size
+- Only pay for employees over 10
+
+#### You never pay for your first 10 employees.
+
+With per-seat pricing, every employee is billed once you pass the free tier. FlexDays only charges for employees beyond the first 10, and time tracking is included at no extra cost.
+
+Once you pass 10 employees, that's $240 a year you keep.
+
+| Team size | Every seat at $2 | FlexDays |
+| --- | --- | --- |
+| 25 employees | $50/mo | $30/mo |
+| 50 employees | $100/mo | $80/mo |
+| 100 employees | $200/mo | $180/mo |
+
+#### Your HR data, protected.
+
+How we protect your data →
+
+**Encrypted connections**All traffic uses HTTPS (TLS), on the web and in the mobile app.
+
+**Behind Cloudflare**Our servers can only be reached through Cloudflare's firewall.
+
+**Each company isolated**Database row-level security keeps every company's data separate.
+
+**Protected sign-in**Passwords are stored as bcrypt hashes and sessions expire quickly.
+
+#### No demo. No sales call. Just sign up.
+
+You don't need to talk to anyone to start. The price is right here on the page, so there's nothing to negotiate. Create your account and you're running in five minutes.
+
+- No demo to book
+- No sales call
+- No quote to request
+- Public pricing
+
+Get started free
+
+Payments powered by **Paddle**, enterprise-grade security for every transaction. 14-day refunds (see our refund policy).
+
+Live today
+
+### One app. Every module connected.
+
+Leave, attendance, timesheets, time tracking and company news share the same people, schedules and calendar, so nothing has to be entered twice.
+
+#### Leave management
+
+Requests in seconds, one-tap approvals, and balances that are always right.
+
+Explore leave
+
+#### Timesheets
+
+Pre-filled from schedules, leave and tracked time. Submit, approve, export.
+
+Explore timesheets
+
+#### Time tracker
+
+A one-tap timer on projects, or clock in and out with breaks. Reports included.
+
+Explore time tracking
+
+You are here
+
+#### Attendance
+
+Phone and Face ID or fingerprint proof, matched to your office locations.
+
+Explore attendance
+
+#### Announcements & events
+
+Company news and events to exactly the right people, with a push notification.
+
+Explore announcements
+
+Live now
+
+### Know who's in, starting today.
+
+Create your company, drop a pin on each office, turn on attendance and invite everyone. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+
+---
+
+# HR Software for the UAE: Leave & Attendance | FlexDays
+
+Source: https://www.flexdays.app/hr-software-uae
+Last updated: 2026-12-19
+
+United Arab Emirates
+
+## HR software for the UAE: leave and attendance
+
+The leave every UAE private-sector employee is entitled to, the working hours rules that matter for attendance, and how to run both in FlexDays in English or Arabic.
+
+Updated 19 December 2026. Rules checked against the UAE Government portal (u.ae) and the Ministry of Human Resources and Emiratisation (MOHRE). This page is a guide, not legal advice.
+
+### Short answer
+
+Under the UAE Labour Law (Federal Decree-Law No. 33 of 2021), private-sector employees get **30 days of paid annual leave** after a year of service, up to **90 days of sick leave** a year after probation, and work at most **8 hours a day or 48 a week**, with **2 hours less a day in Ramadan**. **FlexDays** runs each leave type with automatic balances and approvals, and tracks attendance on employees' own phones with Face ID or fingerprint proof at every branch. It is free for your first 10 employees, in English or Arabic.
+
+Attendance
+
+### Attendance for UAE teams, without fingerprint machines
+
+#### What you get
+
+- **Arrivals proven by the phone.** Employees tap Arrive and Leave in the app. Each record is signed by their registered phone after a Face ID or fingerprint check, so no one can record attendance for a colleague without it showing.
+- **Every emirate and site on the map.** Give each office, branch, store or site a pin with a radius. Arrivals match any of your locations, or show as outside for field staff.
+- **Late arrivals against the schedule.** Late arrivals, early leavers and missing departures are measured against each employee's work schedule, after the grace period you choose.
+- **Leave and holidays understood.** Approved leave, UAE public holidays and weekly rest days show as such, never as absences.
+- **One app for a mixed team.** Every employee picks English or Arabic, on iOS, Android and the web.
+
+#### Worth knowing
+
+- It doesn't connect to wall-mounted fingerprint devices. Attendance runs on your employees' phones.
+- It doesn't run payroll or WPS. Export attendance, timesheets and leave to Excel or CSV for whoever runs payroll.
+- Arrivals are never blocked. A record from a new phone, from outside every location or with fake GPS is saved and flagged for HR to review.
+- Only the matched location is stored, never the exact position, and face or fingerprint data never leaves the phone.
+
+How FlexDays attendance works
+
+Attendance rules
+
+### Working hours rules that shape attendance
+
+- **8 hours a day, 48 a week.** That is the normal maximum for private-sector employees, according to MOHRE.
+- **2 hours less a day in Ramadan.** Normal working time is reduced by two hours during the holy month, so update work schedules before Ramadan starts.
+- **Overtime is capped.** No more than 2 hours of overtime a day, and total working hours must not pass 144 every 3 weeks.
+- **Work on a rest day or leave day costs more.** The employee gets another rest day, or pay plus at least 50% of the basic wage.
+- **Weekends differ by company.** Many private companies follow Saturday and Sunday, others keep Friday. Set the work week per location so days off never show as absences.
+
+The law
+
+### UAE leave entitlements at a glance
+
+| Leave type | What the law gives |
+| --- | --- |
+| Annual leave | 30 days of fully paid leave a year after one year of service. Between 6 months and 1 year of service, 2 days for each month worked. |
+| Sick leave | Up to 90 days a year after probation: the first 15 days at full pay, the next 30 at half pay, the remaining 45 unpaid. |
+| Maternity leave | 60 days: 45 at full pay and 15 at half pay, which can start up to 30 days before the expected delivery date. |
+| Parental leave | 5 working days, paid, for the mother or the father, taken within 6 months of the birth. |
+| Bereavement | 5 days for a spouse; 3 days for a parent, child, brother or sister, grandchild or grandparent. |
+| Study leave | 10 working days a year to sit exams, after 2 years of service, for study at an institution accredited in the UAE. |
+| Weekly rest | At least one paid rest day a week. |
+
+Source: UAE Government portal, Types of leave in the private sector, under Federal Decree-Law No. 33 of 2021 on the regulation of labour relations.
+
+In FlexDays
+
+### How to set up UAE leave in FlexDays
+
+- **One leave type per entitlement.** Create Annual, Sick, Maternity, Parental, Bereavement and Study leave, each with its own balance and approval chain.
+- **Balances that stay right.** Balances update the moment a request is approved, cancelled or changed, and carry-over moves unused days into the next year.
+- **UAE public holidays built in.** Holidays are applied automatically by location, so they are never deducted from annual leave.
+- **Start mid-year.** Import employees and their remaining balances from one Excel sheet on any day of the year.
+
+Pricing
+
+### What it costs a UAE company
+
+| Team size | FlexDays per month |
+| --- | --- |
+| Up to 10 employees | Free, no time limit |
+| 25 employees | $30 |
+| 50 employees | $80 |
+| 100 employees | $180 |
+
+Only employees beyond 10 are charged, at $2 each per month, charged in US dollars. Every company gets its first 30 days free at any size, with no setup fees and an optional free 15-minute setup call in English or Arabic.
+
+Start free
+
+- Types of leave in the private sector (u.ae)
+- Working hours and workers' rights (mohre.gov.ae)
+
+FAQ
+
+### Questions, answered.
+
+**How many days of annual leave do employees get in the UAE?**
+
+Private-sector employees get 30 days of fully paid annual leave a year once they complete one year of service. Between 6 months and 1 year of service they get 2 days for each month worked.
+
+**How does sick leave work in the UAE?**
+
+After probation, an employee can take up to 90 days of sick leave a year: the first 15 days at full pay, the next 30 at half pay and the remaining 45 unpaid.
+
+**What are working hours during Ramadan in the UAE?**
+
+MOHRE says normal working time is reduced by two hours a day during Ramadan, against the usual maximum of 8 hours a day or 48 a week.
+
+**Can FlexDays replace a fingerprint attendance machine?**
+
+Yes, for most offices, stores and sites. Employees record arrivals on their own phones with Face ID or fingerprint, matched to each location, so there is no device to buy or maintain. FlexDays does not connect to existing fingerprint machines.
+
+**Does FlexDays run payroll or WPS?**
+
+No. FlexDays handles leave, attendance, timesheets and time tracking, and exports them to Excel or CSV for your payroll provider or WPS agent.
+
+**Is FlexDays free for UAE companies, and is it in Arabic?**
+
+Yes. FlexDays is free for your first 10 employees with no time limit, then $2 per employee per month only for employees beyond 10. The whole app works in Arabic with a right-to-left layout, and in English.
+
+Attendance tracking software UAE public holidays 2027 FlexDays vs Bayzat Bayzat alternatives HR software for the Middle East
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+
+---
+
+# Attendance System for Companies in Egypt | FlexDays
+
+Source: https://www.flexdays.app/attendance-system-egypt
+Last updated: 2026-12-19
+
+Egypt
+
+## Attendance system for companies in Egypt, from the employee's phone
+
+A replacement for the fingerprint machine at every branch, and leave as the new Labour Law sets it out, in one app in Arabic or English.
+
+Updated 19 December 2026. Rules checked against EY's summary of Labour Law No. 14 of 2025. This page is a guide, not legal advice.
+
+### Short answer
+
+Most companies in Egypt record attendance with a fingerprint machine at each branch. In **FlexDays** employees tap Arrive on their own phone, each record is signed with Face ID or fingerprint and matched to the branch location, with **no device to buy or maintain**. Under the new Labour Law **(No. 14 of 2025, in force since 1 September 2025)**, annual leave starts at **15 working days** in the first year, and FlexDays runs the balances and approvals automatically. It is free for your first 10 employees.
+
+Attendance
+
+### How attendance works in FlexDays
+
+#### What you get
+
+- **Arrivals proven by the phone.** Each record is signed by the employee's registered phone after a Face ID or fingerprint check, so no one can record attendance for a colleague without it showing.
+- **Every branch on the map.** Give each branch, warehouse or site a pin with a radius, in Cairo, Alexandria or any governorate. Field staff show as outside instead of being blocked.
+- **Late arrivals against the schedule.** Late arrivals, early leavers and missing departures are measured against each employee's work schedule, after the grace period you choose.
+- **Leave and holidays understood.** Approved leave, Egyptian public holidays and weekly rest days show as such, never as absences.
+- **Reports ready to go.** Daily, summary, location headcount and verification audit reports, in Excel or CSV.
+
+#### Worth knowing
+
+- It doesn't connect to existing fingerprint machines. Attendance runs on your employees' phones, on iOS and Android.
+- It doesn't run payroll or social insurance. Export attendance and leave to Excel or CSV for whoever runs payroll.
+- Only the matched location is stored, never the exact position, and face or fingerprint data never leaves the phone.
+- HR can exempt an employee whose phone has no biometrics from the phone check; their arrivals are still matched to your locations.
+
+Everything about FlexDays attendance
+
+Fingerprint machines
+
+### Why companies move from the fingerprint machine to the phone
+
+- **A machine per branch.** Every new branch means a new device, installation and maintenance, and one more export to merge by hand in Excel.
+- **Field staff are left out.** Sales reps, maintenance crews and site teams can't reach the machine, so their attendance ends up on paper or in a chat group.
+- **The machine doesn't know about leave.** Someone on approved leave or a public holiday shows as absent until a person checks.
+- **Breakdowns stop the record.** If the device fails or the power goes out, a day of records is lost.
+- **FlexDays never locks anyone out.** Every record is saved, and anything unproven is flagged for HR, so no one loses a day to a phone problem.
+
+The law
+
+### Leave under the new Labour Law at a glance
+
+| Leave type | What the law gives |
+| --- | --- |
+| Annual leave | 15 working days in the first year, then 21 days, and 30 days after 10 full years of service. |
+| Employees with disabilities | 45 days of annual leave from the start of employment. |
+| Maternity leave | 4 months, paid, up to 3 times during employment. |
+| Paternity leave | 1 day on the birth of a child, up to 3 times, not taken from annual leave. |
+| Exam leave | Paid for the actual exam days, not taken from annual leave, with 10 days' notice to the employer. |
+| Employee file | Employers keep each employee's file for 5 years after the employment ends. |
+
+Source: Labour Law No. 14 of 2025, as summarised by EY. It replaces Law No. 12 of 2003. Check the law and its executive regulations before relying on a rule.
+
+In FlexDays
+
+### How to set up leave under the new law
+
+- **One leave type per entitlement.** Create Annual, Maternity, Paternity, Exam leave and more, each with its own balance and approval chain.
+- **Raise balances with seniority.** When an employee completes their first year or 10 years, update their balance from their page, or for many people at once from Excel.
+- **Egyptian public holidays built in.** They are applied automatically, so they are never deducted from annual leave.
+- **Start any day.** Import employees and their remaining balances from one Excel sheet on any day of the year.
+
+Pricing
+
+### What it costs a company in Egypt
+
+| Team size | FlexDays per month |
+| --- | --- |
+| Up to 10 employees | Free, no time limit |
+| 25 employees | $30 |
+| 50 employees | $80 |
+| 100 employees | $180 |
+
+Only employees beyond 10 are charged, in US dollars. Every company gets its first 30 days free at any size, with no setup fees and an optional free 15-minute setup call in Arabic or English.
+
+Start free
+
+- Egypt enacts new labor law (EY)
+
+FAQ
+
+### Questions, answered.
+
+**What is the best alternative to a fingerprint machine in Egypt?**
+
+An attendance app on the employee's own phone. In FlexDays each arrival is signed with the employee's registered phone after a Face ID or fingerprint check and matched to the branch location, so there is no device to buy or maintain, and field staff are covered too.
+
+**Does the app store employees' fingerprints or location?**
+
+No. The face or fingerprint check happens on the phone itself, and FlexDays never receives biometric data. Only the matched location is stored, such as Main branch or Outside, never the exact position.
+
+**How many days of annual leave does the new Labour Law give?**
+
+According to EY's summary of Labour Law No. 14 of 2025, employees get 15 working days in the first year, then 21 days, 30 days after 10 full years of service, and 45 days from the start for employees with disabilities.
+
+**When did Egypt's new Labour Law come into force?**
+
+Labour Law No. 14 of 2025 came into force on 1 September 2025 and replaced Law No. 12 of 2003.
+
+**Does it work for field staff and sales reps?**
+
+Yes. An arrival is matched to any of your locations, or shown as outside, so HR sees field visits without anyone being locked out.
+
+**What does FlexDays cost a company in Egypt?**
+
+It is free for your first 10 employees with no time limit, and you only pay for employees beyond 10. Visitors in Egypt see the price in Egyptian pounds on this site, charged in US dollars.
+
+Attendance tracking software Egypt public holidays 2027 Leave management software HR software for the Middle East
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+
+---
+
+# Working Time Recording in Germany (Arbeitszeiterfassung) | FlexDays
+
+Source: https://www.flexdays.app/germany-working-time-recording
+Last updated: 2026-12-19
+
+Germany
+
+## Working time recording in Germany: what employers must do
+
+Why German employers already have to record working time, what the 2026 draft law would add, and how to keep the record electronically.
+
+Updated 19 December 2026. Written by the FlexDays team from the court decision, the Working Time Act and the summaries linked below. This page is a guide, not legal advice.
+
+### Short answer
+
+Since the **Federal Labour Court's ruling of 13 September 2022** (1 ABR 22/21), employers in Germany must record their employees' working time, based on the Occupational Safety and Health Act. The law does not yet say how; paper is still accepted. A **draft law from the Labour Ministry (June 2026)** would require **electronic records of start, end and duration on the same day**, but it is not in force yet. **FlexDays** records each arrival and departure on the employee's phone, signed with Face ID or fingerprint, hosted in the EU.
+
+The rules
+
+### What German law requires today
+
+| Rule | What it says |
+| --- | --- |
+| EU baseline | In case C-55/18 (May 2019), the Court of Justice of the EU said member states must require employers to set up an objective, reliable and accessible system that measures each worker's daily working time. |
+| Duty to record | The Federal Labour Court ruled on 13 September 2022 (1 ABR 22/21) that employers must record their employees' working time, based on section 3(2) no. 1 of the Occupational Safety and Health Act. |
+| Form | No form is set yet. Commentators note paper records are accepted and the recording can be delegated to employees. |
+| Overtime records | Section 16(2) of the Working Time Act already requires employers to record hours worked beyond 8 a day and keep those records for at least 2 years. |
+| Draft law | A Labour Ministry draft from June 2026 would require electronic records of start, end and duration of daily working time on the day it is worked, with paper as an exception. It still has to pass cabinet and parliament. |
+
+Sources are listed under Pricing below. The draft law's status changes; check the Bundestag and BMAS websites for the latest stage.
+
+In practice
+
+### What this means for HR in Germany
+
+- **Recording is required now.** The duty comes from the 2022 ruling, so waiting for the new law is not a safe plan.
+- **Trust-based working time still needs a record.** Flexible hours are fine, but the hours themselves must be recorded.
+- **Involve the works council.** If you have one, it usually has a say in how a recording system is set up and used.
+- **Electronic is likely coming.** Choosing an electronic system now saves a second switch when the law passes.
+- **Mind data protection.** Record what the law needs and no more. Location and biometric data deserve extra care under the GDPR.
+
+In FlexDays
+
+### How FlexDays keeps the working time record
+
+#### What you get
+
+- **A daily record for every employee.** Each arrival and departure is saved with the date, time and matched location, from the phone or from clock in and out with breaks.
+- **Proof of who recorded it.** Records are signed by the employee's registered phone after a Face ID or fingerprint check. FlexDays never receives the biometric data itself.
+- **Employees see their own records.** Each person sees their attendance days in the app, and worked hours on their own timesheet.
+- **Ready to hand over.** Export daily, summary and audit reports to Excel or CSV whenever HR, a works council or an inspector asks.
+- **Private by design.** Only the matched location is stored, never the exact position, and FlexDays is hosted in the European Union (the Netherlands).
+
+#### Worth knowing
+
+- HR corrections are flagged on the record, and a voided record keeps who voided it and why. Earlier versions of an edited record are kept in FlexDays' audit log, but the portal does not show that history yet.
+- FlexDays does not run payroll. Export hours and leave to Excel or CSV for your payroll provider.
+- Whether a system meets your country's rules depends on how you set it up and on local agreements. Check with your adviser.
+
+How FlexDays attendance works
+
+Pricing
+
+### What it costs
+
+| Team size | FlexDays per month |
+| --- | --- |
+| Up to 10 employees | Free, no time limit |
+| 25 employees | $30 |
+| 50 employees | $80 |
+| 100 employees | $180 |
+
+Only employees beyond 10 are charged, at $2 each per month. Every company gets its first 30 days free at any size, with no setup fees.
+
+Start free
+
+- BAG, 13 September 2022, 1 ABR 22/21 (bundesarbeitsgericht.de)
+- Working Time Act, section 16 (gesetze-im-internet.de)
+- Ministry draft on recording working time (Haufe)
+- Case C-55/18, CCOO v Deutsche Bank (curia.europa.eu)
+
+FAQ
+
+### Questions, answered.
+
+**Is working time recording mandatory in Germany?**
+
+Yes. The Federal Labour Court ruled on 13 September 2022 (1 ABR 22/21) that employers must record their employees' working time, based on the Occupational Safety and Health Act.
+
+**Does working time in Germany have to be recorded electronically?**
+
+Not yet. Paper is still accepted. A Labour Ministry draft from June 2026 would require electronic records on the day the work is done, but it is not in force.
+
+**When will the new German working time recording law apply?**
+
+There is no fixed date. The June 2026 draft still has to pass cabinet and parliament; commentators expect the end of 2026 at the earliest, and many say spring 2027.
+
+**How long must working time records be kept in Germany?**
+
+Section 16(2) of the Working Time Act already requires records of hours beyond 8 a day to be kept for at least 2 years.
+
+**Does FlexDays store location or biometric data?**
+
+Only the matched location is stored, such as Office or Outside, never the exact position. Face ID and fingerprint checks happen on the phone, and FlexDays never receives the biometric data. FlexDays is hosted in the European Union.
+
+Spain working time register HR software for Europe Attendance tracking software Germany public holidays 2027
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+
+---
+
+# Spain Working Time Register (Registro de Jornada) Guide | FlexDays
+
+Source: https://www.flexdays.app/spain-working-time-register
+Last updated: 2026-12-19
+
+Spain
+
+## Spain's working time register: what employers must record
+
+What the registro de jornada asks of every employer in Spain today, what the pending digital decree would change, and how to keep the daily record without paper.
+
+Updated 19 December 2026. Written by the FlexDays team from the Workers' Statute and law firm summaries linked below. This page is a guide, not legal advice.
+
+### Short answer
+
+Since **12 May 2019**, every employer in Spain must keep a **daily record of when each worker starts and finishes** (Article 34.9 of the Workers' Statute), keep it for **4 years**, and make it available to workers, their representatives and the Labour Inspectorate. Missing or poor records are a serious infringement, with fines of **€751 to €7,500** cited by law firms. A draft decree from October 2025 would require the record to be **digital**; as of mid-November 2026 it had not been published, so it is not yet in force. **FlexDays** keeps the daily record on each employee's phone, signed with Face ID or fingerprint.
+
+The rules
+
+### What Spanish law requires today
+
+| Rule | What it says |
+| --- | --- |
+| Daily record | The employer must guarantee a daily record of each worker's working day, including the specific start and end time (Article 34.9 of the Workers' Statute, added by Royal Decree-Law 8/2019). |
+| Who it covers | Every employer and every worker, whatever the company size, including part-time and remote workers. |
+| How it is organised | Through collective bargaining or a company agreement, or by the employer after consulting the workers' legal representatives. |
+| How long to keep it | 4 years, available to the workers, their legal representatives and the Labour and Social Security Inspectorate. |
+| Fines | Failing to keep the record is a serious infringement under Article 7.5 of the LISOS. Law firms cite fines of €751 to €7,500. |
+| Pending decree | A draft Royal Decree published for comment in October 2025 would require a digital, objective, reliable and accessible record. It had not been published in the BOE as of mid-November 2026. |
+
+Sources are listed under Pricing below. The fine range and the decree's status come from law firm and press summaries, not the official text.
+
+In practice
+
+### What this means for HR in Spain
+
+- **Paper and spreadsheets still count today, but they are fragile.** A sheet filled in at the end of the week rarely shows real start and end times, which is what inspectors look for.
+- **Plan for digital now.** If the decree is published, it takes effect 20 days later according to commentators, which leaves little time to change systems.
+- **Remote and field staff need a record too.** The duty covers everyone, so a machine at the office door is not enough on its own.
+- **Workers must be able to see it.** Give each person access to their own records, not only HR.
+- **Agree the method with representatives.** Document how time is recorded and consult worker representatives before you switch.
+
+In FlexDays
+
+### How FlexDays keeps the daily record
+
+#### What you get
+
+- **A daily record for every employee.** Each arrival and departure is saved with the date, time and matched location, from the phone or from clock in and out with breaks.
+- **Proof of who recorded it.** Records are signed by the employee's registered phone after a Face ID or fingerprint check. FlexDays never receives the biometric data itself.
+- **Employees see their own records.** Each person sees their attendance days in the app, and worked hours on their own timesheet.
+- **Ready to hand over.** Export daily, summary and audit reports to Excel or CSV whenever HR, a works council or an inspector asks.
+- **Private by design.** Only the matched location is stored, never the exact position, and FlexDays is hosted in the European Union (the Netherlands).
+
+#### Worth knowing
+
+- HR corrections are flagged on the record, and a voided record keeps who voided it and why. Earlier versions of an edited record are kept in FlexDays' audit log, but the portal does not show that history yet.
+- FlexDays does not run payroll. Export hours and leave to Excel or CSV for your payroll provider.
+- Whether a system meets your country's rules depends on how you set it up and on local agreements. Check with your adviser.
+
+How FlexDays attendance works
+
+Pricing
+
+### What it costs
+
+| Team size | FlexDays per month |
+| --- | --- |
+| Up to 10 employees | Free, no time limit |
+| 25 employees | $30 |
+| 50 employees | $80 |
+| 100 employees | $180 |
+
+Only employees beyond 10 are charged, at $2 each per month. Every company gets its first 30 days free at any size, with no setup fees.
+
+Start free
+
+- Workers' Statute, Article 34.9 (boe.es)
+- The proposed Royal Decree on working time registration (Cuatrecasas)
+- Working time register in Spain, status in November 2026 (De la Guía Luzón)
+- Case C-55/18, CCOO v Deutsche Bank (curia.europa.eu)
+
+FAQ
+
+### Questions, answered.
+
+**Is time recording mandatory in Spain?**
+
+Yes. Since 12 May 2019, Article 34.9 of the Workers' Statute requires every employer to keep a daily record of each worker's start and end time, whatever the size of the company.
+
+**How long must the working time register be kept in Spain?**
+
+For 4 years, and it must be available to the workers, their legal representatives and the Labour and Social Security Inspectorate.
+
+**What is the fine for not keeping a working time register in Spain?**
+
+Not keeping the record is a serious infringement under Article 7.5 of the LISOS. Law firms cite fines of €751 to €7,500. Check the current official text for the exact amounts.
+
+**Is the digital registro de jornada already in force?**
+
+Not as of mid-November 2026. A draft Royal Decree from October 2025 would require a digital record, but it had not been published in the BOE, so the 2019 rules still apply.
+
+**Can employees record their hours from their phone?**
+
+Yes. In FlexDays employees tap Arrive and Leave in the app, or clock in and out with breaks. Each record is signed with their registered phone and Face ID or fingerprint, and matched to your work locations.
+
+Germany working time recording HR software for Europe Attendance tracking software Time tracking software
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+
+---
+
 # Security | FlexDays
 
 Source: https://www.flexdays.app/security
@@ -10343,7 +11173,7 @@ The Court of Justice of the EU ruled in 2019 that employers need a system to mea
 
 Get the free tracker
 
-Managing leave across Europe? See FlexDays for European companies, hosted in the EU. More 2027 holidays: 🇫🇷 France public holidays 2027, 🇳🇱 Netherlands public holidays 2027, 🇮🇪 Ireland public holidays 2027 and the UK.
+Managing leave across Europe? See FlexDays for European companies, hosted in the EU. More 2027 holidays: 🇫🇷 France public holidays 2027, 🇳🇱 Netherlands public holidays 2027, 🇮🇪 Ireland public holidays 2027 and the UK. Recording working hours? Read the rules for Germany and Spain.
 
 ### Frequently asked questions
 
@@ -10499,7 +11329,7 @@ The Court of Justice of the EU ruled in 2019 that employers need a system to mea
 
 Get the free tracker
 
-Managing leave across Europe? See FlexDays for European companies, hosted in the EU. More 2027 holidays: 🇩🇪 Germany public holidays 2027, 🇳🇱 Netherlands public holidays 2027, 🇮🇪 Ireland public holidays 2027 and the UK.
+Managing leave across Europe? See FlexDays for European companies, hosted in the EU. More 2027 holidays: 🇩🇪 Germany public holidays 2027, 🇳🇱 Netherlands public holidays 2027, 🇮🇪 Ireland public holidays 2027 and the UK. Recording working hours? Read the rules for Germany and Spain.
 
 ### Frequently asked questions
 
@@ -10644,7 +11474,7 @@ The Court of Justice of the EU ruled in 2019 that employers need a system to mea
 
 Get the free tracker
 
-Managing leave across Europe? See FlexDays for European companies, hosted in the EU. More 2027 holidays: 🇩🇪 Germany public holidays 2027, 🇫🇷 France public holidays 2027, 🇮🇪 Ireland public holidays 2027 and the UK.
+Managing leave across Europe? See FlexDays for European companies, hosted in the EU. More 2027 holidays: 🇩🇪 Germany public holidays 2027, 🇫🇷 France public holidays 2027, 🇮🇪 Ireland public holidays 2027 and the UK. Recording working hours? Read the rules for Germany and Spain.
 
 ### Frequently asked questions
 
@@ -10788,7 +11618,7 @@ Most employees are entitled to 4 working weeks of annual leave a year (Citizens 
 
 Get the free tracker
 
-Managing leave across Europe? See FlexDays for European companies, hosted in the EU. More 2027 holidays: 🇩🇪 Germany public holidays 2027, 🇫🇷 France public holidays 2027, 🇳🇱 Netherlands public holidays 2027 and the UK.
+Managing leave across Europe? See FlexDays for European companies, hosted in the EU. More 2027 holidays: 🇩🇪 Germany public holidays 2027, 🇫🇷 France public holidays 2027, 🇳🇱 Netherlands public holidays 2027 and the UK. Recording working hours? Read the rules for Germany and Spain.
 
 ### Frequently asked questions
 

@@ -229,7 +229,7 @@ def accr_rows():
 PTO = {
     "slug": "pto-accrual-calculator",
     "title": "PTO Accrual Calculator: Per Pay Period & Per Hour | FlexDays",
-    "desc": "Free PTO accrual calculator: turn a yearly PTO allowance into hours per pay period, per month or per hour worked, with a cap. Weekly, biweekly, semimonthly and monthly.",
+    "desc": "Free PTO accrual calculator: turn yearly PTO into hours per pay period, month or hour worked, with a cap. Weekly, biweekly, semimonthly and monthly pay.",
     "crumb": "PTO accrual calculator",
     "tag": "Free calculator",
     "h1": "PTO accrual calculator",
@@ -325,7 +325,7 @@ UK = {
     "slug": "holiday-entitlement-calculator",
     "lang": "en-GB",
     "title": "UK Holiday Entitlement Calculator: Days & Hours | FlexDays",
-    "desc": "Free UK holiday entitlement calculator: statutory annual leave in days or hours for full-time and part-time staff, starters part way through the year and irregular hours (12.07%).",
+    "desc": "Free UK holiday entitlement calculator: statutory leave in days or hours for full-time, part-time and irregular hours staff (12.07%), and mid-year starters.",
     "crumb": "Holiday entitlement calculator",
     "tag": "Free calculator (UK)",
     "h1": "UK holiday entitlement calculator",
@@ -440,7 +440,7 @@ EU_ROWS = [
 EU = {
     "slug": "hr-software-europe",
     "title": "Leave Management & Time Tracking Software for Europe | FlexDays",
-    "desc": "Leave, attendance and time tracking for European companies: hosted in the EU, GDPR-ready privacy policy, public holidays by country and region. Free for 10 employees.",
+    "desc": "Leave, attendance and time tracking for European companies. Hosted in the EU, with public holidays by country and region. Free for your first 10 employees.",
     "crumb": "HR software for Europe",
     "tag": "Europe",
     "h1": "Leave management and time tracking for European companies",
@@ -669,7 +669,7 @@ def build_post(p):
 <article><div class="narrow">
 {p["body"]()}
   <div class="tip"><p>📋 <b>Still using a spreadsheet for annual leave?</b> Get our free leave tracker with automatic balances.</p><a class="btn btn-primary" href="/free-leave-tracker">Get the free tracker</a></div>
-  <p class="xlinks">Managing leave across Europe? See <a href="/hr-software-europe">FlexDays for European companies</a>, hosted in the EU. More 2027 holidays: {xlinks} and the <a href="/blog/uk-bank-holidays-2027">UK</a>.</p>
+  <p class="xlinks">Managing leave across Europe? See <a href="/hr-software-europe">FlexDays for European companies</a>, hosted in the EU. More 2027 holidays: {xlinks} and the <a href="/blog/uk-bank-holidays-2027">UK</a>. Recording working hours? Read the rules for <a href="/germany-working-time-recording">Germany</a> and <a href="/spain-working-time-register">Spain</a>.</p>
 
   <h2>Frequently asked questions</h2>
   <div class="faq">

@@ -76,7 +76,7 @@ EN = {
         ("i-globe", "bg-green", "Many branches, many countries", "Pins for every location, public holidays by country, and the whole app in English or Arabic."),
     ],
     "fit_links_label": "Guides by market:",
-    "fit_links": [("/hr-software-uae", "UAE"), ("/attendance-system-egypt", "Egypt"), ("/leave-management-software-saudi-arabia", "Saudi Arabia"), ("/hr-software-europe", "Europe")],
+    "fit_links": [("/hr-software-uae", "UAE"), ("/attendance-system-egypt", "Egypt"), ("/leave-management-software-saudi-arabia", "Saudi Arabia"), ("/hr-software-europe", "Europe"), ("/germany-working-time-recording", "Germany"), ("/spain-working-time-register", "Spain")],
     "cmp_tag": "Before and after", "cmp_h2": "Paper sheets and fingerprint machines vs. FlexDays",
     "cmp_intro": "Sign-in sheets, wall-mounted machines and basic clock-in apps each leave a gap someone has to close by hand. Here's what changes.",
     "cmp_cols": ["Paper or a machine", "FlexDays"],
