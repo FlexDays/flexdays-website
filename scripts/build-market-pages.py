@@ -3,11 +3,14 @@
 
   hr-software-uae.html, ar/hr-software-uae.html                    (UAE: "hr software uae", "attendance system uae")
   attendance-system-egypt.html, ar/attendance-system-egypt.html    (Egypt: "نظام حضور وانصراف", "برنامج حضور وانصراف")
+  attendance-system-saudi-arabia.html, ar/...                      (Saudi: "نظام الحضور والانصراف", "تطبيق حضور وانصراف")
 
 The shell (head, CSS, nav, get started, footer, scripts) comes from leave-management-software-saudi-arabia.html and
 its Arabic twin. Facts were checked on 19 December 2026:
   UAE: u.ae Types of leaves (updated 14 Oct 2026) and the MOHRE workers' rights page on working hours.
   Spain and Germany: the Workers' Statute, the BAG decision and law firm summaries (fines and draft status are flagged as such).
+  Saudi Arabia (20 December 2026): working hours, Ramadan hours, breaks, Friday rest and overtime from the Saudi Labor Law
+  (Articles 98, 101, 104, 107) as published by hrsd.gov.sa; the leave rules stay on the Saudi leave page.
   Egypt: EY's summary of Labour Law No. 14 of 2025 (the law text itself was not checked; hours and overtime are left out).
 Rules: no em dashes, professional tone, guide not legal advice, sources linked, FlexDays prices only as $2 amounts
 (the Worker shows EGP to visitors in Egypt; never write another country's price into a page).
@@ -30,6 +33,8 @@ def ext(url, text):
 UAE_SRC = [("https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/Types-of-leaves", "Types of leave in the private sector (u.ae)"),
            ("https://mohre.gov.ae/en/media-center/awareness-and-guidance/workers-rights.aspx", "Working hours and workers' rights (mohre.gov.ae)")]
 UAE_SRC_AR = [(u, t) for u, t in [(UAE_SRC[0][0], "أنواع الإجازات في القطاع الخاص (u.ae)"), (UAE_SRC[1][0], "ساعات العمل وحقوق العمال (mohre.gov.ae)")]]
+SA_SRC = [("https://www.hrsd.gov.sa/sites/default/files/2025-11/labor-law.pdf", "Saudi Labor Law (hrsd.gov.sa, PDF)")]
+SA_SRC_AR = [(SA_SRC[0][0], "نظام العمل السعودي (hrsd.gov.sa، PDF)")]
 EG_SRC = [("https://www.ey.com/en_gl/technical/tax-alerts/egypt-enacts-new-labor-law-with-changes-affecting-employers-beginning-1-september-2025", "Egypt enacts new labor law (EY)")]
 EG_SRC_AR = [(EG_SRC[0][0], "مصر تصدر قانون عمل جديدًا (EY)")]
 
@@ -57,16 +62,16 @@ FD_WORTH = [
 
 PAGES = [
     # ───────────────────────────────────────────── UAE, English
-    dict(lang="en", slug="hr-software-uae", tag="United Arab Emirates",
-         title="HR Software for the UAE: Leave &amp; Attendance | FlexDays",
-         name="HR software for the UAE: leave and attendance",
-         desc="Leave and attendance software for UAE companies: UAE Labour Law leave types, phone-verified attendance for every branch, English and Arabic. 10 employees free.",
+    dict(lang="en", slug="hr-software-uae", tag="United Arab Emirates", date="2026-12-20", published="2026-12-19",
+         title="HR Software for the UAE and Dubai: Leave &amp; Attendance",
+         name="HR software for the UAE and Dubai: leave and attendance",
+         desc="HR software for companies in Dubai and across the UAE: Labour Law leave types, phone-verified attendance for every branch, English and Arabic. 10 employees free.",
          crumb="HR software for the UAE",
-         h1="HR software for the UAE: leave and attendance",
+         h1="HR software for the UAE and Dubai: leave and attendance",
          lede="The leave every UAE private-sector employee is entitled to, the working hours rules that matter for attendance, and how to run both in FlexDays in English or Arabic.",
          meta="Updated 19 December 2026. Rules checked against the UAE Government portal (u.ae) and the Ministry of Human Resources and Emiratisation (MOHRE). This page is a guide, not legal advice.",
          short="Under the UAE Labour Law (Federal Decree-Law No. 33 of 2021), private-sector employees get <strong>30 days of paid annual leave</strong> after a year of service, up to <strong>90 days of sick leave</strong> a year after probation, and work at most <strong>8 hours a day or 48 a week</strong>, with <strong>2 hours less a day in Ramadan</strong>. <strong>FlexDays</strong> runs each leave type with automatic balances and approvals, and tracks attendance on employees' own phones with Face ID or fingerprint proof at every branch. It is free for your first 10 employees, in English or Arabic.",
-         law_tag="The law", law_h2="UAE leave entitlements at a glance", law_cols=["Leave type", "What the law gives"],
+         law_tag="The law", law_h2="UAE Labour Law leave: annual, sick and maternity leave at a glance", law_cols=["Leave type", "What the law gives"],
          law=[("Annual leave", "30 days of fully paid leave a year after one year of service. Between 6 months and 1 year of service, 2 days for each month worked."),
               ("Sick leave", "Up to 90 days a year after probation: the first 15 days at full pay, the next 30 at half pay, the remaining 45 unpaid."),
               ("Maternity leave", "60 days: 45 at full pay and 15 at half pay, which can start up to 30 days before the expected delivery date."),
@@ -112,16 +117,16 @@ PAGES = [
               ("Is FlexDays free for UAE companies, and is it in Arabic?", "Yes. FlexDays is free for your first 10 employees with no time limit, then $2 per employee per month only for employees beyond 10. The whole app works in Arabic with a right-to-left layout, and in English.")],
          related=[("/attendance-tracking-software", "Attendance tracking software"), ("/blog/uae-public-holidays-2027", "UAE public holidays 2027"), ("/flexdays-vs-bayzat", "FlexDays vs Bayzat"), ("/bayzat-alternatives", "Bayzat alternatives"), ("/hr-software-mena", "HR software for the Middle East")]),
     # ───────────────────────────────────────────── UAE, Arabic
-    dict(lang="ar", slug="hr-software-uae", tag="الإمارات العربية المتحدة",
-         title="برنامج موارد بشرية في الإمارات: الإجازات والحضور | FlexDays",
-         name="برنامج موارد بشرية في الإمارات: الإجازات والحضور والانصراف",
-         desc="برنامج إجازات وحضور وانصراف للشركات في الإمارات: أنواع الإجازات حسب قانون العمل، وحضور مُثبَت بالهاتف لكل فرع، بالعربية والإنجليزية. أول 10 موظفين مجانًا.",
+    dict(lang="ar", slug="hr-software-uae", tag="الإمارات العربية المتحدة", date="2026-12-20", published="2026-12-19",
+         title="نظام موارد بشرية في الإمارات ودبي: الإجازات والحضور",
+         name="برنامج موارد بشرية في الإمارات ودبي: الإجازات والحضور والانصراف",
+         desc="نظام إجازات وحضور وانصراف للشركات في دبي وكل الإمارات: أنواع الإجازات حسب قانون العمل، وحضور مُثبَت بالهاتف لكل فرع، بالعربية والإنجليزية. أول 10 موظفين مجانًا.",
          crumb="برنامج موارد بشرية في الإمارات",
-         h1="برنامج موارد بشرية في الإمارات: الإجازات والحضور والانصراف",
+         h1="برنامج موارد بشرية في الإمارات ودبي: الإجازات والحضور والانصراف",
          lede="الإجازات التي يستحقها كل موظف في القطاع الخاص الإماراتي، وقواعد ساعات العمل المهمة للحضور، وكيف تديرها كلها في FlexDays بالعربية أو الإنجليزية.",
          meta="آخر تحديث 19 ديسمبر 2026. راجعنا القواعد على البوابة الرسمية لحكومة الإمارات (u.ae) ووزارة الموارد البشرية والتوطين. هذه الصفحة دليل، وليست استشارة قانونية.",
          short="وفق قانون العمل الإماراتي (المرسوم بقانون اتحادي رقم 33 لسنة 2021)، يحصل موظف القطاع الخاص على <strong>30 يومًا إجازة سنوية مدفوعة</strong> بعد سنة خدمة، وحتى <strong>90 يومًا إجازة مرضية</strong> في السنة بعد فترة التجربة، ويعمل بحد أقصى <strong>8 ساعات يوميًا أو 48 ساعة أسبوعيًا</strong>، مع <strong>ساعتين أقل يوميًا في رمضان</strong>. يدير <strong>FlexDays</strong> كل نوع إجازة بأرصدة وموافقات تلقائية، ويسجّل الحضور من هواتف الموظفين بإثبات بصمة الوجه أو الإصبع في كل فرع. مجاني لأول 10 موظفين، بالعربية أو الإنجليزية.",
-         law_tag="القانون", law_h2="الإجازات في قانون العمل الإماراتي في لمحة", law_cols=["نوع الإجازة", "ما يمنحه القانون"],
+         law_tag="القانون", law_h2="الإجازات في قانون العمل الإماراتي: السنوية والمرضية والوضع في لمحة", law_cols=["نوع الإجازة", "ما يمنحه القانون"],
          law=[("الإجازة السنوية", "30 يومًا مدفوعة بالكامل في السنة بعد سنة خدمة. وبين 6 أشهر وسنة خدمة، يومان عن كل شهر عمل."),
               ("الإجازة المرضية", "حتى 90 يومًا في السنة بعد فترة التجربة: أول 15 يومًا بأجر كامل، ثم 30 يومًا بنصف الأجر، والـ45 الباقية دون أجر."),
               ("إجازة الوضع", "60 يومًا: 45 بأجر كامل و15 بنصف الأجر، ويمكن أن تبدأ قبل الموعد المتوقع للولادة بـ30 يومًا."),
@@ -166,6 +171,114 @@ PAGES = [
               ("هل يدير FlexDays الرواتب أو نظام حماية الأجور؟", "لا. يدير FlexDays الإجازات والحضور والجداول الزمنية وتتبّع الوقت، ويصدّرها إلى Excel أو CSV لمزوّد الرواتب أو وكيل نظام حماية الأجور."),
               ("هل FlexDays مجاني للشركات في الإمارات، وهل هو بالعربية؟", "نعم. FlexDays مجاني لأول 10 موظفين دون حد زمني، ثم $2 لكل موظف شهريًا للموظفين بعد العشرة الأوائل فقط. والتطبيق كاملًا متاح بالعربية بواجهة من اليمين إلى اليسار، وبالإنجليزية.")],
          related=[("/ar/attendance-tracking-software", "نظام الحضور والانصراف"), ("/ar/flexdays-vs-bayzat", "FlexDays مقابل بيزات"), ("/ar/bayzat-alternatives", "بدائل بيزات"), ("/ar/hr-software-mena", "برامج الموارد البشرية للشرق الأوسط")]),
+    # ───────────────────────────────────────────── Saudi Arabia attendance, Arabic (the main Saudi attendance page)
+    dict(lang="ar", slug="attendance-system-saudi-arabia", tag="السعودية", date="2026-12-20",
+         title="نظام حضور وانصراف للشركات في السعودية | FlexDays",
+         name="نظام حضور وانصراف للشركات في السعودية",
+         desc="نظام حضور وانصراف للشركات في السعودية من جوال الموظف بدل جهاز البصمة، مع ساعات العمل في نظام العمل السعودي وساعات رمضان والإجازات. أول 10 موظفين مجانًا.",
+         crumb="نظام حضور وانصراف في السعودية",
+         h1="نظام حضور وانصراف للشركات في السعودية، من جوال الموظف",
+         lede="بديل جهاز البصمة لكل فروعك في الرياض وجدة والدمام وكل مدن المملكة، مع ساعات العمل وساعات رمضان كما ينظمها نظام العمل السعودي، في تطبيق واحد بالعربية.",
+         meta="آخر تحديث 20 ديسمبر 2026. راجعنا أحكام ساعات العمل في نظام العمل السعودي كما تنشره وزارة الموارد البشرية والتنمية الاجتماعية. هذه الصفحة دليل، وليست استشارة قانونية.",
+         short="أغلب الشركات في السعودية تسجّل الدوام بجهاز بصمة في كل فرع. في <strong>FlexDays</strong> يضغط الموظف «وصول» من جواله، فيُوقَّع السجل ببصمة الوجه أو الإصبع ويُطابَق مع موقع الفرع، <strong>دون أي جهاز تشتريه أو تصونه</strong>. ويُقاس التأخير حسب جدول عمل كل موظف، وفي رمضان حسب الدوام المختصر: <strong>6 ساعات يوميًا على الأكثر للموظفين المسلمين بدل 8</strong> (المادة 98). مجاني لأول 10 موظفين.",
+         law_tag="النظام", law_h2="ساعات العمل في نظام العمل السعودي في لمحة", law_cols=["الحكم", "ما ينص عليه النظام"],
+         law=[("ساعات العمل العادية", "لا تزيد على 8 ساعات يوميًا أو 48 ساعة أسبوعيًا (المادة 98)."),
+              ("ساعات العمل في رمضان", "لا تزيد على 6 ساعات يوميًا أو 36 ساعة أسبوعيًا للموظفين المسلمين (المادة 98)."),
+              ("فترات الراحة", "لا يعمل الموظف أكثر من 5 ساعات متتالية دون راحة للصلاة والطعام لا تقل عن نصف ساعة، ولا تُحسب من ساعات العمل، ولا يبقى في مكان العمل أكثر من 12 ساعة في اليوم (المادة 101)."),
+              ("الراحة الأسبوعية", "يوم الجمعة بأجر كامل، 24 ساعة متصلة على الأقل. ويجوز تحديد يوم آخر لبعض العمال بعد إبلاغ مكتب العمل (المادة 104)."),
+              ("العمل الإضافي", "تُدفع كل ساعة إضافية بأجر الساعة مضافًا إليه 50% من الأجر الأساسي (المادة 107).")],
+         law_foot="المصدر: نظام العمل السعودي كما تنشره وزارة الموارد البشرية والتنمية الاجتماعية، بما فيه التعديلات بالمرسوم الملكي م/44. راجع نص النظام قبل اتخاذ قرار.",
+         rules_tag="جهاز البصمة", rules_h2="لماذا تنتقل الشركات في السعودية من جهاز البصمة إلى الجوال",
+         rules=["<strong>جهاز لكل فرع.</strong> كل فرع جديد يعني جهازًا جديدًا وتركيبًا وصيانة، وملف تصدير منفصلًا يُدمج يدويًا في Excel.",
+                "<strong>الموظفون الميدانيون خارج الحساب.</strong> المندوبون وفرق الصيانة والمواقع لا يصلون إلى الجهاز، فيُسجَّل حضورهم على الورق أو عبر واتساب.",
+                "<strong>الجهاز لا يعرف الإجازات.</strong> من كان في إجازة معتمدة أو إجازة عيد يظهر غائبًا حتى يراجعه أحد.",
+                "<strong>الأعطال توقف التسجيل.</strong> إذا تعطّل الجهاز أو انقطعت الكهرباء ضاع يوم من السجلات.",
+                "<strong>FlexDays لا يمنع أحدًا.</strong> كل سجل يُحفظ، وما لم يُثبَت يُعلَّم لمراجعة الموارد البشرية، فلا يخسر موظف يومه بسبب مشكلة في الجوال."],
+         att_tag="الحضور", att_h2="كيف يعمل الحضور والانصراف في FlexDays",
+         att_us_h="ما تحصل عليه",
+         att_us=["<strong>وصول مُثبَت بالجوال.</strong> يُوقَّع كل سجل بجوال الموظف المسجّل بعد التحقق ببصمة الوجه أو الإصبع، فلا يستطيع أحد التسجيل نيابةً عن زميله دون أن يظهر ذلك.",
+                 "<strong>كل فرع على الخريطة.</strong> ضع نقطة بنطاق محدد لكل مكتب أو فرع أو مستودع أو موقع عمل، في الرياض أو جدة أو الدمام أو أي مدينة. ويظهر الموظف الميداني خارج النطاق بدل أن يُمنع.",
+                 "<strong>التأخير حسب جدول العمل.</strong> يُقاس التأخير والانصراف المبكر وعدم تسجيل المغادرة حسب جدول عمل كل موظف، بعد فترة السماح التي تحددها.",
+                 "<strong>يعرف الإجازات والعطلات.</strong> الإجازات المعتمدة وإجازات العيد ويوم التأسيس واليوم الوطني ويوم الجمعة تظهر كما هي، لا كغياب.",
+                 "<strong>تقارير جاهزة.</strong> تقارير يومية وملخص والعدد في كل فرع ومراجعة الإثبات، بصيغة Excel أو CSV."],
+         att_other_h="من المفيد أن تعرف",
+         att_other=["لا يتصل بأجهزة البصمة الجدارية. الحضور يعمل من جوالات موظفيك على iOS وAndroid.",
+                    "لا يدير الرواتب أو التأمينات الاجتماعية أو مُدد. صدّر الحضور والإجازات إلى Excel أو CSV لمن يدير الرواتب.",
+                    "نحفظ الموقع المطابق فقط، لا الموقع الدقيق، وبيانات الوجه والبصمة لا تغادر الجوال.",
+                    "يمكن إعفاء الموظف الذي لا يدعم جواله البصمة من التحقق بالجوال، ويظل وصوله مطابَقًا مع المواقع."],
+         att_link=("/ar/attendance-tracking-software", "كل تفاصيل نظام الحضور والانصراف"),
+         fd_tag="في FlexDays", fd_h2="كيف تُعدّ الحضور حسب نظام العمل السعودي",
+         fd=["<strong>جدول عمل لكل فريق.</strong> حدّد وقت البداية والنهاية لكل موظف، وفترة سماح من 0 إلى 120 دقيقة قبل أن يُحسب الوصول تأخيرًا.",
+             "<strong>جدول أقصر في رمضان.</strong> قبل بداية رمضان انقل الموظفين المسلمين إلى جدول من 6 ساعات، فيُقاس التأخير والانصراف المبكر على الدوام المختصر، ثم أعِدهم بعد عيد الفطر.",
+             "<strong>عطلات السعودية الرسمية مدمجة.</strong> عيد الفطر وعيد الأضحى ويوم التأسيس واليوم الوطني تُطبَّق تلقائيًا، فلا يظهر أحد غائبًا في يوم عطلة.",
+             "<strong>العمل الإضافي في الرواتب.</strong> صدّر ساعات كل موظف إلى Excel أو CSV، وطبّق نسبة المادة 107 في الرواتب.",
+             "<strong>الإجازات في التطبيق نفسه.</strong> السنوية والمرضية والوضع والحج وغيرها حسب نظام العمل السعودي، مع أرصدة تلقائية. راجع <a href=\"/ar/leave-management-software-saudi-arabia\">برنامج إدارة الإجازات في السعودية</a>."],
+         price_tag="الأسعار", price_h2="التكلفة على شركة في السعودية",
+         price_foot="يُحتسب السعر فقط للموظفين بعد أول 10، بواقع $2 لكل موظف شهريًا بالدولار الأمريكي. وتحصل كل شركة على أول 30 يومًا مجانًا بأي حجم، دون رسوم إعداد، مع مكالمة إعداد مجانية اختيارية مدتها 15 دقيقة بالعربية أو الإنجليزية.",
+         price_rows=[("حتى 10 موظفين", "مجانًا، دون حد زمني"), ("25 موظفًا", "$30"), ("50 موظفًا", "$80"), ("100 موظف", "$180")],
+         price_cols=["حجم الفريق", "FlexDays شهريًا"], start="ابدأ مجانًا",
+         sources=SA_SRC_AR,
+         faq=[("ما أفضل بديل لجهاز البصمة في السعودية؟", "تطبيق حضور وانصراف على جوال الموظف. في FlexDays يُوقَّع كل وصول بجوال الموظف المسجّل بعد التحقق ببصمة الوجه أو الإصبع، ويُطابَق مع موقع الفرع، فلا جهاز تشتريه أو تصونه، ويُغطّي الموظفين الميدانيين أيضًا."),
+              ("كم ساعات العمل في نظام العمل السعودي؟", "لا تزيد على 8 ساعات يوميًا أو 48 ساعة أسبوعيًا. وفي رمضان لا تزيد على 6 ساعات يوميًا أو 36 ساعة أسبوعيًا للموظفين المسلمين (المادة 98). ولا يعمل الموظف أكثر من 5 ساعات متتالية دون راحة لا تقل عن نصف ساعة، ولا يبقى في مكان العمل أكثر من 12 ساعة في اليوم (المادة 101)."),
+              ("كيف يُحسب العمل الإضافي في السعودية؟", "تُدفع كل ساعة إضافية بأجر الساعة مضافًا إليه 50% من الأجر الأساسي (المادة 107). يسجّل FlexDays الوصول والمغادرة ويصدّر الساعات إلى Excel أو CSV، ويطبّق مسؤول الرواتب نسبة الإضافي."),
+              ("هل يحفظ التطبيق بصمة الموظف أو موقعه؟", "لا. التحقق بالوجه أو البصمة يتم على الجوال نفسه، ولا يستلم FlexDays أي بيانات بيومترية. ونحفظ الموقع المطابق فقط، مثل فرع الرياض أو خارج النطاق، لا الموقع الدقيق."),
+              ("هل يرتبط FlexDays بمُدد أو قوى أو التأمينات الاجتماعية؟", "لا. يدير FlexDays الحضور والانصراف والإجازات والجداول الزمنية وتتبّع الوقت، ولا يدير الرواتب أو التأمينات الاجتماعية أو حماية الأجور أو مُدد، ولا يرتبط بمنصة قوى. صدّر الحضور والإجازات إلى Excel أو CSV لمن يدير الرواتب."),
+              ("كم يكلف FlexDays لشركة في السعودية؟", "مجاني لأول 10 موظفين دون حد زمني، ثم $2 لكل موظف شهريًا فقط للموظفين بعد أول 10، ويُحصَّل بالدولار الأمريكي. والحضور والانصراف مشمول في كل الباقات، حتى المجانية.")],
+         related=[("/ar/leave-management-software-saudi-arabia", "برنامج إدارة الإجازات في السعودية"), ("/ar/blog/saudi-arabia-public-holidays-2027", "إجازات السعودية 2027"), ("/ar/attendance-tracking-software", "نظام الحضور والانصراف"), ("/ar/hr-software-mena", "برامج الموارد البشرية للشرق الأوسط")]),
+    # ───────────────────────────────────────────── Saudi Arabia attendance, English
+    dict(lang="en", slug="attendance-system-saudi-arabia", tag="Saudi Arabia", date="2026-12-20",
+         title="Attendance System for Companies in Saudi Arabia | FlexDays",
+         name="Attendance system for companies in Saudi Arabia",
+         desc="Attendance for Saudi companies from each employee's phone, not a fingerprint machine, with Saudi Labor Law working hours, Ramadan hours and leave. 10 employees free.",
+         crumb="Attendance system in Saudi Arabia",
+         h1="Attendance system for companies in Saudi Arabia, on each employee's phone",
+         lede="A fingerprint machine alternative for every branch in Riyadh, Jeddah, Dammam and across the Kingdom, with working hours and Ramadan hours as the Saudi Labor Law sets them, in one app in Arabic or English.",
+         meta="Updated 20 December 2026. Working hours rules checked against the Saudi Labor Law as published by the Ministry of Human Resources and Social Development. This page is a guide, not legal advice.",
+         short="Most Saudi companies record attendance with a fingerprint machine in each branch. In <strong>FlexDays</strong> employees tap Arrive on their own phone, each record is signed with Face ID or fingerprint and matched to the branch location, <strong>with no device to buy or maintain</strong>. Late arrivals are measured against each employee's work schedule, and in Ramadan against the shorter day: <strong>at most 6 hours a day for Muslim employees instead of 8</strong> (Article 98). It is free for your first 10 employees.",
+         law_tag="The law", law_h2="Working hours in the Saudi Labor Law at a glance", law_cols=["Rule", "What the law says"],
+         law=[("Normal working hours", "At most 8 hours a day or 48 hours a week (Article 98)."),
+              ("Ramadan hours", "At most 6 hours a day or 36 hours a week for Muslim employees (Article 98)."),
+              ("Breaks", "No more than 5 hours in a row without a break of at least 30 minutes for prayer, rest and meals. Breaks don't count as working time, and no one stays at the workplace more than 12 hours a day (Article 101)."),
+              ("Weekly rest day", "Friday, paid, at least 24 hours in a row. Some employees can have another day after notifying the labour office (Article 104)."),
+              ("Overtime", "Each extra hour is paid at the hourly wage plus 50% of the basic wage (Article 107).")],
+         law_foot="Source: the Saudi Labor Law as published by the Ministry of Human Resources and Social Development, including the amendments by Royal Decree M/44. Check the text of the law before relying on a rule.",
+         rules_tag="Fingerprint machines", rules_h2="Why Saudi companies move from fingerprint machines to the phone",
+         rules=["<strong>A device for every branch.</strong> Each new branch means a new machine, installation and maintenance, and another export file to merge by hand in Excel.",
+                "<strong>Field staff are left out.</strong> Sales reps, maintenance crews and site teams can't reach the machine, so their attendance ends up on paper or in WhatsApp.",
+                "<strong>The machine doesn't know about leave.</strong> Someone on approved leave or an Eid holiday shows as absent until someone checks.",
+                "<strong>Breakdowns stop the records.</strong> If the device fails or the power goes, a day of records is lost.",
+                "<strong>FlexDays blocks no one.</strong> Every record is saved, and anything unproven is flagged for HR to review, so no employee loses a day to a phone problem."],
+         att_tag="Attendance", att_h2="How attendance works in FlexDays",
+         att_us_h="What you get",
+         att_us=["<strong>Arrivals proven by the phone.</strong> Each record is signed by the employee's registered phone after a Face ID or fingerprint check, so no one can record attendance for a colleague without it showing.",
+                 "<strong>Every branch on the map.</strong> Give each office, branch, warehouse or site a pin with a radius, in Riyadh, Jeddah, Dammam or any city. Field staff outside every location are shown as outside, never blocked.",
+                 "<strong>Late arrivals against the schedule.</strong> Late arrivals, early leavers and missing departures are measured against each employee's work schedule, after the grace period you choose.",
+                 "<strong>Leave and holidays understood.</strong> Approved leave, the Eid holidays, Founding Day, National Day and the Friday rest day show as such, never as absences.",
+                 "<strong>Reports ready to export.</strong> Daily, summary, headcount per branch and verification audit reports, in Excel or CSV."],
+         att_other_h="Worth knowing",
+         att_other=["It doesn't connect to wall-mounted fingerprint devices. Attendance runs on your employees' phones, on iOS and Android.",
+                    "It doesn't run payroll, GOSI, WPS or Mudad. Export attendance and leave to Excel or CSV for whoever runs payroll.",
+                    "Only the matched location is stored, never the exact position, and face or fingerprint data never leaves the phone.",
+                    "HR can exempt an employee whose phone has no biometrics from the phone check; their arrivals are still matched to your locations."],
+         att_link=("/attendance-tracking-software", "Everything about FlexDays attendance"),
+         fd_tag="In FlexDays", fd_h2="How to set up attendance for Saudi rules",
+         fd=["<strong>A work schedule for each team.</strong> Set start and end times for each employee, and a grace period from 0 to 120 minutes before an arrival counts as late.",
+             "<strong>A shorter schedule for Ramadan.</strong> Before Ramadan starts, move Muslim employees to a 6-hour schedule, so late arrivals and early leavers are measured against the shorter day. Move them back after Eid al-Fitr.",
+             "<strong>Saudi public holidays built in.</strong> Eid al-Fitr, Eid al-Adha, Founding Day and National Day are applied automatically, so no one shows as absent on a holiday.",
+             "<strong>Overtime goes to payroll.</strong> Export each employee's hours to Excel or CSV, and apply the Article 107 rate in your payroll.",
+             "<strong>Leave in the same app.</strong> Annual, sick, maternity, Hajj and other leave under the Saudi Labor Law, with automatic balances. See <a href=\"/leave-management-software-saudi-arabia\">leave management for Saudi Arabia</a>."],
+         price_tag="Pricing", price_h2="What it costs a Saudi company",
+         price_foot="Only employees beyond 10 are charged, at $2 each per month, charged in US dollars. Every company gets its first 30 days free at any size, with no setup fees and an optional free 15-minute setup call in Arabic or English.",
+         price_rows=[("Up to 10 employees", "Free, no time limit"), ("25 employees", "$30"), ("50 employees", "$80"), ("100 employees", "$180")],
+         price_cols=["Team size", "FlexDays per month"], start="Start free",
+         sources=SA_SRC,
+         faq=[("What is the best alternative to a fingerprint machine in Saudi Arabia?", "An attendance app on each employee's phone. In FlexDays every arrival is signed by the employee's registered phone after a Face ID or fingerprint check and matched to the branch location, so there is no device to buy or maintain, and field staff are covered too."),
+              ("What are the working hours under the Saudi Labor Law?", "At most 8 hours a day or 48 hours a week. During Ramadan, Muslim employees work at most 6 hours a day or 36 hours a week (Article 98). No one should work more than 5 hours in a row without a break of at least 30 minutes, or stay at the workplace more than 12 hours a day (Article 101)."),
+              ("How is overtime paid in Saudi Arabia?", "Each overtime hour is paid at the hourly wage plus 50% of the basic wage (Article 107). FlexDays records arrivals and departures and exports the hours to Excel or CSV, and your payroll applies the overtime rate."),
+              ("Does the app store employees' fingerprints or location?", "No. The face or fingerprint check happens on the phone itself, and FlexDays never receives biometric data. Only the matched location is stored, such as Riyadh office or Outside, never the exact position."),
+              ("Does FlexDays connect to Mudad, Qiwa or GOSI?", "No. FlexDays runs attendance, leave, timesheets and time tracking. It doesn't run payroll, GOSI, WPS or Mudad, and it doesn't connect to Qiwa. Export attendance and leave to Excel or CSV for whoever runs payroll."),
+              ("What does FlexDays cost a Saudi company?", "It is free for your first 10 employees with no time limit, then $2 per employee per month only for employees beyond 10, charged in US dollars. Attendance is included in every plan, the free plan too.")],
+         related=[("/leave-management-software-saudi-arabia", "Leave management for Saudi Arabia"), ("/blog/saudi-arabia-public-holidays-2027", "Saudi Arabia holidays 2027"), ("/attendance-tracking-software", "Attendance tracking software"), ("/hr-software-mena", "HR software for the Middle East")]),
     # ───────────────────────────────────────────── Egypt, Arabic (the main Egypt page)
     dict(lang="ar", slug="attendance-system-egypt", tag="مصر",
          title="نظام حضور وانصراف للشركات في مصر | FlexDays",
@@ -442,21 +555,24 @@ def build(p):
     tpl = (ROOT / ("ar/" if ar else "") / f"{TPL_SLUG}.html").read_text(encoding="utf-8")
     head = tpl[:tpl.index("<!-- ── Hero ── -->")]
     tail = tpl[tpl.index("<!-- ── Get started ── -->"):]
-    head, tail = head.replace(TPL_SLUG, p["slug"]), tail.replace(TPL_SLUG, p["slug"])
+    keep = (f'href="{"/ar" if ar else ""}/{TPL_SLUG}">', "\x00SAUDI_LEAVE\x00")   # footer market link stays on the Saudi leave page
+    tail = tail.replace(*keep)
+    head, tail = head.replace(TPL_SLUG, p["slug"]), tail.replace(TPL_SLUG, p["slug"]).replace(keep[1], keep[0])
     url = f"{SITE}{'/ar' if ar else ''}/{p['slug']}"
     head = re.sub(r"<title>.*?</title>", f"<title>{p['title']}</title>", head, count=1)
     for prop in ('name="description"', 'property="og:description"', 'name="twitter:description"'):
         head = re.sub(rf'<meta {prop} content="[^"]*" />', f'<meta {prop} content="{p["desc"]}" />', head, count=1)
     for prop in ('property="og:title"', 'name="twitter:title"'):
         head = re.sub(rf'<meta {prop} content="[^"]*" />', f'<meta {prop} content="{p["title"]}" />', head, count=1)
-    head = re.sub(r'<meta property="article:modified_time" content="[^"]*" />', f'<meta property="article:modified_time" content="{TODAY}" />', head)
+    day = p.get("date", TODAY)
+    head = re.sub(r'<meta property="article:modified_time" content="[^"]*" />', f'<meta property="article:modified_time" content="{day}" />', head)
 
     def ld(m):
         d = json.loads(m.group(2))
         for it in d.get("@graph", [d]):
             t = it.get("@type")
             if t == "WebPage":
-                it.update({"@id": f"{url}#webpage", "url": url, "name": strip_tags(p["name"]), "description": p["desc"], "datePublished": TODAY, "dateModified": TODAY})
+                it.update({"@id": f"{url}#webpage", "url": url, "name": strip_tags(p["name"]), "description": p["desc"], "datePublished": p.get("published", day), "dateModified": day})
             elif t == "BreadcrumbList":
                 it["itemListElement"][-1].update({"name": p["crumb"], "item": url})
             elif t == "FAQPage":

@@ -3444,7 +3444,7 @@ Already have an account? Sign in
 # Leave Management Software for Saudi Arabia (2026 Labor Law)
 
 Source: https://www.flexdays.app/leave-management-software-saudi-arabia
-Last updated: 2026-12-19
+Last updated: 2026-12-20
 
 Saudi Arabia
 
@@ -3529,7 +3529,7 @@ Attendance
 - Arrivals are never blocked. A record from a new phone, from outside every location or with fake GPS is saved and flagged for HR to review.
 - Attendance is off until an Admin or HR turns it on, and it is included in every plan, the free plan too.
 
-How FlexDays attendance works
+Attendance in Saudi Arabia: working hours, Ramadan hours and overtime · How FlexDays attendance works
 
 Pricing
 
@@ -3557,6 +3557,10 @@ FAQ
 
 At least 21 days of paid annual leave a year, rising to at least 30 days once the employee has completed 5 continuous years with the same employer (Article 109 of the Saudi Labor Law). The leave is paid in advance and must be taken in the year it is earned.
 
+**How is annual leave calculated in Saudi Arabia?**
+
+An employee earns 21 days for each year of service, about 1.75 days a month, rising to 30 days after 5 continuous years with the employer, 2.5 days a month. Someone who has worked 8 months of their first year has earned about 14 days. When they leave, they are paid for days not taken, including the part-year they worked (Article 111). To work out a monthly rate for your own policy, use the accrual calculator.
+
 **How does sick leave work under the Saudi Labor Law?**
 
 Within one year, starting from the first day of sick leave, an employee gets the first 30 days at full pay, the next 60 days at three-quarters pay, and the next 30 days unpaid, whether the days are taken together or separately (Article 117).
@@ -3569,7 +3573,7 @@ Since the 2025 amendments, maternity leave is 12 weeks at full pay. The 6 weeks 
 
 Yes. A father gets 3 days of fully paid leave, taken within 7 days of the birth (Article 113).
 
-**Who is entitled to Hajj leave?**
+**How long is Hajj leave in the private sector, and who gets it?**
 
 An employee who has worked at least 2 continuous years for the employer and hasn't performed Hajj before gets 10 to 15 days of paid leave, including the Eid al-Adha holiday, once during their employment. The employer can decide how many employees take it each year (Article 114).
 
@@ -10111,14 +10115,14 @@ Already have an account? Sign in
 
 ---
 
-# HR Software for the UAE: Leave & Attendance | FlexDays
+# HR Software for the UAE and Dubai: Leave & Attendance
 
 Source: https://www.flexdays.app/hr-software-uae
-Last updated: 2026-12-19
+Last updated: 2026-12-20
 
 United Arab Emirates
 
-## HR software for the UAE: leave and attendance
+## HR software for the UAE and Dubai: leave and attendance
 
 The leave every UAE private-sector employee is entitled to, the working hours rules that matter for attendance, and how to run both in FlexDays in English or Arabic.
 
@@ -10161,7 +10165,7 @@ Attendance rules
 
 The law
 
-### UAE leave entitlements at a glance
+### UAE Labour Law leave: annual, sick and maternity leave at a glance
 
 | Leave type | What the law gives |
 | --- | --- |
@@ -10362,6 +10366,137 @@ Yes. An arrival is matched to any of your locations, or shown as outside, so HR 
 It is free for your first 10 employees with no time limit, and you only pay for employees beyond 10. Visitors in Egypt see the price in Egyptian pounds on this site, charged in US dollars.
 
 Attendance tracking software Egypt public holidays 2027 Leave management software HR software for the Middle East
+
+Live now
+
+### Start using FlexDays today.
+
+Create your company, invite your team and run leave, timesheets and time tracking in one place. Your first 30 days are free at any size, and your first 10 employees stay free after that.
+
+Get started free
+Already have an account? Sign in
+
+
+---
+
+# Attendance System for Companies in Saudi Arabia | FlexDays
+
+Source: https://www.flexdays.app/attendance-system-saudi-arabia
+Last updated: 2026-12-20
+
+Saudi Arabia
+
+## Attendance system for companies in Saudi Arabia, on each employee's phone
+
+A fingerprint machine alternative for every branch in Riyadh, Jeddah, Dammam and across the Kingdom, with working hours and Ramadan hours as the Saudi Labor Law sets them, in one app in Arabic or English.
+
+Updated 20 December 2026. Working hours rules checked against the Saudi Labor Law as published by the Ministry of Human Resources and Social Development. This page is a guide, not legal advice.
+
+### Short answer
+
+Most Saudi companies record attendance with a fingerprint machine in each branch. In **FlexDays** employees tap Arrive on their own phone, each record is signed with Face ID or fingerprint and matched to the branch location, **with no device to buy or maintain**. Late arrivals are measured against each employee's work schedule, and in Ramadan against the shorter day: **at most 6 hours a day for Muslim employees instead of 8** (Article 98). It is free for your first 10 employees.
+
+Attendance
+
+### How attendance works in FlexDays
+
+#### What you get
+
+- **Arrivals proven by the phone.** Each record is signed by the employee's registered phone after a Face ID or fingerprint check, so no one can record attendance for a colleague without it showing.
+- **Every branch on the map.** Give each office, branch, warehouse or site a pin with a radius, in Riyadh, Jeddah, Dammam or any city. Field staff outside every location are shown as outside, never blocked.
+- **Late arrivals against the schedule.** Late arrivals, early leavers and missing departures are measured against each employee's work schedule, after the grace period you choose.
+- **Leave and holidays understood.** Approved leave, the Eid holidays, Founding Day, National Day and the Friday rest day show as such, never as absences.
+- **Reports ready to export.** Daily, summary, headcount per branch and verification audit reports, in Excel or CSV.
+
+#### Worth knowing
+
+- It doesn't connect to wall-mounted fingerprint devices. Attendance runs on your employees' phones, on iOS and Android.
+- It doesn't run payroll, GOSI, WPS or Mudad. Export attendance and leave to Excel or CSV for whoever runs payroll.
+- Only the matched location is stored, never the exact position, and face or fingerprint data never leaves the phone.
+- HR can exempt an employee whose phone has no biometrics from the phone check; their arrivals are still matched to your locations.
+
+Everything about FlexDays attendance
+
+Fingerprint machines
+
+### Why Saudi companies move from fingerprint machines to the phone
+
+- **A device for every branch.** Each new branch means a new machine, installation and maintenance, and another export file to merge by hand in Excel.
+- **Field staff are left out.** Sales reps, maintenance crews and site teams can't reach the machine, so their attendance ends up on paper or in WhatsApp.
+- **The machine doesn't know about leave.** Someone on approved leave or an Eid holiday shows as absent until someone checks.
+- **Breakdowns stop the records.** If the device fails or the power goes, a day of records is lost.
+- **FlexDays blocks no one.** Every record is saved, and anything unproven is flagged for HR to review, so no employee loses a day to a phone problem.
+
+The law
+
+### Working hours in the Saudi Labor Law at a glance
+
+| Rule | What the law says |
+| --- | --- |
+| Normal working hours | At most 8 hours a day or 48 hours a week (Article 98). |
+| Ramadan hours | At most 6 hours a day or 36 hours a week for Muslim employees (Article 98). |
+| Breaks | No more than 5 hours in a row without a break of at least 30 minutes for prayer, rest and meals. Breaks don't count as working time, and no one stays at the workplace more than 12 hours a day (Article 101). |
+| Weekly rest day | Friday, paid, at least 24 hours in a row. Some employees can have another day after notifying the labour office (Article 104). |
+| Overtime | Each extra hour is paid at the hourly wage plus 50% of the basic wage (Article 107). |
+
+Source: the Saudi Labor Law as published by the Ministry of Human Resources and Social Development, including the amendments by Royal Decree M/44. Check the text of the law before relying on a rule.
+
+In FlexDays
+
+### How to set up attendance for Saudi rules
+
+- **A work schedule for each team.** Set start and end times for each employee, and a grace period from 0 to 120 minutes before an arrival counts as late.
+- **A shorter schedule for Ramadan.** Before Ramadan starts, move Muslim employees to a 6-hour schedule, so late arrivals and early leavers are measured against the shorter day. Move them back after Eid al-Fitr.
+- **Saudi public holidays built in.** Eid al-Fitr, Eid al-Adha, Founding Day and National Day are applied automatically, so no one shows as absent on a holiday.
+- **Overtime goes to payroll.** Export each employee's hours to Excel or CSV, and apply the Article 107 rate in your payroll.
+- **Leave in the same app.** Annual, sick, maternity, Hajj and other leave under the Saudi Labor Law, with automatic balances. See leave management for Saudi Arabia.
+
+Pricing
+
+### What it costs a Saudi company
+
+| Team size | FlexDays per month |
+| --- | --- |
+| Up to 10 employees | Free, no time limit |
+| 25 employees | $30 |
+| 50 employees | $80 |
+| 100 employees | $180 |
+
+Only employees beyond 10 are charged, at $2 each per month, charged in US dollars. Every company gets its first 30 days free at any size, with no setup fees and an optional free 15-minute setup call in Arabic or English.
+
+Start free
+
+- Saudi Labor Law (hrsd.gov.sa, PDF)
+
+FAQ
+
+### Questions, answered.
+
+**What is the best alternative to a fingerprint machine in Saudi Arabia?**
+
+An attendance app on each employee's phone. In FlexDays every arrival is signed by the employee's registered phone after a Face ID or fingerprint check and matched to the branch location, so there is no device to buy or maintain, and field staff are covered too.
+
+**What are the working hours under the Saudi Labor Law?**
+
+At most 8 hours a day or 48 hours a week. During Ramadan, Muslim employees work at most 6 hours a day or 36 hours a week (Article 98). No one should work more than 5 hours in a row without a break of at least 30 minutes, or stay at the workplace more than 12 hours a day (Article 101).
+
+**How is overtime paid in Saudi Arabia?**
+
+Each overtime hour is paid at the hourly wage plus 50% of the basic wage (Article 107). FlexDays records arrivals and departures and exports the hours to Excel or CSV, and your payroll applies the overtime rate.
+
+**Does the app store employees' fingerprints or location?**
+
+No. The face or fingerprint check happens on the phone itself, and FlexDays never receives biometric data. Only the matched location is stored, such as Riyadh office or Outside, never the exact position.
+
+**Does FlexDays connect to Mudad, Qiwa or GOSI?**
+
+No. FlexDays runs attendance, leave, timesheets and time tracking. It doesn't run payroll, GOSI, WPS or Mudad, and it doesn't connect to Qiwa. Export attendance and leave to Excel or CSV for whoever runs payroll.
+
+**What does FlexDays cost a Saudi company?**
+
+It is free for your first 10 employees with no time limit, then $2 per employee per month only for employees beyond 10, charged in US dollars. Attendance is included in every plan, the free plan too.
+
+Leave management for Saudi Arabia Saudi Arabia holidays 2027 Attendance tracking software HR software for the Middle East
 
 Live now
 
@@ -11711,10 +11846,10 @@ Get started free → See how it works
 
 ---
 
-# UAE Public Holidays 2027: Eid Al Fitr and Eid Al Adha Dates
+# UAE Public Holidays 2027 and Eid Al Fitr 2027 Dates
 
 Source: https://www.flexdays.app/blog/uae-public-holidays-2027
-Last updated: 2026-10-09
+Last updated: 2026-12-20
 
 Home › Blog › UAE public holidays 2027
 
@@ -11725,7 +11860,7 @@ the complete list.
 
 All official public holidays in the United Arab Emirates for 2027, with the expected Islamic holiday dates and the rules HR teams need to plan around.
 
-By the FlexDays team · Last updated 9 October 2026 · اقرأ هذا الدليل بالعربية
+By the FlexDays team · Last updated 20 December 2026 · اقرأ هذا الدليل بالعربية
 
 Planning leave around these dates? FlexDays applies UAE public holidays to your team's leave balances and timesheets automatically. See how it works or start free.
 
@@ -11754,6 +11889,22 @@ New Year's Day and National Day are fixed. Islamic holidays follow the Hijri cal
 🗓️ **Let FlexDays apply these UAE holidays for your team.** Leave balances and timesheets skip public holidays automatically. Free for your first 10 employees.
 
 Start free
+
+### Eid Al Fitr 2027 in the UAE
+
+Eid Al Fitr 2027 is expected around Wednesday 10 March, at the end of Ramadan. The UAE gives the Eid Al Fitr holiday from 29 Ramadan to 3 Shawwal, the same for government and private-sector employees, so the holiday is expected to start on Tuesday 9 March.
+
+If Ramadan has 29 days the holiday runs from Tuesday 9 to Friday 12 March; if it has 30 days it runs one day longer. Either way, with the Saturday and Sunday weekend most teams are off from **Tuesday 9 to Sunday 14 March**, the longest break of the year. The Cabinet confirms the exact days after the moon sighting, usually a few days before Eid.
+
+For HR: expect leave requests for Sunday 7 and Monday 8 March, and for Monday 15 March, from people stretching the break. Agree cover and approval rules in February, before the requests arrive.
+
+### Ramadan 2027 working hours in the UAE
+
+Ramadan is expected to start around Monday 8 February 2027, depending on the moon sighting. During the holy month MOHRE reduces normal working time in the private sector by two hours a day, against the usual maximum of 8 hours a day or 48 a week. Update shift times before Ramadan starts, so late arrivals and overtime are measured against the shorter day. FlexDays attendance and leave for UAE teams lets you set Ramadan hours for each branch.
+
+### Eid Al Adha 2027 in the UAE
+
+Arafat Day is expected on Saturday 15 May 2027 and Eid Al Adha from Sunday 16 to Tuesday 18 May, a four-day break for the public and private sectors. Most teams are back at work on Wednesday 19 May. Like Eid Al Fitr, the dates are confirmed after the moon sighting.
 
 ### Long weekends in UAE in 2027
 
@@ -11805,6 +11956,14 @@ The UAE has around 13 days of official public holidays in 2027, including Eid Al
 
 Eid Al Fitr is expected around Wednesday 10 March 2027. The holiday runs from 29 Ramadan to 3 Shawwal, expected around 9 to 12 March.
 
+**Is Eid Al Fitr 2027 a six-day break in the UAE?**
+
+Most likely, yes. The Eid Al Fitr holiday is expected to start on Tuesday 9 March 2027, and with the Saturday and Sunday weekend most employees are expected to be off until Sunday 14 March. The final days are confirmed after the moon sighting.
+
+**When does Ramadan 2027 start in the UAE?**
+
+Ramadan 2027 is expected to start around Monday 8 February, depending on the moon sighting. During Ramadan, normal private-sector working time is two hours shorter each day.
+
 **When is National Day 2027 in the UAE?**
 
 Eid Al Etihad (National Day) is on Thursday 2 and Friday 3 December 2027, giving a long weekend through Sunday 5 December.
@@ -11812,6 +11971,10 @@ Eid Al Etihad (National Day) is on Thursday 2 and Friday 3 December 2027, giving
 **Do private-sector employees get the same holidays in the UAE?**
 
 Yes. The UAE's official public holidays apply to both the public and private sectors.
+
+**Are UAE public holidays paid for private-sector employees?**
+
+Yes. Official public holidays are paid days off. An employee who works on one gets another day off in return, or their normal pay for that day plus at least 50% of their basic wage.
 
 **How can HR track UAE public holidays automatically?**
 
@@ -11938,7 +12101,7 @@ Most companies rest on Friday and Saturday. If Founding Day or National Day fall
 
 #### Ramadan working hours
 
-During Ramadan (expected to start around 8 February 2027), working hours for Muslim employees are reduced to a maximum of 6 hours a day.
+During Ramadan (expected to start around 8 February 2027), working hours for Muslim employees are reduced to a maximum of 6 hours a day. How to set up Ramadan hours in your attendance system.
 
 #### Not a day off
 
