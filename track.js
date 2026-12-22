@@ -140,7 +140,7 @@
     '.fd-size-back{position:absolute;top:10px;inset-inline-start:10px;height:36px;padding:0 10px;border:0;border-radius:10px;background:transparent;color:#6B6B76;font:inherit;font-size:14px;font-weight:600;cursor:pointer}' +
     '.fd-size-back:hover{background:#f1f3f6}' +
     '.fd-size-opt:focus-visible,.fd-size-self:focus-visible,.fd-size-back:focus-visible,.fd-gate-x:focus-visible{outline:3px solid #93c5fd;outline-offset:2px}' +
-    '.fd-size-card.step2{padding-top:50px}' +
+    '.fd-gate-card.fd-size-card{padding-top:56px}' + // the title starts below the close button
     '@media (prefers-reduced-motion:reduce){.fd-size-opt{transition:none}}' +
     '@media (max-width:560px){.fd-gate{align-items:flex-end;padding:0}.fd-gate-card{max-width:none;border-radius:18px 18px 0 0;padding-bottom:calc(22px + env(safe-area-inset-bottom))}}';
 
@@ -304,7 +304,7 @@
     // Same choices in both languages; WhatsApp leads in Arabic, the call leads in English.
     var waBtn = '<a class="fd-size-opt' + (AR ? ' main' : '') + '" data-go="wa" href="' + wa + '" target="_blank" rel="noopener">' + SIZE_TEXT.whatsapp + '</a>';
     var callBtn = '<a class="fd-size-opt' + (AR ? '' : ' main') + '" data-go="call" href="' + callHref + '">' + SIZE_TEXT.call + '</a>';
-    var card = openBox(focusBack, 'fd-size-card step2',
+    var card = openBox(focusBack, 'fd-size-card',
       '<button type="button" class="fd-size-back">' + SIZE_TEXT.back + '</button>' +
       '<h2 id="fd-gate-title" tabindex="-1">' + SIZE_TEXT.helpTitle + '</h2><p>' + SIZE_TEXT.helpBody + '</p>' +
       (AR ? waBtn + callBtn : callBtn + waBtn) +
