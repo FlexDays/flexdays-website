@@ -95,8 +95,9 @@
   // 4. Sign up on the web first. The iOS app cannot create a company (App Store rule), and a
   //    company created in an app keeps no ad source. So the first time someone taps an App Store
   //    or Google Play button, a small box asks new visitors to create their company here first;
-  //    people with an account or an invite go on to the store. Once they chose the store, or
-  //    went on to signup, store buttons open directly.
+  //    people whose company already uses FlexDays go on to the store (an employee has no account or
+  //    invitation to look at before the first sign-up, so the button does not mention either).
+  //    Once they chose the store, or went on to signup, store buttons open directly.
   var APP_OK_KEY = 'fd_app_ok';
   function appOk() { try { return localStorage.getItem(APP_OK_KEY) === '1'; } catch (e) { return false; } }
   function setAppOk() { try { localStorage.setItem(APP_OK_KEY, '1'); } catch (e) {} }
@@ -111,13 +112,13 @@
     title: 'جديد على FlexDays؟',
     body: 'أنشئ حساب شركتك من الموقع أولًا، مجانًا وخلال دقيقة. بعدها سجّل الدخول من التطبيق بنفس البريد.',
     signup: 'أنشئ حساب شركتي',
-    store: { app_store: 'عندي حساب أو دعوة، افتح App Store', google_play: 'عندي حساب أو دعوة، افتح Google Play' },
+    store: 'شركتي تستخدم FlexDays، حمّل التطبيق',
     close: 'إغلاق'
   } : {
     title: 'New to FlexDays?',
     body: 'Create your company on the website first. It is free and takes a minute. Then sign in on the app with the same email.',
     signup: 'Create my company',
-    store: { app_store: 'I have an account or an invite, open the App Store', google_play: 'I have an account or an invite, open Google Play' },
+    store: 'My company uses it, get the app',
     close: 'Close'
   };
 
@@ -127,7 +128,7 @@
     '.fd-gate-card h2{margin:0 0 10px;font-size:21px;line-height:1.3;color:#1E1E24}' +
     '.fd-gate-card p{margin:0 0 20px;font-size:16px;line-height:1.55;color:#4a4a55}' +
     '.fd-gate-card .btn{display:flex;width:100%;box-sizing:border-box;justify-content:center;text-align:center;white-space:normal}' +
-    '.fd-gate-card .fd-gate-store{margin-top:12px;font-size:16px;line-height:1.35;padding:12px 16px}' +
+    '.fd-gate-card .fd-gate-store{margin-top:12px;text-wrap:balance;font-size:16px;line-height:1.35;padding:12px 16px}' +
     '.fd-gate-card .btn-primary{font-size:18px}' +
     '.fd-gate-x{position:absolute;top:10px;inset-inline-end:10px;width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:#6B6B76;font-size:24px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}' +
     '.fd-gate-x:hover{background:#f1f3f6}' +
@@ -217,7 +218,7 @@
     addSource(signup);
     var go = gate.querySelector('.fd-gate-store');
     go.href = storeLink.href;
-    go.textContent = TEXT.store[store];
+    go.textContent = TEXT.store;
     go.setAttribute('data-fd-direct', '');
 
     // The signup link is handled by the signup listener above (source, Lead, team size box).
