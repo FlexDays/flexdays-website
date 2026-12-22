@@ -177,6 +177,12 @@
   function open() {
     if (!modal) buildModal();
     if (!form || !modal.contains(form)) renderForm();
+    // The team size box on signup links (track.js) already asked how many employees they have.
+    try {
+      var size = sessionStorage.getItem('fd_team_size');
+      if (size) form.elements.teamSize.value = size;
+      sessionStorage.removeItem('fd_team_size');
+    } catch (_) {}
     lastFocus = document.activeElement;
     modal.classList.add('open');
     document.documentElement.style.overflow = 'hidden';

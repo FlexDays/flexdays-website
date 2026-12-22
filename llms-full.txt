@@ -69,7 +69,7 @@ All prices in US dollars, excluding VAT or sales tax. No setup fees, no annual c
 - Does FlexDays have attendance tracking? Yes. The Attendance module has phone and biometric proof, office location matching and late or early reports, included in every plan, the free plan too. The time tracker's clock in and out mode also gives HR a daily attendance report.
 - Who makes FlexDays? beanvoid, a product studio based in Egypt.
 
-This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-20.
+This file holds the full text of the main FlexDays pages (English). The short index is at https://www.flexdays.app/llms.txt. Generated 2026-12-22.
 
 
 ---
