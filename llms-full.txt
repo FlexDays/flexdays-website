@@ -121,6 +121,8 @@ Product tour · 1 min
 
 Request leave on the phone, approve it in the web portal, then the team calendar, timesheets, time tracking and reports.
 
+Watch all 29 tutorials, one short video per feature
+
 - 5min to set up your company
 - 10people stay free after your trial
 - 30days free trial, any team size
