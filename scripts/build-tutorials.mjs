@@ -9,7 +9,6 @@ import { dirname, join } from 'node:path';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = 'https://www.flexdays.app';
 const PLAYLIST = 'PLCVcYAekRTQE';
-const CHANNEL = 'https://www.youtube.com/channel/UCobUcIUh-hLZ5wPlL7b7iJw';
 const PUBLISHED = '2026-12-22'; // the day the videos went public on YouTube
 
 // [slug, YouTube id, seconds, short title, one-line description]
@@ -70,7 +69,7 @@ for (const [slug, id] of videos) {
 }
 const count = videos.length;
 
-const base = readFileSync(join(root, 'security.html'), 'utf8');
+const base = readFileSync(join(root, 'security.html'), 'utf8').replace(/\r\n/g, '\n');
 const between = (from, to) => {
   const a = base.indexOf(from), b = base.indexOf(to, a);
   if (a < 0 || b < 0) throw new Error(`security.html changed: can't find "${from}"`);
@@ -81,11 +80,7 @@ const styles = between('*, *::before', '</style>').replace('</style>', '').repla
 const nav = between('<nav>', '</nav>').replaceAll('href="/security"', 'href="/tutorials"').replaceAll('/ar/security', '/ar/');
 const footer = between('<footer>', '</footer>')
   .replaceAll('/ar/security', '/ar/')
-  .replace('<li><a href="/blog/">Blog</a></li>', '<li><a href="/blog/">Blog</a></li>\n          <li><a href="/tutorials" aria-current="page">Video tutorials</a></li>')
-  .replace(/(<div class="footer-social">[\s\S]*?)(\n        <\/div>)/, `$1
-          <a href="${CHANNEL}" aria-label="FlexDays on YouTube" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.5a3 3 0 0 0-2.1-2.1C19.5 3.9 12 3.9 12 3.9s-7.5 0-9.4.5A3 3 0 0 0 .5 6.5 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.5 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.5zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
-          </a>$2`);
+  .replace('<a href="/tutorials">', '<a href="/tutorials" aria-current="page">');
 
 const title = 'FlexDays Video Tutorials | Leave, Timesheets and Attendance';
 const description = `${count} short videos that show how to use FlexDays: set up your company, request and approve leave, track time, submit timesheets and record attendance.`;
