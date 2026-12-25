@@ -9,7 +9,7 @@ import { dirname, join } from 'node:path';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = 'https://www.flexdays.app';
 const PLAYLIST = 'PLCVcYAekRTQE'; // the English videos
-const CHANNEL = 'https://www.youtube.com/channel/UCobUcIUh-hLZ5wPlL7b7iJw';
+const PLAYLIST_AR = 'PLZalVDi8pmxI'; // the Arabic videos
 
 // [slug, YouTube id, seconds, short title, one-line description, day it went public if not the page's `published` day]
 const SECTIONS = [
@@ -121,7 +121,7 @@ const PAGES = [
   {
     lang: 'ar', file: 'ar/tutorials.html', path: '/ar/tutorials', base: 'ar/security.html', covers: 'ar/img/tutorials', sections: SECTIONS_AR,
     published: '2026-12-25',
-    watch: id => `https://www.youtube.com/watch?v=${id}`,
+    watch: (id, n) => `https://www.youtube.com/watch?v=${id}&amp;list=${PLAYLIST_AR}&amp;index=${n}`,
     playerOptions: '&hl=ar',
     fonts: 'family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800',
     title: 'فيديوهات FlexDays التعليمية | الإجازات والجداول الزمنية والحضور',
@@ -131,7 +131,7 @@ const PAGES = [
     heading: 'فيديوهات FlexDays التعليمية',
     lead: n => `${n} فيديو قصيرًا بالعربية، فيديو لكل ميزة. شاهدها بالترتيب، أو انتقل مباشرة إلى ما تحتاجه. ومتوفرة أيضًا <a href="/tutorials" hreflang="en">بالإنجليزية</a>.`,
     play: 'تشغيل', previous: 'السابق', next: 'الفيديو التالي', topics: 'المواضيع',
-    note: `تُعرض الفيديوهات من يوتيوب، ولا يُحمَّل أي شيء من يوتيوب قبل أن تضغط زر التشغيل. ويمكنك أيضًا <a href="${CHANNEL}" target="_blank" rel="noopener">زيارة قناتنا على يوتيوب</a>.`,
+    note: `تُعرض الفيديوهات من يوتيوب، ولا يُحمَّل أي شيء من يوتيوب قبل أن تضغط زر التشغيل. ويمكنك أيضًا <a href="https://www.youtube.com/playlist?list=${PLAYLIST_AR}" target="_blank" rel="noopener">فتح قائمة التشغيل على يوتيوب</a>.`,
     ctaTitle: 'جرّبه مع فريقك', cta: 'ابدأ مجانًا',
   },
 ];
