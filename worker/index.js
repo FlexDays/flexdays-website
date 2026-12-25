@@ -168,11 +168,50 @@ async function handleSetupCall(request, env) {
   return json(200, { ok: true }, origin);
 }
 
-// Only /api/setup-call and the price pages listed under run_worker_first in wrangler.jsonc reach this Worker;
+// ── Videos in parts (*.mp4) ─────────────────────────────────────────────────────────
+// Browsers ask for a video in parts ("Range: bytes=..."), but static files are always sent whole. Without parts
+// nobody can skip ahead, and Safari on iPhone may not play the video at all.
+async function handleVideo(request, env, ctx) {
+  const range = /^bytes=(\d*)-(\d*)$/.exec(request.headers.get('Range') || '');
+  const asset = (method) => env.ASSETS.fetch(new Request(request.url, { method }));
+  if (request.method !== 'GET' || !range || (!range[1] && !range[2])) return env.ASSETS.fetch(request);
+
+  const info = await asset('HEAD');
+  if (info.status !== 200) return env.ASSETS.fetch(request);
+  // The ETag is part of the key, so a replaced video is never mixed with its old copy.
+  const key = new URL(request.url);
+  key.searchParams.set('etag', info.headers.get('ETag') || '');
+  const cache = caches.default;
+  // The cache cuts the part out of the stored video by itself.
+  const hit = await cache.match(new Request(key, { headers: { Range: request.headers.get('Range') } }));
+  if (hit) return hit;
+
+  const full = await asset('GET');
+  const headers = new Headers(full.headers);
+  const file = await full.arrayBuffer();
+  const size = file.byteLength;
+  headers.set('Accept-Ranges', 'bytes');
+  headers.set('Content-Length', String(size));
+  ctx.waitUntil(cache.put(new Request(key), new Response(file, { headers })).catch(() => {}));
+
+  const start = range[1] ? Number(range[1]) : Math.max(size - Number(range[2]), 0);
+  const end = range[1] && range[2] ? Math.min(Number(range[2]), size - 1) : size - 1;
+  if (start > end) {
+    return new Response(null, { status: 416, headers: { 'Content-Range': `bytes */${size}` } });
+  }
+  headers.set('Content-Range', `bytes ${start}-${end}/${size}`);
+  headers.set('Content-Length', String(end - start + 1));
+  return new Response(new Uint8Array(file, start, end - start + 1), { status: 206, headers });
+}
+
+// Only /api/setup-call, videos and the price pages listed under run_worker_first in wrangler.jsonc reach this Worker;
 // every other file is served directly.
 export default {
-  async fetch(request, env) {
-    if (new URL(request.url).pathname === '/api/setup-call') return handleSetupCall(request, env);
+  async fetch(request, env, ctx) {
+    const { pathname } = new URL(request.url);
+    if (pathname === '/api/setup-call') return handleSetupCall(request, env);
+    // If anything goes wrong the video is sent whole, as before.
+    if (pathname.endsWith('.mp4')) return handleVideo(request, env, ctx).catch(() => env.ASSETS.fetch(request));
     if (visitorCountry(request) !== 'EG') return env.ASSETS.fetch(request);
 
     const headers = new Headers(request.headers);

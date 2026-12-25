@@ -14,11 +14,12 @@
     "directory": ".",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    // Only the setup call form endpoint and the pages that show prices run the Worker (Egypt pricing); everything else is served as plain static files.
+    // Only the setup call form endpoint, videos (sent in parts, so people can skip ahead) and the pages that show prices run the Worker (Egypt pricing); everything else is served as plain static files.
     "run_worker_first": [
       // One rule per page: "/page*" covers /page, /page.html and /page/. Cloudflare allows at most 100 rules.
       // Pages listed here are the ones that show a FlexDays price; best-* and flexdays-vs-* pages are covered as families.
       "/api/setup-call",
+      "/*.mp4",
       "/",
       "/index.html",
       "/ar",
