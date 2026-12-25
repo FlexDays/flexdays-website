@@ -2036,6 +2036,169 @@ Already have an account? Sign in
 
 ---
 
+# FlexDays Video Tutorials | Leave, Timesheets and Attendance
+
+Source: https://www.flexdays.app/tutorials
+
+## FlexDays video tutorials
+
+29 short videos, one feature each. Watch them in order, or jump to the one you need. Also available in Arabic.
+
+### 1. What is FlexDays?
+
+Leave requests, approvals, a team calendar, time tracking and timesheets, on the web, iPhone and Android.
+
+Videos play from YouTube, and nothing loads from YouTube until you press play. You can also open the playlist on YouTube.
+
+Getting started Leave Calendar and news Time tracking and timesheets Company and account Attendance
+
+### Getting started
+
+Set up your company and bring your team in.
+
+1:48
+**1. What is FlexDays?**
+Leave requests, approvals, a team calendar, time tracking and timesheets, on the web, iPhone and Android.
+
+2:15
+**2. Set up your company**
+Create your company and finish the setup checklist: public holidays, working days, leave types, departments and teams.
+
+2:03
+**3. Add your employees**
+Type people in one by one, or import everyone from an Excel file.
+
+1:45
+**4. Join your company**
+For employees: install the app, sign in with your work email and set your password.
+
+### Leave
+
+Request it, approve it, and set the rules behind it.
+
+1:34
+**5. Request leave**
+Pick the type, choose your dates, take a half day or a few hours, and see who still has to approve it.
+
+1:31
+**6. Check your balance, change or cancel a request**
+See how many days you have left, change the dates of a request, or cancel one you don't need.
+
+1:23
+**7. Approve or reject leave**
+For managers: check who else is off, then approve the request or reject it with a reason.
+
+1:57
+**8. Set up leave types and carry-over**
+Days per year, carry-over, reset dates, half days, notice and accrual. For admins and HR.
+
+1:39
+**9. Build your approval chain**
+Use the department manager, or build a template with one or more levels. For admins and HR.
+
+1:36
+**10. HR: create, change or reassign leave**
+Add leave for an employee, change a request, choose another approver, or restore a cancelled request.
+
+1:37
+**11. Adjust or import leave balances**
+Set the right balance for one person, or import balances for your whole team from an Excel file.
+
+### Calendar and news
+
+Who is off, when you work, and what everyone should know.
+
+1:36
+**12. See who is off on the team calendar**
+Filter the calendar, search for a colleague, and choose whose leave employees can see.
+
+1:43
+**13. Set holidays and working days**
+Import public holidays for each location, set your working hours, and give part-time employees their own schedule.
+
+1:36
+**14. Post announcements and events**
+Share company news with everyone, or only the people who need it, and put events on their calendar.
+
+### Time tracking and timesheets
+
+From one tap on the timer to an approved timesheet.
+
+1:28
+**15. Track time with the timer**
+Start a timer, pick the project and task, and stop it when you're done. In the app or the portal.
+
+1:10
+**16. Clock in, clock out and take breaks**
+For teams that track hours, not projects: clock in, take a break, clock out, and see your day.
+
+1:27
+**17. Set up projects and tasks**
+Billable defaults, who can see each project, members, estimates, and archiving old projects.
+
+1:32
+**18. Fill in and submit your timesheet**
+Time from the timer is already there. Type the rest, copy last period, then submit it for approval.
+
+1:22
+**19. Approve and export timesheets**
+Approve or reject your team's timesheets with a note, fix hours, and export them for payroll.
+
+1:19
+**20. Team time and time reports**
+See who is tracking time right now, and where the time goes: by project, person or day.
+
+1:36
+**21. Time tracking settings**
+Clock or project mode, what each entry needs, locking old days, rounding and timesheet periods.
+
+### Company and account
+
+Your structure, your people and your plan.
+
+1:40
+**22. Set up departments, teams and locations**
+Each location has its own holidays and hours, and each department a manager who approves leave.
+
+1:43
+**23. Manage employees and roles**
+What each role can do, how to edit details, and what happens when someone leaves or comes back.
+
+1:31
+**24. FlexDays on your phone's home screen**
+Add the widget, control a running timer from the notification, and get told when something needs you.
+
+1:32
+**25. Plan, seats and billing**
+What a seat is, how to estimate the cost for a bigger team, and how to set up billing or cancel.
+
+### Attendance
+
+Who came in and when, without tracking anyone.
+
+1:35
+**26. Set up attendance**
+Pin your offices on the map, set a radius and a grace period for late arrivals, and turn attendance on.
+
+1:25
+**27. Record your arrival and departure**
+One tap when you arrive, one tap when you leave, with your fingerprint or Face ID.
+
+1:21
+**28. Read the attendance reports**
+See who is in today, who was late and who forgot to leave, and export it to Excel or CSV.
+
+1:35
+**29. Review records and approve phones**
+See why a record isn't verified, confirm or void it, approve a new phone, and reset a lost one.
+
+### Try it with your own team
+
+Get started free
+
+
+---
+
 # Free HR Software for Small Businesses & Teams | FlexDays
 
 Source: https://www.flexdays.app/free-hr-software-for-small-teams

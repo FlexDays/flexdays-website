@@ -9,7 +9,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = 'https://www.flexdays.app';
 
 const pages = [
-  '', 'leave-management-software', 'timesheet-software', 'time-tracking-software', 'announcements-and-events',
+  '', 'leave-management-software', 'timesheet-software', 'time-tracking-software', 'announcements-and-events', 'tutorials',
   'free-hr-software-for-small-teams', 'hr-software-growing-companies', 'hr-software-mena', 'hr-software-southeast-asia', 'leave-management-software-saudi-arabia',
   'best-free-leave-management-apps', 'best-hr-software-small-business', 'best-time-tracking-software', 'best-free-time-tracking-apps', 'best-timesheet-software', 'best-time-and-attendance-software', 'best-free-pto-tracker', 'flexdays-vs-connecteam', 'flexdays-vs-zoho-people', 'flexdays-vs-timetastic', 'flexdays-vs-vacation-tracker', 'flexdays-vs-bamboohr', 'flexdays-vs-clockify',
   'flexdays-vs-jisr', 'flexdays-vs-zenhr', 'flexdays-vs-bayzat', 'flexdays-vs-daftra',
