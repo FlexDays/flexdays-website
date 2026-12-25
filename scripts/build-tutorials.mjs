@@ -115,7 +115,8 @@ const PAGES = [
     heading: 'FlexDays video tutorials',
     lead: n => `${n} short videos, one feature each. Watch them in order, or jump to the one you need. Also available in <a href="/ar/tutorials" hreflang="ar">Arabic</a>.`,
     play: 'Play', previous: 'Previous', next: 'Next video', topics: 'Topics',
-    note: `Videos play from YouTube, and nothing loads from YouTube until you press play. You can also <a href="https://www.youtube.com/playlist?list=${PLAYLIST}" target="_blank" rel="noopener">open the playlist on YouTube</a>.`,
+    playlist: PLAYLIST, playlistTitle: 'Full playlist on YouTube', playlistText: n => `Watch all ${n} videos in order`,
+    note: 'Videos play from YouTube, and nothing loads from YouTube until you press play.',
     ctaTitle: 'Try it with your own team', cta: 'Get started free',
   },
   {
@@ -131,7 +132,8 @@ const PAGES = [
     heading: 'فيديوهات FlexDays التعليمية',
     lead: n => `${n} فيديو قصيرًا بالعربية، فيديو لكل ميزة. شاهدها بالترتيب، أو انتقل مباشرة إلى ما تحتاجه. ومتوفرة أيضًا <a href="/tutorials" hreflang="en">بالإنجليزية</a>.`,
     play: 'تشغيل', previous: 'السابق', next: 'الفيديو التالي', topics: 'المواضيع',
-    note: `تُعرض الفيديوهات من يوتيوب، ولا يُحمَّل أي شيء من يوتيوب قبل أن تضغط زر التشغيل. ويمكنك أيضًا <a href="https://www.youtube.com/playlist?list=${PLAYLIST_AR}" target="_blank" rel="noopener">فتح قائمة التشغيل على يوتيوب</a>.`,
+    playlist: PLAYLIST_AR, playlistTitle: 'قائمة التشغيل على يوتيوب', playlistText: n => `شاهد الفيديوهات الـ${n} كلها بالترتيب`,
+    note: 'تُعرض الفيديوهات من يوتيوب، ولا يُحمَّل أي شيء من يوتيوب قبل أن تضغط زر التشغيل.',
     ctaTitle: 'جرّبه مع فريقك', cta: 'ابدأ مجانًا',
   },
 ];
@@ -249,6 +251,13 @@ const html = `<!DOCTYPE html>
     .nav-inner { padding:12px 24px; }
     .hero { padding:48px 0 56px; }
     .lead { max-width:640px; font-size:17px; color:#33333b; }
+    .top { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:20px 40px; }
+    .top .lead { flex:1 1 380px; }
+    .playlist { display:flex; align-items:center; gap:14px; padding-block:13px; padding-inline:16px 22px; border-radius:14px; background:#e00000; color:#fff; text-decoration:none; box-shadow:0 16px 30px -14px rgba(224,0,0,.7); transition:transform .2s ease, background .2s ease; }
+    .playlist:hover { transform:translateY(-2px); background:#c40000; }
+    .playlist svg { flex:none; }
+    .playlist strong { display:block; font:700 17px/1.35 var(--font-display); }
+    .playlist small { display:block; font-size:14px; }
     .player { display:grid; grid-template-columns:minmax(0,1fr) 320px; margin-top:28px; background:#fff; border:1px solid rgba(13,37,63,.08); border-radius:18px; overflow:hidden; box-shadow:0 34px 70px -34px rgba(22,121,215,.5), 0 12px 28px rgba(13,37,63,.08); scroll-margin-top:76px; }
     .stage { position:relative; aspect-ratio:16/9; background:#0d253f; }
     .stage img, .stage iframe { position:absolute; inset:0; display:block; width:100%; height:100%; border:0; object-fit:cover; }
@@ -266,7 +275,7 @@ const html = `<!DOCTYPE html>
     .step.next { background:var(--blue); color:#fff; }
     .step.next:hover { background:var(--blue-dk); }
     .step[disabled] { opacity:.4; cursor:default; }
-    .step:focus-visible, .video:focus-visible, .jump a:focus-visible { outline:3px solid var(--blue); outline-offset:3px; }
+    .step:focus-visible, .playlist:focus-visible, .video:focus-visible, .jump a:focus-visible { outline:3px solid var(--blue); outline-offset:3px; }
     .note { font-size:14px; color:var(--mid); margin-top:14px; }
     .jump { display:flex; flex-wrap:wrap; gap:8px 22px; padding:26px 0 0; font-weight:600; font-size:15px; }
     .jump a { text-decoration:none; }
@@ -292,14 +301,16 @@ const html = `<!DOCTYPE html>
     @media (max-width:900px) { .videos { grid-template-columns:repeat(2,minmax(0,1fr)); } .player { grid-template-columns:minmax(0,1fr); } .bar { padding:18px 20px 20px; } .now p { margin-top:4px; } }
     @media (max-width:560px) {
       .hero { padding:32px 0 36px; }
+      .top .lead { flex-basis:100%; }
+      .playlist { width:100%; }
       .player { border-radius:14px; }
       .play span { width:64px; height:64px; }
       .videos { grid-template-columns:1fr; gap:26px; }
     }
-    @media (prefers-reduced-motion:reduce) { .play span, .cover { transition:none; } }${rtl ? `
+    @media (prefers-reduced-motion:reduce) { .play span, .cover, .playlist { transition:none; } .playlist:hover { transform:none; } }${rtl ? `
     /* Arabic letters need a little more height */
     .now p, .text { line-height:1.75; }
-    .video strong { line-height:1.55; }
+    .video strong, .playlist strong { line-height:1.55; }
     .step { line-height:1.5; padding-block:9px; }` : ''}
   </style>
   <!-- Google Ads tag and Meta Pixel load from consent.js -->
@@ -316,7 +327,13 @@ ${nav}
 <main>
 <header class="hero"><div class="container">
   <h1>${page.heading}</h1>
-  <p class="lead">${page.lead(count)}</p>
+  <div class="top">
+    <p class="lead">${page.lead(count)}</p>
+    <a class="playlist" href="https://www.youtube.com/playlist?list=${page.playlist}" target="_blank" rel="noopener">
+      <svg viewBox="0 0 28 20" width="42" height="30" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#fff"/><path d="M11.2 5.7v8.6l7.4-4.3z" fill="#e00000"/></svg>
+      <span><strong>${page.playlistTitle}</strong><small>${page.playlistText(count)}</small></span>
+    </a>
+  </div>
   <div class="player" id="player">
     <div class="stage" id="stage">
       <img src="/${page.covers}/${firstSlug}-lg.webp" alt="" width="1280" height="720" />
