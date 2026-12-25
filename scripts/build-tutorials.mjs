@@ -1,17 +1,17 @@
-// Builds tutorials.html: every FlexDays YouTube tutorial, in playlist order.
-// To add, remove or reorder a video, edit SECTIONS and run:  node scripts/build-tutorials.mjs
-// Each video needs a cover in img/tutorials/<slug>.webp (640x360) and <slug>-lg.webp (1280x720).
-// The footer, language menu and shared styles are taken from security.html, so they stay the same as the other pages.
+// Builds tutorials.html and ar/tutorials.html: every FlexDays YouTube tutorial, in playlist order.
+// To add, remove or reorder a video, edit SECTIONS (English) and SECTIONS_AR (Arabic) and run:  node scripts/build-tutorials.mjs
+// Each video needs a cover in img/tutorials/<slug>.webp (640x360) and <slug>-lg.webp (1280x720), and the Arabic ones in ar/img/tutorials/.
+// The footer, language menu and shared styles are taken from security.html and ar/security.html, so they stay the same as the other pages.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = 'https://www.flexdays.app';
-const PLAYLIST = 'PLCVcYAekRTQE';
-const PUBLISHED = '2026-12-22'; // the day the videos went public on YouTube
+const PLAYLIST = 'PLCVcYAekRTQE'; // the English videos
+const CHANNEL = 'https://www.youtube.com/channel/UCobUcIUh-hLZ5wPlL7b7iJw';
 
-// [slug, YouTube id, seconds, short title, one-line description]
+// [slug, YouTube id, seconds, short title, one-line description, day it went public if not the page's `published` day]
 const SECTIONS = [
   ['getting-started', 'Getting started', 'Set up your company and bring your team in.', [
     ['what-is-flexdays', '98IODz76cZc', 108, 'What is FlexDays?', 'Leave requests, approvals, a team calendar, time tracking and timesheets, on the web, iPhone and Android.'],
@@ -46,7 +46,7 @@ const SECTIONS = [
     ['departments-teams-locations', 'PCnErwcxDgE', 100, 'Set up departments, teams and locations', 'Each location has its own holidays and hours, and each department a manager who approves leave.'],
     ['manage-employees', 'Yi7aoByk-Hs', 103, 'Manage employees and roles', 'What each role can do, how to edit details, and what happens when someone leaves or comes back.'],
     ['widget-timer-notifications', '5nSgwAsbKFY', 91, 'FlexDays on your phone\'s home screen', 'Add the widget, control a running timer from the notification, and get told when something needs you.'],
-    ['plan-seats-billing', '_qW_V7g9mD4', 96, 'Plan, seats and billing', 'What a seat is, how to estimate the cost for a bigger team, and how to set up billing or cancel.'],
+    ['plan-seats-billing', 'WTdRo2U9pz4', 92, 'Plan, seats and billing', 'What a seat is, how to estimate the cost for a bigger team, and how to set up billing or cancel.', '2026-12-25'],
   ]],
   ['attendance', 'Attendance', 'Who came in and when, without tracking anyone.', [
     ['set-up-attendance', 'D0OrnaiWeU4', 95, 'Set up attendance', 'Pin your offices on the map, set a radius and a grace period for late arrivals, and turn attendance on.'],
@@ -56,66 +56,154 @@ const SECTIONS = [
   ]],
 ];
 
+// The Arabic videos: same sections, slugs and order as SECTIONS
+const SECTIONS_AR = [
+  ['getting-started', 'البداية', 'جهّز شركتك وأضف فريقك.', [
+    ['what-is-flexdays', 'nC2MpXTmCHE', 112, 'ما هو FlexDays؟', 'طلبات الإجازة والموافقات وتقويم الفريق وتتبّع الوقت والجداول الزمنية، على الويب وiPhone وAndroid.'],
+    ['set-up-your-company', 'TXIc-QLGQ7o', 128, 'إعداد شركتك', 'أنشئ شركتك وأكمل قائمة الإعداد: العطلات الرسمية، وأيام العمل، وأنواع الإجازات، والأقسام والفرق.'],
+    ['add-your-employees', 'UwCz3A8LBvo', 117, 'إضافة موظفيك', 'أضفهم واحدًا تلو الآخر، أو استوردهم جميعًا من ملف Excel.'],
+    ['join-your-company', '2H9sb3xVLDU', 96, 'الانضمام إلى شركتك', 'للموظفين: ثبّت التطبيق، وسجّل الدخول ببريد العمل، واختر كلمة المرور.'],
+  ]],
+  ['leave', 'الإجازات', 'اطلبها، ووافق عليها، واضبط قواعدها.', [
+    ['request-leave', 'k6iSu0Q0oyQ', 86, 'طلب إجازة', 'اختر النوع والأيام، أو جزءًا من اليوم، وتابع من وافق على طلبك ومن لم يوافق بعد.'],
+    ['change-or-cancel-leave', '6XJmNaBsrXc', 90, 'معرفة رصيدك وتعديل طلب أو إلغاؤه', 'اعرف كم يومًا بقي لك، وغيّر تواريخ طلبك، أو ألغِ طلبًا لم تعد تحتاجه.'],
+    ['approve-or-reject-leave', 'sm3wqAHGy08', 77, 'الموافقة على الإجازات أو رفضها', 'للمديرين: اعرف من أيضًا في إجازة، ثم وافق على الطلب أو ارفضه مع ذكر السبب.'],
+    ['set-up-leave-types', 'uDlFQ6iPpbM', 113, 'إعداد أنواع الإجازات والترحيل', 'عدد الأيام في السنة، والترحيل، وموعد التجديد، وقواعد الطلب، والاستحقاق التدريجي. للمسؤولين والموارد البشرية.'],
+    ['build-your-approval-chain', 'SUdR7I9jgl8', 102, 'بناء سلسلة الموافقات', 'أنشئ مسار موافقات بمستوى واحد أو أكثر، وحدّد هل تكفي موافقة شخص واحد أم يلزم الجميع. للمسؤولين والموارد البشرية.'],
+    ['hr-manage-leave-requests', '9bPXXR_-R2E', 92, 'للموارد البشرية: إنشاء إجازة أو تعديلها أو تحويلها', 'سجّل إجازة لموظف، أو عدّل طلبًا، أو حوّل الموافقة إلى شخص آخر، أو استعد طلبًا رُفض أو أُلغي بالخطأ.'],
+    ['adjust-or-import-balances', 'gt2_Kjmnn9o', 95, 'تعديل أرصدة الإجازات أو استيرادها', 'اضبط رصيد موظف واحد، أو استورد أرصدة فريقك كله من ملف Excel.'],
+  ]],
+  ['calendar', 'التقويم والأخبار', 'من في إجازة، ومتى تعملون، وما يجب أن يعرفه الجميع.', [
+    ['team-calendar', 'XSRz6s9RDxI', 88, 'تقويم الفريق: من في إجازة؟', 'اعرف من في إجازة ومتى، وصفِّ التقويم كما تريد، وحدّد إجازات مَن تظهر للموظفين.'],
+    ['holidays-and-working-days', 'k_OCqi0OSf0', 92, 'إعداد العطلات وأيام العمل', 'استورد العطلات الرسمية لكل موقع، وحدّد أيام العمل وساعاته، وخصّص جدولًا لموظفي الدوام الجزئي.'],
+    ['announcements-and-events', 'jiB3vEdfb3o', 93, 'نشر الإعلانات والفعاليات', 'اكتب إعلانًا أو فعالية، وحدّد من تصل إليه، وشاهد كيف تظهر على هاتف الموظف وفي التقويم.'],
+  ]],
+  ['time-tracking', 'تتبّع الوقت والجداول الزمنية', 'من ضغطة واحدة على المؤقّت إلى جدول زمني معتمد.', [
+    ['timer', '3UTTiIqQkaY', 85, 'تتبّع وقتك بالمؤقّت', 'شغّل المؤقّت من الهاتف أو بوابة الويب، واختر المشروع والمهمة، وأوقفه عندما تنتهي.'],
+    ['clock-in-and-out', 'EiLaDcYOTC8', 77, 'تسجيل الحضور والانصراف والاستراحات', 'للفرق التي تتتبّع الساعات لا المشاريع: سجّل بداية يومك واستراحاتك ونهايته، وأضف أي وقت نسيته.'],
+    ['projects-and-tasks', 'IQPA1lWbcBw', 83, 'إعداد المشاريع والمهام', 'أنشئ مشروعًا، وأضف الأعضاء والمهام، وحدّد الساعات المقدّرة، وأرشف المشاريع القديمة.'],
+    ['my-timesheet', 'i1ted4SVWQw', 92, 'تعبئة جدولك الزمني وتقديمه', 'وقت المؤقّت مسجّل بالفعل. أضف الساعات الناقصة، أو انسخ الفترة السابقة، ثم قدّم الجدول للموافقة.'],
+    ['approve-timesheets', 'E9QcR3WgFps', 85, 'اعتماد الجداول الزمنية وتصديرها', 'وافق على جداول فريقك أو ارفضها مع ملاحظة، وعدّل الساعات، وصدّرها للرواتب.'],
+    ['team-time-and-reports', '11-t9HJqDlE', 85, 'وقت الفريق وتقارير الوقت', 'اعرف من يعمل على ماذا الآن، وأين يذهب الوقت: حسب المشروع أو الشخص.'],
+    ['time-settings', 'XkjFSziPiJo', 101, 'إعدادات تتبّع الوقت', 'طريقة التسجيل، والحقول المطلوبة، وقفل الأيام القديمة، والتقريب، وفترات الجداول الزمنية.'],
+  ]],
+  ['company', 'الشركة والحساب', 'هيكل شركتك وموظفوك واشتراكك.', [
+    ['departments-teams-locations', '6cW-te7a-W0', 95, 'إعداد المواقع والأقسام والفرق', 'لكل موقع عطلاته وساعات عمله، ولكل قسم مدير، ويمكن للفريق أن يجمع موظفين من أقسام مختلفة.'],
+    ['manage-employees', 'x07iN9Smsco', 107, 'إدارة الموظفين والصلاحيات', 'ما الذي تتيحه كل صلاحية، وكيف تعدّل بيانات الموظف، وماذا يحدث عندما يغادر الشركة أو يعود إليها.'],
+    ['widget-timer-notifications', 'PASR-c-ERYs', 92, 'FlexDays على شاشة هاتفك', 'أضف الويدجت إلى الشاشة الرئيسية، وأوقف المؤقّت من الإشعار، واعرف أي إشعارات ستصلك ومتى.'],
+    ['plan-seats-billing', 'GU3iuyXJJh4', 91, 'الاشتراك والمقاعد والفوترة', 'ما هو المقعد، وكم ستدفع إذا كبر فريقك، وكيف تُعدّ الفوترة أو تلغي الاشتراك.'],
+  ]],
+  ['attendance', 'الحضور', 'من حضر ومتى، من دون تتبّع أحد.', [
+    ['set-up-attendance', 'xtaxZT1n7hs', 92, 'إعداد الحضور', 'حدّد مواقع مكاتبك على الخريطة، واضبط النطاق وفترة السماح للتأخير، ثم فعّل تسجيل الحضور.'],
+    ['arrive-and-leave', 'vGkCAxUI_jM', 88, 'تسجيل وصولك ومغادرتك', 'ضغطة عند الوصول وضغطة عند المغادرة، ببصمة إصبعك أو Face ID.'],
+    ['attendance-reports', 'jra8bD5j-a8', 89, 'قراءة تقارير الحضور', 'اعرف من حضر اليوم، ومن تأخر، ومن نسي تسجيل المغادرة، وصدّر التقرير إلى Excel أو CSV.'],
+    ['review-records-and-phones', 'o9BI9ErK4oE', 102, 'مراجعة السجلات والموافقة على الهواتف', 'اعرف لماذا لم يُوثَّق سجل ما، وأكّده أو ألغِه، ووافق على هاتف جديد، وأعد ضبط هاتف مفقود.'],
+  ]],
+];
+
+const PAGES = [
+  {
+    lang: 'en', file: 'tutorials.html', path: '/tutorials', base: 'security.html', covers: 'img/tutorials', sections: SECTIONS,
+    published: '2026-12-22', // the day the videos went public on YouTube
+    watch: (id, n) => `https://www.youtube.com/watch?v=${id}&amp;list=${PLAYLIST}&amp;index=${n}`,
+    playerOptions: '',
+    fonts: 'family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Plus+Jakarta+Sans:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@600',
+    title: 'FlexDays Video Tutorials | Leave, Timesheets and Attendance',
+    description: n => `${n} short videos that show how to use FlexDays: set up your company, request and approve leave, track time, submit timesheets and record attendance.`,
+    listName: 'FlexDays video tutorials',
+    videoName: name => `${name} (FlexDays tutorial)`,
+    heading: 'FlexDays video tutorials',
+    lead: n => `${n} short videos, one feature each. Watch them in order, or jump to the one you need. Also available in <a href="/ar/tutorials" hreflang="ar">Arabic</a>.`,
+    play: 'Play', previous: 'Previous', next: 'Next video', topics: 'Topics',
+    note: `Videos play from YouTube, and nothing loads from YouTube until you press play. You can also <a href="https://www.youtube.com/playlist?list=${PLAYLIST}" target="_blank" rel="noopener">open the playlist on YouTube</a>.`,
+    ctaTitle: 'Try it with your own team', cta: 'Get started free',
+  },
+  {
+    lang: 'ar', file: 'ar/tutorials.html', path: '/ar/tutorials', base: 'ar/security.html', covers: 'ar/img/tutorials', sections: SECTIONS_AR,
+    published: '2026-12-25',
+    watch: id => `https://www.youtube.com/watch?v=${id}`,
+    playerOptions: '&hl=ar',
+    fonts: 'family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800',
+    title: 'فيديوهات FlexDays التعليمية | الإجازات والجداول الزمنية والحضور',
+    description: n => `${n} فيديو قصيرًا بالعربية تشرح استخدام FlexDays: إعداد شركتك، وطلب الإجازات والموافقة عليها، وتتبّع الوقت، وتقديم الجداول الزمنية، وتسجيل الحضور.`,
+    listName: 'فيديوهات FlexDays التعليمية',
+    videoName: name => `${name} (شرح FlexDays)`,
+    heading: 'فيديوهات FlexDays التعليمية',
+    lead: n => `${n} فيديو قصيرًا بالعربية، فيديو لكل ميزة. شاهدها بالترتيب، أو انتقل مباشرة إلى ما تحتاجه. ومتوفرة أيضًا <a href="/tutorials" hreflang="en">بالإنجليزية</a>.`,
+    play: 'تشغيل', previous: 'السابق', next: 'الفيديو التالي', topics: 'المواضيع',
+    note: `تُعرض الفيديوهات من يوتيوب، ولا يُحمَّل أي شيء من يوتيوب قبل أن تضغط زر التشغيل. ويمكنك أيضًا <a href="${CHANNEL}" target="_blank" rel="noopener">زيارة قناتنا على يوتيوب</a>.`,
+    ctaTitle: 'جرّبه مع فريقك', cta: 'ابدأ مجانًا',
+  },
+];
+
+const shape = sections => JSON.stringify(sections.map(([id, , , list]) => [id, list.map(([slug]) => slug)]));
+if (shape(SECTIONS) !== shape(SECTIONS_AR)) throw new Error('SECTIONS and SECTIONS_AR must have the same sections and videos, in the same order');
+
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const clock = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
-const watch = (id, n) => `https://www.youtube.com/watch?v=${id}&amp;list=${PLAYLIST}&amp;index=${n}`;
 
-const videos = SECTIONS.flatMap(([, , , list]) => list);
+for (const page of PAGES) {
+const rtl = page.lang === 'ar';
+const videos = page.sections.flatMap(([, , , list]) => list);
 for (const [slug, id] of videos) {
   if (!/^[\w-]{11}$/.test(id)) throw new Error(`bad YouTube id for ${slug}: ${id}`);
   for (const f of [`${slug}.webp`, `${slug}-lg.webp`]) {
-    if (!existsSync(join(root, 'img/tutorials', f))) throw new Error(`missing cover img/tutorials/${f}`);
+    if (!existsSync(join(root, page.covers, f))) throw new Error(`missing cover ${page.covers}/${f}`);
   }
 }
 const count = videos.length;
 
-const base = readFileSync(join(root, 'security.html'), 'utf8').replace(/\r\n/g, '\n');
+const base = readFileSync(join(root, page.base), 'utf8').replace(/\r\n/g, '\n');
 const between = (from, to) => {
   const a = base.indexOf(from), b = base.indexOf(to, a);
-  if (a < 0 || b < 0) throw new Error(`security.html changed: can't find "${from}"`);
+  if (a < 0 || b < 0) throw new Error(`${page.base} changed: can't find "${from}"`);
   return base.slice(a, b + to.length);
 };
-// shared pieces; the page has no Arabic version yet, so its Arabic links go to the Arabic home page
-const styles = between('*, *::before', '</style>').replace('</style>', '').replace(/\n    \.toc \{[\s\S]*?\.policy table\{ font-size:14px; \} \}/, '');
-const nav = between('<nav>', '</nav>').replaceAll('href="/security"', 'href="/tutorials"').replaceAll('/ar/security', '/ar/');
+// shared pieces, without the styles only the security page needs
+const styles = between('*, *::before', '</style>').replace('</style>', '')
+  .replace(/\n    \.toc \{[\s\S]*?\.policy table\{ font-size:14px; \} \}/, '')
+  .replace(/\n    \.toc \{[\s\S]*?\.scard p \{[^\n]*/, '')
+  .replace(/\n    @media \(max-width:720px\)\{ \.toc[^\n]*/, '');
+const nav = between('<nav>', '</nav>').replaceAll('href="/security"', 'href="/tutorials"').replaceAll('href="/ar/security"', 'href="/ar/tutorials"');
 const footer = between('<footer>', '</footer>')
-  .replaceAll('/ar/security', '/ar/')
-  .replace('<a href="/tutorials">', '<a href="/tutorials" aria-current="page">');
+  .replace(/<a href="(?:\/ar)?\/security" lang="/, m => m.replace('/security', '/tutorials')) // the language link; "Security" itself stays
+  .replace(`<a href="${page.path}">`, `<a href="${page.path}" aria-current="page">`);
+if (!footer.includes(`href="${page.path}" aria-current="page"`)) throw new Error(`${page.base}: its footer has no link to ${page.path}`);
 
-const title = 'FlexDays Video Tutorials | Leave, Timesheets and Attendance';
-const description = `${count} short videos that show how to use FlexDays: set up your company, request and approve leave, track time, submit timesheets and record attendance.`;
+const { title } = page;
+const description = page.description(count);
 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'FlexDays video tutorials',
+  name: page.listName,
   numberOfItems: count,
-  itemListElement: videos.map(([slug, id, seconds, name, text], i) => ({
+  itemListElement: videos.map(([slug, id, seconds, name, text, published = page.published], i) => ({
     '@type': 'ListItem',
     position: i + 1,
     item: {
       '@type': 'VideoObject',
-      name: `${name} (FlexDays tutorial)`,
+      name: page.videoName(name),
       description: text,
-      url: `${BASE}/tutorials#${slug}`,
-      thumbnailUrl: `${BASE}/img/tutorials/${slug}-lg.webp`,
+      url: `${BASE}${page.path}#${slug}`,
+      thumbnailUrl: `${BASE}/${page.covers}/${slug}-lg.webp`,
       embedUrl: `https://www.youtube-nocookie.com/embed/${id}`,
-      uploadDate: `${PUBLISHED}T00:00:00+00:00`,
+      uploadDate: `${published}T00:00:00+00:00`,
       duration: `PT${Math.floor(seconds / 60)}M${seconds % 60}S`,
-      inLanguage: 'en',
+      inLanguage: page.lang,
     },
   })),
 };
 
 let n = 0;
-const sections = SECTIONS.map(([id, name, intro, list]) => `
+const sections = page.sections.map(([id, name, intro, list]) => `
   <section class="group" id="${id}" aria-labelledby="${id}-title">
     <div class="group-head"><h2 id="${id}-title">${esc(name)}</h2><p>${esc(intro)}</p></div>
     <ol class="videos" start="${n + 1}">${list.map(([slug, vid, seconds, name, text]) => {
       n += 1;
       return `
-      <li><a class="video" id="${slug}" href="${watch(vid, n)}" data-video="${vid}">
-        <span class="cover"><img loading="lazy" src="/img/tutorials/${slug}.webp" alt="" width="640" height="360" /><span class="time">${clock(seconds)}</span></span>
+      <li><a class="video" id="${slug}" href="${page.watch(vid, n)}" data-video="${vid}">
+        <span class="cover"><img loading="lazy" src="/${page.covers}/${slug}.webp" alt="" width="640" height="360" /><span class="time">${clock(seconds)}</span></span>
         <strong><span class="num">${n}.</span> ${esc(name)}</strong>
         <span class="text">${esc(text)}</span>
       </a></li>`;
@@ -123,17 +211,20 @@ const sections = SECTIONS.map(([id, name, intro, list]) => `
     </ol>
   </section>`).join('\n');
 
-const [firstSlug, firstId, , firstName, firstText] = videos[0];
+const [firstSlug, , , firstName, firstText] = videos[0];
 
 const html = `<!DOCTYPE html>
-<html lang="en">
+<html lang="${page.lang}"${rtl ? ' dir="rtl"' : ''}>
 <!-- Built by scripts/build-tutorials.mjs: edit the list there, not this file. -->
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${title}</title>
   <meta name="description" content="${esc(description)}" />
-  <link rel="canonical" href="${BASE}/tutorials" />
+  <link rel="canonical" href="${BASE}${page.path}" />
+  <link rel="alternate" hreflang="en" href="${BASE}/tutorials" />
+  <link rel="alternate" hreflang="ar" href="${BASE}/ar/tutorials" />
+  <link rel="alternate" hreflang="x-default" href="${BASE}/tutorials" />
   <script type="application/ld+json">
   ${JSON.stringify(jsonLd)}
   </script>
@@ -142,14 +233,14 @@ const html = `<!DOCTYPE html>
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2" />
   <meta name="theme-color" content="#1679d7" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="FlexDays" />
+  <meta property="og:site_name" content="FlexDays" />${rtl ? '\n  <meta property="og:locale" content="ar_AR" />' : ''}
   <meta property="og:title" content="${title}" />
   <meta property="og:description" content="${esc(description)}" />
-  <meta property="og:url" content="${BASE}/tutorials" />
+  <meta property="og:url" content="${BASE}${page.path}" />
   <meta property="og:image" content="${BASE}/og-card.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Plus+Jakarta+Sans:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?${page.fonts}&display=swap" rel="stylesheet" />
   <style>
     ${styles.trim()}
 
@@ -191,7 +282,7 @@ const html = `<!DOCTYPE html>
     .cover img { display:block; width:100%; height:100%; object-fit:cover; }
     .video:hover .cover { box-shadow:0 14px 30px -14px rgba(13,37,63,.55); }
     .video:hover strong { color:var(--blue); }
-    .time { position:absolute; right:8px; bottom:8px; padding:2px 7px; border-radius:6px; background:rgba(13,20,33,.86); color:#fff; font-size:13px; font-weight:600; line-height:1.5; font-variant-numeric:tabular-nums; }
+    .time { position:absolute; inset-inline-end:8px; bottom:8px; padding:2px 7px; border-radius:6px; background:rgba(13,20,33,.86); color:#fff; font-size:13px; font-weight:600; line-height:1.5; font-variant-numeric:tabular-nums; }
     .video strong { display:block; margin-top:12px; font:700 16px/1.35 var(--font-display); }
     .num { color:var(--mid); font-weight:600; }
     .text { display:block; margin-top:4px; font-size:14px; line-height:1.55; color:#4a4a55; }
@@ -205,7 +296,11 @@ const html = `<!DOCTYPE html>
       .play span { width:64px; height:64px; }
       .videos { grid-template-columns:1fr; gap:26px; }
     }
-    @media (prefers-reduced-motion:reduce) { .play span, .cover { transition:none; } }
+    @media (prefers-reduced-motion:reduce) { .play span, .cover { transition:none; } }${rtl ? `
+    /* Arabic letters need a little more height */
+    .now p, .text { line-height:1.75; }
+    .video strong { line-height:1.55; }
+    .step { line-height:1.5; padding-block:9px; }` : ''}
   </style>
   <!-- Google Ads tag and Meta Pixel load from consent.js -->
   <script src="/consent.js" defer></script>
@@ -220,29 +315,29 @@ ${nav}
 
 <main>
 <header class="hero"><div class="container">
-  <h1>FlexDays video tutorials</h1>
-  <p class="lead">${count} short videos, one feature each. Watch them in order, or jump to the one you need. All of them are in English.</p>
+  <h1>${page.heading}</h1>
+  <p class="lead">${page.lead(count)}</p>
   <div class="player" id="player">
     <div class="stage" id="stage">
-      <img src="/img/tutorials/${firstSlug}-lg.webp" alt="" width="1280" height="720" />
-      <button class="play" type="button" aria-label="Play: ${esc(firstName)}"><span><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M8 5.6v12.8c0 .8.9 1.3 1.6.8l10-6.4c.6-.4.6-1.3 0-1.7l-10-6.3C8.9 4.3 8 4.8 8 5.6z"/></svg></span></button>
+      <img src="/${page.covers}/${firstSlug}-lg.webp" alt="" width="1280" height="720" />
+      <button class="play" type="button" aria-label="${page.play}: ${esc(firstName)}"><span><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M8 5.6v12.8c0 .8.9 1.3 1.6.8l10-6.4c.6-.4.6-1.3 0-1.7l-10-6.3C8.9 4.3 8 4.8 8 5.6z"/></svg></span></button>
     </div>
     <div class="bar">
       <div class="now" aria-live="polite"><h2 id="now-title">1. ${esc(firstName)}</h2><p id="now-text">${esc(firstText)}</p></div>
-      <div class="steps"><button class="step" id="prev" type="button" disabled>Previous</button><button class="step next" id="next" type="button">Next video</button></div>
+      <div class="steps"><button class="step" id="prev" type="button" disabled>${page.previous}</button><button class="step next" id="next" type="button">${page.next}</button></div>
     </div>
   </div>
-  <p class="note">Videos play from YouTube, and nothing loads from YouTube until you press play. You can also <a href="https://www.youtube.com/playlist?list=${PLAYLIST}" target="_blank" rel="noopener">open the playlist on YouTube</a>.</p>
+  <p class="note">${page.note}</p>
 </div></header>
 
 <div class="container">
-  <div class="jump" role="navigation" aria-label="Topics">${SECTIONS.map(([id, name]) => `<a href="#${id}">${esc(name)}</a>`).join('')}</div>
+  <div class="jump" role="navigation" aria-label="${page.topics}">${page.sections.map(([id, name]) => `<a href="#${id}">${esc(name)}</a>`).join('')}</div>
 ${sections}
 </div>
 
 <section class="cta"><div class="container">
-  <h2>Try it with your own team</h2>
-  <a href="https://portal.flexdays.app/register" class="btn btn-primary">Get started free</a>
+  <h2>${page.ctaTitle}</h2>
+  <a href="https://portal.flexdays.app/register" class="btn btn-primary">${page.cta}</a>
 </div></section>
 </main>
 
@@ -275,7 +370,7 @@ ${footer}
     const play = i => {
       show(i);
       const frame = document.createElement('iframe');
-      frame.src = 'https://www.youtube-nocookie.com/embed/' + cards[i].dataset.video + '?autoplay=1&rel=0&playsinline=1';
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + cards[i].dataset.video + '?autoplay=1&rel=0&playsinline=1${page.playerOptions}';
       frame.title = nameOf(cards[i]);
       frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
       frame.referrerPolicy = 'strict-origin-when-cross-origin';
@@ -299,12 +394,12 @@ ${footer}
     prev.addEventListener('click', () => play(current - 1));
     next.addEventListener('click', () => play(current + 1));
 
-    // A link such as /tutorials#request-leave opens with that video ready in the player.
+    // A link such as ${page.path}#request-leave opens with that video ready in the player.
     const linked = cards.findIndex(c => '#' + c.id === location.hash);
     if (linked > 0) {
       show(linked);
-      stage.querySelector('img').src = '/img/tutorials/' + cards[linked].id + '-lg.webp';
-      stage.querySelector('.play').setAttribute('aria-label', 'Play: ' + nameOf(cards[linked]));
+      stage.querySelector('img').src = '/${page.covers}/' + cards[linked].id + '-lg.webp';
+      stage.querySelector('.play').setAttribute('aria-label', '${page.play}: ' + nameOf(cards[linked]));
       addEventListener('load', () => player.scrollIntoView({ block: 'start' }));
     } else {
       show(0);
@@ -317,5 +412,6 @@ ${footer}
 </html>
 `;
 
-writeFileSync(join(root, 'tutorials.html'), html);
-console.log(`tutorials.html: ${count} videos in ${SECTIONS.length} sections`);
+writeFileSync(join(root, page.file), html);
+console.log(`${page.file}: ${count} videos in ${page.sections.length} sections`);
+}
